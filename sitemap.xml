@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://eraybalat.com/yazilar/</loc>
-    <lastmod>2026-09-03</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -245,5 +245,23 @@
     <lastmod>2026-10-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://eraybalat.com/blog/moons-candle-first-place-generative-media-hackathon-istanbul/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://eraybalat.com/blog/moons-candle-erster-platz-hackathon-istanbul/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://eraybalat.com/yazilar/ayin-mumu-hackathon-birincilik/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
