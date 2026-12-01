@@ -1,6 +1,6 @@
 # eraybalat.com
 
-Eray Balat'ın portfolyo sitesi — Creative AI Producer & Filmmaker.
+Eray Balat'ın portfolyo sitesi — Film Director & Creative Producer.
 Müzik videoları, belgeseller, kısa filmler, UGC/ürün filmleri.
 
 **Canlı:** https://eraybalat.com

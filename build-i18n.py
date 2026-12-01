@@ -93,6 +93,8 @@ def load_sub_tmap(dir_, lang):
 def sub_url(dir_, lang):
     return f"{BASE}/{dir_}/" if lang == "en" else f"{BASE}/{lang}/{dir_}/"
 SUB_TR_HREF["/privacy/"] = "/gizlilik/"
+# 1 Ara 2026: /archive/ tek URL, dili JS ile değişir; TR ana sayfadan gelen Türkçe açılsın
+SUB_TR_HREF["/archive/"] = "/archive/?lang=tr"
 SUB_TR_HREF["/gevher-nesibe/#film"] = "/tr/gevher-nesibe/#film"
 SUB_TR_HREF["/aydinlikevler-175/#films"] = "/tr/aydinlikevler-175/#films"
 JS_REL = re.compile(r"""(["'])(?!/|https?:|data:|#)([\w\-./]+\.(?:webp|jpe?g|png|mp4|svg|json))\1""")
