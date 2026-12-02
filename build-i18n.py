@@ -285,6 +285,11 @@ def build(src_rel, lang, cfg, meta_all, tmap=None):
             for a in soup.select(f'a[href="{en_href}"]'):
                 a["href"] = f"/{lang}" + en_href
 
+    # 2 Ara 2026: /moons-candle/ has a static page in every site language (_moons-build/build_page.py)
+    if lang != "en" and os.path.exists(os.path.join(ROOT, lang, "moons-candle", "index.html")):
+        for a in soup.select('a[href^="/moons-candle/"]'):
+            a["href"] = f"/{lang}" + a["href"]
+
     # 6b) attribute translations + (extra languages) the AI-translation note in the footer
     if src_rel == "index.html":
         translate_attrs(soup, lang)
