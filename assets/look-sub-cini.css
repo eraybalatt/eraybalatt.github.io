@@ -1,0 +1,92 @@
+/* eraybalat.com alt sayfaları: Selçuklu çini teması (3 Ara 2026, Eray onayıyla yayında).
+   look-sub.css'ten SONRA yüklenir: look-sub.css kullanan 15 sayfada ve _privacy-build.py + _onizleme/polish-1-aralik/post_build.py şablonlarında.
+   Ana sayfanın dili: çini duvar, sırlı kobalt üst bar + madalyon, krem bant + kahve
+   dış çizgi + ince altın iç çizgili lacivert kartuş panel, 3px köşeler. Bütün metin düz panelde (kontrast >= 4.5:1).
+   "html:not(#sj)" öneki sayfa içi <style> bloklarını ve look-sub.css'teki !important kuralları yenmek için.
+   Sonsuz animasyon, bulanıklık (blur / backdrop-filter), büyük gölge yok. */
+:root{--sj-wall:#5fa9d8;--sj-cream:#f3e6c8;--sj-ink:#f6ecd6;--sj-brown:#5a3b22;--sj-gold:#e3a52f;--sj-sky:#8ecbee;--sj-sky-t:#a6d4f2;--sj-cobalt:#1d4fa8;
+ --sj-panel:#15386d;--sj-panel-d:#112f5e;--sj-card:#1b4382;--sj-field:#0f2b55;--sj-line:rgba(243,230,200,.22);--sj-line-2:rgba(243,230,200,.5);
+ --sj-rail:#1f4f9e;--sj-rail-2:#1a4690;--sj-ring:0 0 0 2px var(--sj-brown);--sj-gap:59px;--sj-text:#eef4fb}
+@media (max-width:879.98px){:root{--sj-gap:14px}}
+
+/* ---- duvar: ana sayfadaki çini bitmap'i, sayfayla kayar ---- */
+html:not(#sj),html:not(#sj) body{background:var(--sj-wall) url(/assets/cini-tile.webp) 0 0/118px 118px repeat !important}
+html:not(#sj) body{color:var(--sj-text)}
+html:not(#sj) body::before,html:not(#sj) #bg{display:none !important}
+
+/* ---- üst bar: sırlı kobalt, altta krem bant + kahve çizgi; geri bağlantısında rayın madalyonu ---- */
+html:not(#sj) :is(.top,.topbar){background:linear-gradient(180deg,var(--sj-rail),var(--sj-rail-2)) var(--sj-rail) !important;border-bottom:3px solid var(--sj-cream) !important;
+ box-shadow:0 2px 0 var(--sj-brown) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+html:not(#sj) .top .wrap{padding-top:9px !important;padding-bottom:9px !important}
+html:not(#sj) .topbar{padding-top:9px !important;padding-bottom:9px !important}
+html:not(#sj) .back .mk{display:none !important}
+html:not(#sj) :is(.top .back,.topbar>a:first-child){display:inline-flex !important;align-items:center !important;gap:12px !important;color:var(--sj-ink) !important;font-weight:600 !important}
+html:not(#sj) :is(.top .back,.topbar>a:first-child)::before{content:"";flex:0 0 auto;width:40px;height:40px;background:url(/assets/sj-medallion-192.webp) center/contain no-repeat}
+html:not(#sj) :is(.top .back,.topbar>a:first-child):hover{color:#fff !important}
+html:not(#sj) .langsw{border-radius:3px !important;border-color:var(--sj-line-2) !important;color:var(--sj-ink) !important}
+html:not(#sj) .langsw:hover{background:rgba(243,230,200,.1) !important}
+html:not(#sj) .tb-langs a{border-radius:3px !important;color:var(--sj-ink) !important}
+html:not(#sj) .tb-langs a.on{background:var(--sj-cream) !important;border-color:var(--sj-cream) !important;color:#12305c !important}
+html:not(#sj) .skip-link{background:var(--sj-cream) !important;color:#12305c !important;border-radius:0 0 3px 0 !important}
+
+/* ---- kartuş panel: hizmet sayfalarında main, blog/yazılar listesinde main.wrap, 404'te .wrap ---- */
+html:not(#sj) :is(main#main,body>main.wrap,body>.wrap,body>footer){background:var(--sj-panel) !important;border:3px solid var(--sj-cream) !important;border-radius:3px !important;
+ box-shadow:var(--sj-ring) !important;outline:1.5px solid var(--sj-gold) !important;outline-offset:-8px !important}
+html:not(#sj) :is(main#main,body>footer){width:calc(100% - 2*var(--sj-gap));max-width:1180px;margin-left:auto !important;margin-right:auto !important}
+html:not(#sj) main#main{margin-top:var(--sj-gap) !important}
+html:not(#sj) main#main>section+section{border-top:1px solid var(--sj-line)}
+html:not(#sj) body>main.wrap{width:calc(100% - 2*var(--sj-gap)) !important;max-width:820px !important;margin:var(--sj-gap) auto !important;padding:56px 46px 64px !important}
+html:not(#sj) body>.wrap{padding:44px 40px 40px !important}
+/* footer: ana panelin altında, aralarında duvar görünen ikinci küçük kartuş */
+html:not(#sj) body>footer{background:var(--sj-panel-d) !important;margin-top:14px !important;margin-bottom:var(--sj-gap) !important;padding:30px 0 32px !important;border-top:3px solid var(--sj-cream) !important;color:#d6e2ee !important}
+html:not(#sj) body>footer a{color:var(--sj-sky-t) !important}
+@media (max-width:879.98px){
+ html:not(#sj) body>main.wrap{padding:40px 24px 48px !important}
+ html:not(#sj) body>.wrap{padding:36px 24px 32px !important}
+}
+
+/* ---- tipografi: büyük başlıklar krem, italik parçalar çini mavisi; etiketlerde ana sayfanın elmas işareti ---- */
+html:not(#sj) :is(h1,h2){color:var(--sj-ink) !important;-webkit-text-fill-color:var(--sj-ink) !important}
+html:not(#sj) :is(h1,h2) em{color:var(--sj-sky) !important;-webkit-text-fill-color:var(--sj-sky) !important}
+html:not(#sj) h3{color:var(--sj-ink)}
+html:not(#sj) .eyebrow{color:var(--sj-sky-t) !important}
+html:not(#sj) .eyebrow::before{content:"" !important;display:inline-block !important;width:6px !important;height:6px !important;border-radius:0 !important;transform:rotate(45deg) !important;
+ background:var(--sj-cobalt) !important;box-shadow:0 0 0 2px var(--sj-cream) !important;margin:0 12px 0 2px !important;flex:0 0 auto !important;vertical-align:.14em}
+html:not(#sj) :is(.lead b,.proof b){color:var(--sj-ink) !important}
+html:not(#sj) .mail{color:var(--sj-sky-t) !important;border-bottom-color:rgba(166,212,242,.5) !important}
+html:not(#sj) :is(hr,.proof){border-color:var(--sj-line) !important}
+
+/* ---- kartlar, düğmeler, hap etiketler: kartuş dili (3px), krem ince çizgi; gerçek daireler (adım numarası) yuvarlak kalır ---- */
+html:not(#sj) :is(.card,.price,.steps li,.steps4 li,.wcard,.wmore,.rev,.pcard,.callout,details,.w3 a,.live-work a){background:var(--sj-card) !important;border:1px solid var(--sj-line) !important;border-radius:3px !important;box-shadow:none !important}
+html:not(#sj) :is(.price.feat,.wcard:hover,.wmore:hover,.pcard:hover,.w3 a:hover,.live-work a:hover,details[open]){border-color:var(--sj-line-2) !important;transform:none !important}
+html:not(#sj) .callout{border-left:3px solid var(--sj-sky) !important}
+html:not(#sj) .mc{background:var(--sj-panel-d) !important;border:1px solid var(--sj-line-2) !important;border-radius:3px !important}
+html:not(#sj) .mc .badge{border-radius:2px !important;background:var(--sj-cream) !important;color:#12305c !important}
+html:not(#sj) .mc .go{color:var(--sj-sky-t) !important}
+html:not(#sj) .chips li{border-radius:3px !important;background:rgba(9,30,60,.35) !important;border-color:var(--sj-line) !important}
+html:not(#sj) .chips li.win{border-color:var(--sj-line-2) !important;background:rgba(243,230,200,.08) !important}
+html:not(#sj) .stars,html:not(#sj) .chips li.win::before{color:#f1c75b !important}
+html:not(#sj) .steps li::before{background:var(--sj-sky) !important;color:#0f2b55 !important}
+html:not(#sj) .steps4 li::before{color:var(--sj-sky-t) !important}
+html:not(#sj) :is(.final,.cta){background:var(--sj-panel-d) !important;border:1px solid var(--sj-line-2) !important;border-radius:3px !important}
+html:not(#sj) summary::after{color:var(--sj-sky-t) !important}
+html:not(#sj) :is(.card .tag,.steps .when,.more,.card a,.price a,.rev a){color:var(--sj-sky-t) !important}
+html:not(#sj) figure img{border-radius:3px !important;border-color:var(--sj-line) !important}
+html:not(#sj) :is(.wcard img,.w3 img,.mc img,.pcard img){border-radius:0 !important}
+html:not(#sj) code{background:rgba(9,30,60,.45) !important;border-color:var(--sj-line) !important;border-radius:3px !important}
+
+html:not(#sj) :is(.btn,.cta a,.qform .form-send){border-radius:3px !important;box-shadow:none !important;transform:none !important}
+html:not(#sj) :is(.btn-p,.cta a,.qform .form-send,body>.wrap>.btn){background:var(--sj-sky) !important;color:#0f2b55 !important;border-color:transparent !important}
+html:not(#sj) :is(.btn-p,.cta a,.qform .form-send,body>.wrap>.btn):hover{background:#abd9f3 !important}
+html:not(#sj) .btn-s{border-color:var(--sj-line-2) !important;color:var(--sj-ink) !important}
+html:not(#sj) .btn-s:hover{background:rgba(243,230,200,.1) !important}
+
+/* ---- teklif formu ---- */
+html:not(#sj) .qform .chip span{border-radius:3px !important;border-color:var(--sj-line-2) !important}
+html:not(#sj) .qform .chip input:checked+span{background:var(--sj-sky) !important;border-color:var(--sj-sky) !important;color:#0f2b55 !important}
+html:not(#sj) .qform :is(input[type=email],textarea){background:var(--sj-field) !important;border-color:var(--sj-line-2) !important;border-radius:3px !important}
+
+/* ---- 404: karatay yıldızı yerine rayın madalyonu, büyük krem 404 ---- */
+html:not(#sj) body>div.wrap>svg.star{display:none !important}
+html:not(#sj) body>div.wrap:has(>svg.star)::before{content:"";display:block;width:92px;height:92px;margin:0 auto 18px;background:url(/assets/sj-medallion-192.webp) center/contain no-repeat}
+html:not(#sj) body>div.wrap>.sub{color:#d6e2ee !important}
