@@ -152,6 +152,200 @@
 @media (min-width:1240px){#about .wlogos{grid-template-columns:repeat(8,auto);justify-content:space-between;gap:10px 20px}}
 @media (max-width:900px){#about .about-wrap.ab2{grid-template-columns:1fr;gap:24px}#about .ab-photo{max-width:240px}}
 @media (max-width:600px){#about .ab-photo{max-width:200px;border-radius:18px}#about .about-lead{font-size:1.04rem}#about .ab-facts{grid-template-columns:1fr 1fr;gap:14px 16px}#about .ab-facts b{font-size:.92rem}#about .ab-facts span{font-size:.8rem}#about .wlogos{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px}#about .wlogos li{height:46px}#about .about-clients{margin-top:34px}}
+
+/* ==== Selçuklu çini teması (3 Ara 2026) ====
+   Duvar: X/LinkedIn banner çinisi (satır içi SVG, 118px = 2x59px periyot); ray sırlı kobalt; paneller zengin lacivert-mavi,
+   çerçeve krem + kahve + ince altın çizgi; vurgu çininin gök mavisi. Kural: çini = mimari (duvar, kenar boşlukları,
+   bölüm araları); bütün metin düz panelde, kontrast >= 4.5:1. Ray ve paneller fiziksel olarak solda (RTL'de de).
+   "html:not(#sj)" öneki üstteki katmanları ve kış kurallarını (html.kis ... !important) yenmek için. */
+:root{--sj-wall:#5fa9d8;--sj-cream:#f3e6c8;--sj-ink:#f6ecd6;--sj-brown:#5a3b22;--sj-gold:#e3a52f;--sj-sky:#8ecbee;--sj-cobalt:#1d4fa8;
+ --sj-panel:#15386d;--sj-panel-d:#112f5e;
+ --sj-rail:#1f4f9e;--sj-rail-2:#1a4690;--sj-rail-sub:#d3e8f7;--sj-rail-em:#a9d6f3;--sj-rail-line:rgba(243,230,200,.24);
+ --sj-T:59px;--sj-m:59px;--sj-railw:236px;
+ --sj-tile:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='w' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.045' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='5'/%3E%3C/filter%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='3' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .98  0 0 0 0 .95  0 0 0 0 .85  0 0 0 .9 -.32'/%3E%3C/filter%3E%3Crect width='160' height='160' fill='%235fa9d8'/%3E%3Cg filter='url%28%23w%29' stroke='%235a3b22' stroke-width='3.5' stroke-linejoin='round'%3E%3Cpath d='M40.0 0.0L51.7 11.7L68.3 11.7L68.3 28.3L80.0 40.0L68.3 51.7L68.3 68.3L51.7 68.3L40.0 80.0L28.3 68.3L11.7 68.3L11.7 51.7L0.0 40.0L11.7 28.3L11.7 11.7L28.3 11.7Z' fill='%238ecbee'/%3E%3Cpath d='M120.0 0.0L131.7 11.7L148.3 11.7L148.3 28.3L160.0 40.0L148.3 51.7L148.3 68.3L131.7 68.3L120.0 80.0L108.3 68.3L91.7 68.3L91.7 51.7L80.0 40.0L91.7 28.3L91.7 11.7L108.3 11.7Z' fill='%237fbfe6'/%3E%3Cpath d='M40.0 80.0L51.7 91.7L68.3 91.7L68.3 108.3L80.0 120.0L68.3 131.7L68.3 148.3L51.7 148.3L40.0 160.0L28.3 148.3L11.7 148.3L11.7 131.7L0.0 120.0L11.7 108.3L11.7 91.7L28.3 91.7Z' fill='%239bd4f2'/%3E%3Cpath d='M120.0 80.0L131.7 91.7L148.3 91.7L148.3 108.3L160.0 120.0L148.3 131.7L148.3 148.3L131.7 148.3L120.0 160.0L108.3 148.3L91.7 148.3L91.7 131.7L80.0 120.0L91.7 108.3L91.7 91.7L108.3 91.7Z' fill='%2386c5ea'/%3E%3Cpath d='M0 -10l10 10-10 10-10-10z' fill='%23f3e6c8'/%3E%3Cpath d='M0 -4l4 4-4 4-4-4z' fill='%231d4fa8' stroke='none'/%3E%3Cpath d='M80 -10l10 10-10 10-10-10z' fill='%23f3e6c8'/%3E%3Cpath d='M80 -4l4 4-4 4-4-4z' fill='%231d4fa8' stroke='none'/%3E%3Cpath d='M160 -10l10 10-10 10-10-10z' fill='%23f3e6c8'/%3E%3Cpath d='M160 -4l4 4-4 4-4-4z' fill='%231d4fa8' stroke='none'/%3E%3Cpath d='M0 70l10 10-10 10-10-10z' fill='%23f3e6c8'/%3E%3Cpath d='M0 76l4 4-4 4-4-4z' fill='%231d4fa8' stroke='none'/%3E%3Cpath d='M80 70l10 10-10 10-10-10z' fill='%23f3e6c8'/%3E%3Cpath d='M80 76l4 4-4 4-4-4z' fill='%231d4fa8' stroke='none'/%3E%3Cpath d='M160 70l10 10-10 10-10-10z' fill='%23f3e6c8'/%3E%3Cpath d='M160 76l4 4-4 4-4-4z' fill='%231d4fa8' stroke='none'/%3E%3Cpath d='M0 150l10 10-10 10-10-10z' fill='%23f3e6c8'/%3E%3Cpath d='M0 156l4 4-4 4-4-4z' fill='%231d4fa8' stroke='none'/%3E%3Cpath d='M80 150l10 10-10 10-10-10z' fill='%23f3e6c8'/%3E%3Cpath d='M80 156l4 4-4 4-4-4z' fill='%231d4fa8' stroke='none'/%3E%3Cpath d='M160 150l10 10-10 10-10-10z' fill='%23f3e6c8'/%3E%3Cpath d='M160 156l4 4-4 4-4-4z' fill='%231d4fa8' stroke='none'/%3E%3C/g%3E%3Crect width='160' height='160' filter='url%28%23n%29' opacity='.5'/%3E%3C/svg%3E");
+ --sj-ring:0 0 0 2px var(--sj-brown)}
+/* sitenin vurgu tonları çininin gök mavisine çekilir (butonlar, filtreler, italik başlık parçaları) */
+:root:not(#sj){--acc:#8ecbee;--acc-h:#abd9f3;--lab-b:#a6d4f2;--acc-tq:#8ecbee}
+
+/* ---- duvar: banner mozaiği; sayfayla kayar ---- */
+html:not(#sj),html:not(#sj) body{background:var(--sj-wall) var(--sj-tile) 0 0/118px 118px repeat !important}
+html:not(#sj) body::before{display:none !important}
+
+/* ---- kartuş paneller: düz zengin lacivert-mavi, krem bant + kahve dış çizgi + içte ince altın çizgi ---- */
+html:not(#sj) .tf2,html:not(#sj) main>section,html:not(#sj) footer.ft2{
+ background:var(--sj-panel) !important;border:3px solid var(--sj-cream) !important;border-radius:3px !important;
+ box-shadow:var(--sj-ring) !important;outline:1.5px solid var(--sj-gold) !important;outline-offset:-8px !important;
+ clip-path:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+html:not(#sj) main>section::before,html:not(#sj) main>section::after{display:none !important}
+html:not(#sj) main>section+section{border-top:3px solid var(--sj-cream) !important}
+html:not(#sj) footer.ft2{background:var(--sj-panel-d) !important}
+
+/* ---- hero: video, aynı çerçeve (kaplama katmanıyla) ---- */
+html:not(#sj) .hero{border-radius:3px !important;box-shadow:var(--sj-ring) !important;background:var(--sj-panel-d) !important}
+html:not(#sj) .hero::before{display:none !important}
+html:not(#sj) #home::after{content:"" !important;display:block !important;position:absolute !important;inset:0 !important;border-radius:3px !important;pointer-events:none !important;z-index:5 !important;
+ box-shadow:inset 0 0 0 3px var(--sj-cream),inset 0 0 0 7px var(--sj-panel),inset 0 0 0 8.5px var(--sj-gold) !important}
+html:not(#sj) .hero .topbar{background:var(--sj-panel) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;border:1px solid rgba(243,230,200,.6) !important;border-radius:3px !important;box-shadow:none !important;color:var(--sj-ink) !important}
+html:not(#sj) .hero .topbar .tb-go{border-radius:2px !important;background:var(--sj-cream) !important;color:#12305c !important}
+html:not(#sj) .hero-pause{background:var(--sj-panel) !important;border-color:rgba(243,230,200,.6) !important}
+
+/* ---- tipografi: büyük başlıklar krem, italik parçalar çini mavisi ---- */
+html:not(#sj) .sec-title,html:not(#sj) .mc-body h3,html:not(#sj) .ay-body h3,html:not(#sj) .gn-body h3,html:not(#sj) .feature h3,html:not(#sj) .contact .sec-title,html:not(#sj) .rv2 blockquote,html:not(#sj) .sn-text h3{color:var(--sj-ink) !important}
+html:not(#sj) .sec-title em,html:not(#sj) h3 em,html:not(#sj) .mc-body h3 em{color:var(--sj-sky) !important}
+html:not(#sj) .eyebrow::before{width:6px !important;height:6px !important;border-radius:0 !important;transform:rotate(45deg) !important;background:var(--sj-cobalt) !important;box-shadow:0 0 0 2px var(--sj-cream) !important;margin-inline-end:12px !important;margin-inline-start:2px !important}
+html:not(#sj) #about .ab-facts li:first-child{border-top-color:var(--sj-sky) !important}
+
+/* ---- içerik: kartlar, düğmeler, hap etiketler kartuş diline (3px); gerçek daireler (oynat, ses, nokta) yuvarlak kalır;
+        Aydınlıkevler telefon maketleri telefon olduğu için yuvarlak kalır ---- */
+html:not(#sj) :is(.btn,.btn-grad,.tf2-logos li,.mc-feature,.mc-media,.ay-feature,.gn-feature,.gn-stage,.ay-new,.mc-cta,.ay-tag,.ay-btn,.ay-btn2,.gn-soon,.gn-btn,.uf,.ugc-filter .uf,.card,.thumb .pill,.thumb .spec,.sn-id img,.sn-follow,.sn-card,.feature,.feature .media,.media .pill,.spots span,.watch-alt,.rv-strip,.rv-cta,.rv2,.ct3-form,.chip span,.form-send,.social-cta,.ft-cta,.ft-icons a,.ab-photo,.wl-icon img,.wel-card,.wel-chip,.wel-close){border-radius:3px !important}
+html:not(#sj) #cform :is(input[type=email],input[type=text],textarea){border-radius:3px !important}
+html:not(#sj) :is(.btn-grad,.form-send,.rv-cta,.ft-cta,.uf.on,.mc-cta,.ay-btn,.gn-btn,.sn-follow,.tb-go){box-shadow:none !important}
+html:not(#sj) #contact .contact.ct3{background:none !important;border:0 !important;box-shadow:none !important;border-radius:0 !important;padding:0 !important;outline:0 !important}
+html:not(#sj) #seljaris.slj-new{background:#143c72 !important;box-shadow:none !important;border:1px solid rgba(243,230,200,.22) !important;border-radius:3px !important}
+html:not(#sj) #seljaris .sn-card{background:var(--sj-panel) !important}
+
+/* ---- CITRINE şeridi: iki panel arasında duvara asılı küçük kartuş ---- */
+html:not(#sj) .chstrip{background:var(--sj-panel) !important;border:3px solid var(--sj-cream) !important;border-radius:3px !important;
+ box-shadow:var(--sj-ring),inset 0 0 0 4px var(--sj-panel),inset 0 0 0 5.5px var(--sj-gold) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+html:not(#sj) .chstrip:hover{transform:none !important}
+
+/* ---- footer logosu: raydaki madalyon + banner'daki ad ---- */
+html:not(#sj) .ft-logo{gap:14px !important}
+html:not(#sj) .ft-logo .sj-mark{width:54px !important;height:54px !important;flex:none}
+html:not(#sj) .ft-logo span{font:400 30px/1 "Instrument Serif",Georgia,serif !important;color:var(--sj-ink) !important;letter-spacing:0 !important}
+html:not(#sj) .ft-logo span em{font-style:italic !important;color:var(--sj-sky) !important}
+
+/* ---- açılış yükleyicisi: çini duvar üstünde durağan kartuş (dönme yok) ---- */
+html:not(#sj) #loader{background:var(--sj-wall) var(--sj-tile) 0 0/118px 118px repeat !important}
+html:not(#sj) #loader .loader-motif{animation:none !important;width:150px !important;height:150px !important;padding:22px !important;background:var(--sj-panel) !important;border:3px solid var(--sj-cream) !important;border-radius:3px !important;box-shadow:var(--sj-ring) !important;outline:1.5px solid var(--sj-gold) !important;outline-offset:-8px !important}
+html:not(#sj) #loader .loader-motif g{stroke:var(--sj-cream) !important}
+
+/* ---- ilk ziyaret karşılama kartı ---- */
+html:not(#sj) #welcome{background:rgba(9,30,60,.66) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+html:not(#sj) .wel-card{background:var(--sj-panel) !important;border:3px solid var(--sj-cream) !important;box-shadow:var(--sj-ring) !important;outline:1.5px solid var(--sj-gold) !important;outline-offset:-8px !important}
+html:not(#sj) .wel-card h2{color:var(--sj-ink) !important}
+html:not(#sj) .wel-eyebrow{color:#a6d4f2 !important}
+html:not(#sj) .wel-sub{color:#dde9f6 !important}
+html:not(#sj) .wel-chip{background:transparent !important;border:1px solid rgba(243,230,200,.5) !important;color:var(--sj-ink) !important;box-shadow:none !important}
+html:not(#sj) .wel-chip:hover,html:not(#sj) .wel-chip:focus-visible{background:rgba(243,230,200,.1) !important;border-color:var(--sj-cream) !important;transform:none !important}
+html:not(#sj) .wel-close{background:transparent !important;border:1px solid rgba(243,230,200,.45) !important;color:var(--sj-ink) !important}
+html:not(#sj) .wel-skip{color:#dde9f6 !important}
+
+/* ================= MASAÜSTÜ (>=880): sırlı çini ray + duvar ================= */
+@media (min-width:880px){
+ html:not(#sj) header.nav{top:var(--sj-m) !important;left:var(--sj-m) !important;bottom:var(--sj-m) !important;height:auto !important;width:var(--sj-railw) !important;
+  border-radius:3px !important;background:radial-gradient(130% 55% at 25% 0%,rgba(255,255,255,.07),transparent 70%),linear-gradient(180deg,var(--sj-rail),var(--sj-rail-2)) var(--sj-rail) !important;
+  border:3px solid var(--sj-cream) !important;box-shadow:var(--sj-ring) !important;outline:1.5px solid var(--sj-gold) !important;outline-offset:-8px !important;
+  -webkit-backdrop-filter:none !important;backdrop-filter:none !important;overflow:hidden !important;animation:none !important}
+ html:not(#sj) header.nav::before,html:not(#sj) header.nav::after,html:not(#sj) header.nav .nav-inner::before,html:not(#sj) header.nav .nav-inner::after{display:none !important}
+ html:not(#sj) header.nav .nav-inner{padding:24px 18px 16px !important}
+ html:not(#sj) header.nav .brand{flex-direction:column !important;align-items:center !important;text-align:center !important;gap:12px !important;background:none !important;border:0 !important;border-radius:0 !important;box-shadow:none !important;padding:0 0 18px !important;margin:0 !important;height:auto !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+ html:not(#sj) header.nav .brand-mark{display:block !important;width:100px !important;height:100px !important;flex:0 0 auto !important;background:none !important;border:0 !important;border-radius:0 !important;box-shadow:none !important;filter:none !important;clip-path:none !important}
+ html:not(#sj) header.nav .brand-wm{display:flex !important;flex-direction:column !important;align-items:center !important}
+ html:not(#sj) header.nav .brand-wm i{margin-top:9px !important;font:500 9.5px/1.35 "IBM Plex Mono",ui-monospace,monospace !important;letter-spacing:.06em !important;text-transform:uppercase !important;color:var(--sj-rail-sub) !important;white-space:normal !important;text-align:center !important}
+ html:not(#sj) header.nav .nav-links{margin:0 !important;padding-top:18px !important;gap:2px !important;background:linear-gradient(90deg,transparent,var(--sj-rail-line) 30%,transparent 46%,transparent 54%,var(--sj-rail-line) 70%,transparent) top/100% 1px no-repeat !important}
+ html:not(#sj) header.nav .nav-links::before{content:"" !important;display:block !important;position:absolute !important;left:50% !important;top:-3px !important;bottom:auto !important;width:6px !important;height:6px !important;border-radius:0 !important;transform:translateX(-50%) rotate(45deg) !important;background:var(--sj-panel) !important;box-shadow:0 0 0 2px var(--sj-cream) !important}
+ html:not(#sj) header.nav .nav-links>a{display:flex !important;align-items:center !important;gap:12px !important;padding:9px 10px !important;min-height:40px !important;border:0 !important;border-radius:3px !important;background:transparent !important;box-shadow:none !important;
+  font:500 15px/1.3 Inter,system-ui,sans-serif !important;letter-spacing:0 !important;color:var(--sj-ink) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;text-shadow:none !important}
+ html:not(#sj) header.nav .nav-links>a::before{content:"" !important;display:block !important;flex:0 0 auto !important;width:6px !important;height:6px !important;min-width:0 !important;margin:0 2px 0 3px !important;transform:rotate(45deg) !important;border:1px solid rgba(243,230,200,.6) !important;background:transparent !important;opacity:1 !important;box-shadow:none !important}
+ html:not(#sj) header.nav .nav-links>a::after{display:none !important}
+ html:not(#sj) header.nav .nav-links>a:hover{background:rgba(243,230,200,.1) !important;color:#fff !important}
+ html:not(#sj) header.nav .nav-links>a.active{background:rgba(10,30,62,.32) !important;color:#fff !important}
+ html:not(#sj) header.nav .nav-links>a.active::before{background:var(--sj-panel) !important;border:0 !important;box-shadow:0 0 0 2px var(--sj-cream) !important}
+ html:not(#sj) header.nav .nav-ctas{margin-top:14px !important;padding-top:14px !important;border-top:1px solid var(--sj-rail-line) !important}
+ html:not(#sj) header.nav .nav-links .nav-cta.case-nav{height:40px !important;border-radius:3px !important;background:transparent !important;border:1px solid rgba(243,230,200,.65) !important;color:var(--sj-ink) !important;box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;font:600 14px/1 Inter,system-ui,sans-serif !important}
+ html:not(#sj) header.nav .nav-links .nav-cta.case-nav:hover{background:rgba(243,230,200,.1) !important}
+ html:not(#sj) header.nav .nav-links .nav-cta.case-nav .cc-mag{color:var(--sj-cream) !important}
+ html:not(#sj) header.nav .nav-right{border-top:0 !important;padding-top:0 !important;gap:12px !important}
+ html:not(#sj) header.nav .nav-studio{background:none !important;border:0 !important;border-top:1px solid var(--sj-rail-line) !important;border-radius:0 !important;box-shadow:none !important;padding:14px 2px 2px !important;margin:0 !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;color:var(--sj-ink) !important}
+ html:not(#sj) header.nav .nav-studio :is(b,span,a){color:var(--sj-ink) !important}
+ html:not(#sj) header.nav .nav-studio .ns-star{color:#f1c75b !important}
+ html:not(#sj) header.nav .ns-social a{border-radius:3px !important;background:transparent !important;border:1px solid rgba(243,230,200,.4) !important;color:var(--sj-ink) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+ html:not(#sj) header.nav .ns-social a:hover{border-color:var(--sj-cream) !important;background:rgba(243,230,200,.1) !important}
+ html:not(#sj) header.nav .lang{background:transparent !important;border:1px solid rgba(243,230,200,.4) !important;border-radius:3px !important;box-shadow:none !important;padding:2px !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+ html:not(#sj) header.nav .lang-btn{border-radius:2px !important;background:transparent !important;color:var(--sj-ink) !important;box-shadow:none !important;font:600 11px/1 Inter,system-ui,sans-serif !important;letter-spacing:.06em !important}
+ html:not(#sj) header.nav .lang-btn.active{background:var(--sj-cream) !important;color:#12305c !important}
+ html:not(#sj) header.nav .nav-right::after{color:var(--sj-ink) !important;opacity:1 !important;text-align:center}
+}
+/* ad: "Eray" krem, "Balat" italik (banner) — her genişlikte */
+html:not(#sj) header.nav .brand-wm b{font-size:0 !important;line-height:1 !important;letter-spacing:0 !important;white-space:nowrap !important}
+html:not(#sj) header.nav .brand-wm b::before{content:"Eray\00a0" !important;font:400 32px/1 "Instrument Serif",Georgia,serif !important;color:var(--sj-ink) !important;letter-spacing:0 !important}
+html:not(#sj) header.nav .brand-wm b::after{content:"Balat" !important;font:italic 400 32px/1 "Instrument Serif",Georgia,serif !important;color:var(--sj-rail-em) !important;letter-spacing:0 !important}
+html:not(#sj) .sj-mark{display:block !important;width:100% !important;height:100% !important;color:inherit !important;filter:none !important}
+
+/* ---- duvar kenarı çini ızgarasına oturur ----
+   >=1280: kenar boşlukları tam bir çini (59px) → her boşlukta tam yıldız sütunu; ray 4 çini genişliğinde (236px).
+   880-1279: yarım çini (29.5px), boşluk tam haç+mücevher sırasının ortasına denk gelir; ray 3.5 çini (206.5px).
+   Panel genişliği round() ile 59px katına yuvarlanır ki sağ kenar da ızgaraya otursun (round desteklenmezse calc yedeği). */
+@media (min-width:1280px){
+ html:not(#sj),html:not(#sj) body{background-position:0 0 !important}
+ html:not(#sj) body{padding-left:calc(2*var(--sj-m) + var(--sj-railw)) !important}
+ html:not(#sj) .hero-wrap{padding:var(--sj-m) 0 0 0 !important}
+ html:not(#sj) .hero{margin:0 auto 0 0 !important;width:calc(100% - var(--sj-m)) !important;width:round(down,100% - var(--sj-m),var(--sj-T)) !important;
+  height:calc(100vh - 2*var(--sj-m)) !important;height:round(down,100vh - 2*var(--sj-m),var(--sj-T)) !important;min-height:0 !important}
+ html:not(#sj) :is(.tf2,main>section,footer.ft2,.chwrap){width:calc(100% - var(--sj-m)) !important;width:round(down,100% - var(--sj-m),var(--sj-T)) !important;max-width:none !important;margin:var(--sj-T) auto 0 0 !important}
+ html:not(#sj) footer.ft2{margin-bottom:var(--sj-m) !important}
+}
+@media (min-width:880px) and (max-width:1279.98px){
+ :root{--sj-m:29.5px;--sj-railw:206.5px}
+ html:not(#sj),html:not(#sj) body{background-position:14.75px 14.75px !important}
+ html:not(#sj) body{padding-left:calc(2*var(--sj-m) + var(--sj-railw)) !important}
+ html:not(#sj) .hero-wrap{padding:var(--sj-m) 0 0 0 !important}
+ html:not(#sj) .hero{margin:0 auto 0 0 !important;width:calc(100% - var(--sj-m)) !important;width:calc(round(down,100%,var(--sj-T)) - var(--sj-m)) !important;
+  height:calc(100vh - 2*var(--sj-m)) !important;height:calc(round(down,100vh - 44.25px,var(--sj-T)) - 14.75px) !important;min-height:0 !important}
+ html:not(#sj) :is(.tf2,main>section,footer.ft2,.chwrap){width:calc(100% - var(--sj-m)) !important;width:calc(round(down,100%,var(--sj-T)) - var(--sj-m)) !important;max-width:none !important;margin:var(--sj-T) auto 0 0 !important}
+ html:not(#sj) footer.ft2{margin-bottom:var(--sj-m) !important}
+ html:not(#sj) header.nav .nav-inner{padding:20px 14px 14px !important}
+ html:not(#sj) header.nav .brand-mark{width:84px !important;height:84px !important}
+}
+@media (min-width:880px){
+ html:not(#sj) .tf2{padding:24px clamp(24px,3.4vw,56px) !important}
+ html:not(#sj) main{max-width:none !important;margin:0 !important;padding:0 !important}
+ html:not(#sj) main>section{padding:clamp(60px,6.4vw,96px) clamp(24px,3.4vw,56px) !important}
+ html:not(#sj) .chwrap{padding:0 !important}
+}
+/* kısa ekranlarda madalyon küçülür, menü sığar */
+@media (min-width:880px) and (max-height:860px){
+ html:not(#sj) header.nav .brand-mark{width:76px !important;height:76px !important}
+ html:not(#sj) header.nav .nav-inner{padding-top:16px !important}
+ html:not(#sj) header.nav .brand{gap:9px !important;padding-bottom:14px !important}
+ html:not(#sj) header.nav .brand-wm b::before,html:not(#sj) header.nav .brand-wm b::after{font-size:28px !important}
+ html:not(#sj) header.nav .nav-links>a{min-height:36px !important;padding:7px 10px !important}
+}
+@media (min-width:880px) and (max-height:760px){
+ html:not(#sj) header.nav{top:29.5px !important;bottom:29.5px !important}
+ html:not(#sj) header.nav .brand-mark{width:56px !important;height:56px !important}
+ html:not(#sj) header.nav .brand-wm i{display:none !important}
+}
+
+/* ================= MOBİL / TABLET (<880): ray rengi üst bar + tam genişlik paneller, aralarında çini frizler ================= */
+@media (max-width:879.98px){
+ html:not(#sj) header.nav{background:var(--sj-rail) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;border:0 !important;border-bottom:3px solid var(--sj-cream) !important;box-shadow:0 2px 0 var(--sj-brown) !important;border-radius:0 !important}
+ html:not(#sj) header.nav .brand{background:none !important;border:0 !important;box-shadow:none !important;padding:0 !important;gap:10px !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;border-radius:0 !important}
+ html:not(#sj) header.nav .brand-mark{display:block !important;width:44px !important;height:44px !important;flex:0 0 44px !important;background:none !important;border:0 !important;border-radius:0 !important;box-shadow:none !important;filter:none !important}
+ html:not(#sj) header.nav .brand-wm{display:flex !important}
+ html:not(#sj) header.nav .brand-wm i{display:none !important}
+ html:not(#sj) header.nav .brand-wm b::before,html:not(#sj) header.nav .brand-wm b::after{font-size:25px !important}
+ html:not(#sj) header.nav .lang{background:transparent !important;border:1px solid rgba(243,230,200,.45) !important;border-radius:3px !important;box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+ html:not(#sj) header.nav .lang-btn{border-radius:2px !important;background:transparent !important;color:var(--sj-ink) !important;box-shadow:none !important}
+ html:not(#sj) header.nav .lang-btn.active{background:var(--sj-cream) !important;color:#12305c !important}
+ html:not(#sj) header.nav .nav-toggle{border-radius:3px !important;background:transparent !important;border:1px solid rgba(243,230,200,.6) !important;color:var(--sj-ink) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+ html:not(#sj) header.nav .nav-links{background:var(--sj-rail) !important;border-top:1px solid var(--sj-rail-line) !important;border-bottom:3px solid var(--sj-cream) !important;box-shadow:0 2px 0 var(--sj-brown) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+ html:not(#sj) header.nav .nav-links>a{background:transparent !important;border:0 !important;border-bottom:1px solid var(--sj-rail-line) !important;border-radius:0 !important;box-shadow:none !important;color:var(--sj-ink) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+ html:not(#sj) header.nav .nav-links>a.active{color:#fff !important;background:rgba(10,30,62,.3) !important}
+ html:not(#sj) header.nav .nav-links .nav-cta{border-radius:3px !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;box-shadow:none !important}
+ html:not(#sj) header.nav .nav-links .nav-cta.quote-nav{background:var(--sj-cream) !important;color:#12305c !important;border:0 !important}
+ html:not(#sj) header.nav .nav-links .nav-cta.case-nav{background:transparent !important;border:1px solid rgba(243,230,200,.6) !important;color:var(--sj-ink) !important}
+ html:not(#sj) header.nav .nav-links .nav-cta.case-nav .cc-mag{color:var(--sj-cream) !important}
+ html:not(#sj) .hero-wrap{padding-left:10px !important;padding-right:10px !important}
+ html:not(#sj) .tf2{width:auto !important;max-width:none !important;margin:28px 0 0 !important;border-left:0 !important;border-right:0 !important;border-radius:0 !important}
+ html:not(#sj) main{max-width:none !important;padding:0 !important;margin:0 !important}
+ html:not(#sj) main>section{margin-top:28px !important;padding:56px 18px !important;border-left:0 !important;border-right:0 !important;border-radius:0 !important}
+ html:not(#sj) :is(.tf2,main>section,footer.ft2){outline:0 !important;box-shadow:0 2px 0 var(--sj-brown),0 -2px 0 var(--sj-brown),inset 0 4px 0 var(--sj-panel),inset 0 -4px 0 var(--sj-panel),inset 0 5.5px 0 var(--sj-gold),inset 0 -5.5px 0 var(--sj-gold) !important}
+ html:not(#sj) footer.ft2{margin:28px 0 0 !important;border-left:0 !important;border-right:0 !important;border-bottom:0 !important;border-radius:0 !important;box-shadow:0 -2px 0 var(--sj-brown),inset 0 4px 0 var(--sj-panel-d),inset 0 5.5px 0 var(--sj-gold) !important}
+ html:not(#sj) .chwrap{margin-top:28px !important}
+}
+
 </style>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.mp4*"}},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.m4a"}},{"not":{"href_matches":"/files/*"}},{"not":{"href_matches":"/tr/files/*"}},{"not":{"selector_matches":"[data-vid],[data-vid-into],[download]"}}]},"eagerness":"moderate"}]}</script>
 <link href="https://eraybalat.com/es/" rel="canonical"/><link href="https://eraybalat.com/" hreflang="en" rel="alternate"/><link href="https://eraybalat.com/tr/" hreflang="tr" rel="alternate"/><link href="https://eraybalat.com/fr/" hreflang="fr" rel="alternate"/><link href="https://eraybalat.com/de/" hreflang="de" rel="alternate"/><link href="https://eraybalat.com/it/" hreflang="it" rel="alternate"/><link href="https://eraybalat.com/es/" hreflang="es" rel="alternate"/><link href="https://eraybalat.com/pt/" hreflang="pt" rel="alternate"/><link href="https://eraybalat.com/fi/" hreflang="fi" rel="alternate"/><link href="https://eraybalat.com/zh/" hreflang="zh" rel="alternate"/><link href="https://eraybalat.com/ja/" hreflang="ja" rel="alternate"/><link href="https://eraybalat.com/ko/" hreflang="ko" rel="alternate"/><link href="https://eraybalat.com/ar/" hreflang="ar" rel="alternate"/><link href="https://eraybalat.com/" hreflang="x-default" rel="alternate"/><script>window.__formT={"sending": "Enviando…", "ok": "✓ ¡Gracias! Te respondo muy pronto.", "fail": "No se pudo enviar. Escríbeme directamente a eray@eraybalat.com.", "neterr": "Error de red. Escríbeme directamente a eray@eraybalat.com.", "notready": "Formulario no disponible. Escríbeme a eray@eraybalat.com."};</script>
@@ -185,7 +379,7 @@
 </div>
 <header class="nav">
 <div class="nav-inner">
-<a aria-label="Eray Balat — Director and Creative Producer, back to top" class="brand" href="#home" id="brandTop"><span aria-hidden="true" class="brand-mark"><svg height="36" viewbox="0 0 120 120" width="36" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="currentColor" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="7"><path d="M51.971 18.029L60 10L88.749 38.749"></path><path d="M101.971 51.971L110 60L81.251 88.749"></path><path d="M68.029 101.971L60 110L31.251 81.251"></path><path d="M18.029 68.029L10 60L38.749 31.251"></path><path d="M24.64 36.01L24.64 24.64L65.29 24.64"></path><path d="M83.99 24.64L95.36 24.64L95.36 65.29"></path><path d="M95.36 83.99L95.36 95.36L54.71 95.36"></path><path d="M36.01 95.36L24.64 95.36L24.64 54.71"></path></g></svg></span><span class="brand-wm"><b>ERAY BALAT</b><i lang="en">Director · Creative Producer</i></span></a>
+<a aria-label="Eray Balat — Director and Creative Producer, back to top" class="brand" href="#home" id="brandTop"><span aria-hidden="true" class="brand-mark"><svg aria-hidden="true" class="sj-mark" focusable="false" height="36" viewbox="0 0 120 120" width="36"><defs><clippath id="sjClip"><path d="M60.0 13.5L73.6 27.1L92.9 27.1L92.9 46.4L106.5 60.0L92.9 73.6L92.9 92.9L73.6 92.9L60.0 106.5L46.4 92.9L27.1 92.9L27.1 73.6L13.5 60.0L27.1 46.4L27.1 27.1L46.4 27.1Z"></path></clippath><filter height="110%" id="sjWob" width="110%" x="-5%" y="-5%"><feturbulence basefrequency=".05" numoctaves="2" seed="4" type="fractalNoise"></feturbulence><fedisplacementmap in="SourceGraphic" scale="2.4"></fedisplacementmap></filter></defs><g filter="url(#sjWob)"><path d="M60.0 1.0L77.3 18.3L101.7 18.3L101.7 42.7L119.0 60.0L101.7 77.3L101.7 101.7L77.3 101.7L60.0 119.0L42.7 101.7L18.3 101.7L18.3 77.3L1.0 60.0L18.3 42.7L18.3 18.3L42.7 18.3Z" fill="#5a3b22"></path><path d="M60.0 3.0L76.7 19.7L100.3 19.7L100.3 43.3L117.0 60.0L100.3 76.7L100.3 100.3L76.7 100.3L60.0 117.0L43.3 100.3L19.7 100.3L19.7 76.7L3.0 60.0L19.7 43.3L19.7 19.7L43.3 19.7Z" fill="#f3e6c8"></path><path d="M60.0 8.5L75.1 23.6L96.4 23.6L96.4 44.9L111.5 60.0L96.4 75.1L96.4 96.4L75.1 96.4L60.0 111.5L44.9 96.4L23.6 96.4L23.6 75.1L8.5 60.0L23.6 44.9L23.6 23.6L44.9 23.6Z" fill="#3fb3dc"></path><path d="M60.0 12.0L74.1 26.1L93.9 26.1L93.9 45.9L108.0 60.0L93.9 74.1L93.9 93.9L74.1 93.9L60.0 108.0L45.9 93.9L26.1 93.9L26.1 74.1L12.0 60.0L26.1 45.9L26.1 26.1L45.9 26.1Z" fill="#0a2a52"></path></g><image clip-path="url(#sjClip)" height="96" href="/assets/eray-atli-224.jpg" preserveaspectratio="xMidYMid slice" width="96" x="12" y="12"/></svg></span><span class="brand-wm"><b>ERAY BALAT</b><i lang="en">Director · Creative Producer</i></span></a>
 <nav class="nav-links" id="navlinks">
 <a href="#featured">Destacado</a>
 <a href="#ugc">Anuncios &amp; UGC</a>
@@ -444,7 +638,7 @@
 <footer class="ft2">
 <div class="ft-grid">
 <div class="ft-brand">
-<a aria-label="Eray Balat, volver arriba" class="ft-logo" href="#home"><svg aria-hidden="true" fill="none" height="34" stroke="currentColor" stroke-width="9" viewbox="0 0 120 120" width="34"><path d="M51.971 18.029L60 10L88.749 38.749"></path><path d="M101.971 51.971L110 60L81.251 88.749"></path><path d="M68.029 101.971L60 110L31.251 81.251"></path><path d="M18.029 68.029L10 60L38.749 31.251"></path><path d="M24.64 36.01L24.64 24.64L65.29 24.64"></path><path d="M83.99 24.64L95.36 24.64L95.36 65.29"></path><path d="M95.36 83.99L95.36 95.36L54.71 95.36"></path><path d="M36.01 95.36L24.64 95.36L24.64 54.71"></path></svg><span>Eray Balat</span></a>
+<a aria-label="Eray Balat, volver arriba" class="ft-logo" href="#home"><svg aria-hidden="true" class="sj-mark" focusable="false" height="36" viewbox="0 0 120 120" width="36"><defs><clippath id="sjClipF"><path d="M60.0 13.5L73.6 27.1L92.9 27.1L92.9 46.4L106.5 60.0L92.9 73.6L92.9 92.9L73.6 92.9L60.0 106.5L46.4 92.9L27.1 92.9L27.1 73.6L13.5 60.0L27.1 46.4L27.1 27.1L46.4 27.1Z"></path></clippath><filter height="110%" id="sjWobF" width="110%" x="-5%" y="-5%"><feturbulence basefrequency=".05" numoctaves="2" seed="4" type="fractalNoise"></feturbulence><fedisplacementmap in="SourceGraphic" scale="2.4"></fedisplacementmap></filter></defs><g filter="url(#sjWobF)"><path d="M60.0 1.0L77.3 18.3L101.7 18.3L101.7 42.7L119.0 60.0L101.7 77.3L101.7 101.7L77.3 101.7L60.0 119.0L42.7 101.7L18.3 101.7L18.3 77.3L1.0 60.0L18.3 42.7L18.3 18.3L42.7 18.3Z" fill="#5a3b22"></path><path d="M60.0 3.0L76.7 19.7L100.3 19.7L100.3 43.3L117.0 60.0L100.3 76.7L100.3 100.3L76.7 100.3L60.0 117.0L43.3 100.3L19.7 100.3L19.7 76.7L3.0 60.0L19.7 43.3L19.7 19.7L43.3 19.7Z" fill="#f3e6c8"></path><path d="M60.0 8.5L75.1 23.6L96.4 23.6L96.4 44.9L111.5 60.0L96.4 75.1L96.4 96.4L75.1 96.4L60.0 111.5L44.9 96.4L23.6 96.4L23.6 75.1L8.5 60.0L23.6 44.9L23.6 23.6L44.9 23.6Z" fill="#3fb3dc"></path><path d="M60.0 12.0L74.1 26.1L93.9 26.1L93.9 45.9L108.0 60.0L93.9 74.1L93.9 93.9L74.1 93.9L60.0 108.0L45.9 93.9L26.1 93.9L26.1 74.1L12.0 60.0L26.1 45.9L26.1 26.1L45.9 26.1Z" fill="#0a2a52"></path></g><image clip-path="url(#sjClipF)" height="96" href="/assets/eray-atli-224.jpg" preserveaspectratio="xMidYMid slice" width="96" x="12" y="12"/></svg><span>Eray <em>Balat</em></span></a>
 <p>Director y productor creativo en Kayseri, Turquía. Películas de producto, anuncios, documentales y videoclips para clientes en EE. UU., Europa y Turquía.</p>
 <a class="ft-cta" href="#contact">Pide presupuesto →</a>
 </div>
