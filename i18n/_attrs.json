@@ -376,5 +376,31 @@
     "ja": "Aydınlıkevler 175 の事例を開く",
     "ko": "Aydınlıkevler 175 사례 열기",
     "ar": "افتح دراسة حالة Aydınlıkevler 175"
+  },
+  "Open the documentary work": {
+    "tr": "Belgesel işlerini aç",
+    "fr": "Ouvrir les travaux documentaires",
+    "de": "Dokumentarfilme öffnen",
+    "it": "Apri i lavori documentari",
+    "es": "Abrir los trabajos documentales",
+    "pt": "Abrir os trabalhos documentais",
+    "fi": "Avaa dokumenttityöt",
+    "zh": "打开纪录片作品",
+    "ja": "ドキュメンタリー作品を開く",
+    "ko": "다큐멘터리 작업 열기",
+    "ar": "افتح الأعمال الوثائقية"
+  },
+  "Cover of the documentary FLAWLESS": {
+    "tr": "FLAWLESS belgeselinin kapağı",
+    "fr": "Affiche du documentaire FLAWLESS",
+    "de": "Titelbild des Dokumentarfilms FLAWLESS",
+    "it": "Copertina del documentario FLAWLESS",
+    "es": "Portada del documental FLAWLESS",
+    "pt": "Capa do documentário FLAWLESS",
+    "fi": "Dokumentin FLAWLESS kansikuva",
+    "zh": "纪录片《FLAWLESS》封面",
+    "ja": "ドキュメンタリー『FLAWLESS』のカバー",
+    "ko": "다큐멘터리 FLAWLESS 표지",
+    "ar": "غلاف الفيلم الوثائقي FLAWLESS"
   }
 }

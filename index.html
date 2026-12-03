@@ -376,6 +376,13 @@ html:not(#sj) .sj-mark{display:block !important;width:100% !important;height:100
  html:not(#sj) .chwrap{margin-top:28px !important}
 }
 
+
+/* ---- belgesel öne çıkanı (3 Ara 2026): FLAWLESS kapağı + üç film karesi; /documentary/ sayfasının önizlemesi ---- */
+.dc-feature .mc-media{display:flex;flex-direction:column;aspect-ratio:auto}
+.dc-feature .mc-media>img.dc-cover{flex:1 1 auto;min-height:0;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.dc-feature .dc-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px;background:#0f2b55}
+.dc-feature .dc-strip img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid rgba(243,230,200,.55);border-radius:2px}
+.dc-feature .mc-media:hover .dc-strip img{transform:none}
 </style>
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.mp4*"}},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.m4a"}},{"not":{"href_matches":"/files/*"}},{"not":{"href_matches":"/tr/files/*"}},{"not":{"selector_matches":"[data-vid],[data-vid-into],[download]"}}]},"eagerness":"moderate"}]}</script>
 </head>
@@ -514,6 +521,17 @@ html:not(#sj) .sj-mark{display:block !important;width:100% !important;height:100
         <p class="ay-sub" data-en="A dark fable, shot like a worn 1980s tape" data-tr="Yıpranmış bir 80'ler bandı gibi çekilmiş karanlık masal">A dark fable, shot like a worn 1980s tape</p>
         <p data-en="The Moon's light is a candle, and one night it goes out. Blocked in Blender, then made with generative models on fal at the Generative Media Hackathon Istanbul." data-tr="Ay'ın ışığı bir mumdur ve bir gece söner. Kadrajlar Blender'da kuruldu, film Generative Media Hackathon İstanbul'da fal üzerindeki üretken modellerle yapıldı.">The Moon's light is a candle, and one night it goes out. Blocked in Blender, then made with generative models on fal at the Generative Media Hackathon Istanbul.</p>
         <a class="btn btn-grad mc-cta" href="/moons-candle/" data-en="Watch the full film →" data-tr="Filmin tamamını izle →">Watch the full film →</a>
+      </div>
+    </article>
+    <article class="mc-feature dc-feature reveal" id="documentary">
+      <a class="mc-media" href="/documentary/" aria-label="Open the documentary work"><img class="dc-cover" src="/documentary/v/1ufJ0az67v0.jpg?v=3" width="1280" height="720" alt="Cover of the documentary FLAWLESS" loading="lazy" decoding="async" /><span class="dc-strip" aria-hidden="true"><img src="/documentary/v/e03z7CpMMfc.jpg?v=3" width="960" height="540" alt="" loading="lazy" decoding="async" /><img src="/documentary/v/74d4u-aRZPQ.jpg?v=3" width="960" height="540" alt="" loading="lazy" decoding="async" /><img src="/documentary/v/gLDKC20MErs.jpg?v=3" width="960" height="540" alt="" loading="lazy" decoding="async" /></span></a>
+      <div class="mc-body">
+        <div class="ay-client"><span data-en="Documentary" data-tr="Belgesel">Documentary</span><b>Eray Balat · Berkay Efe Balat</b></div>
+        <h3 data-en="Documentary &lt;em&gt;work&lt;/em&gt;" data-tr="Belgesel &lt;em&gt;işleri&lt;/em&gt;">Documentary <em>work</em></h3>
+        <p class="mc-award" data-en="5 films · Editing · Production · 3D · Generative AI" data-tr="5 film · Kurgu · Yapım · 3D · Üretken yapay zekâ">5 films · Editing · Production · 3D · Generative AI</p>
+        <p class="ay-sub" data-en="Real interviews and real footage; 3D and AI where no archive exists" data-tr="Gerçek röportaj ve gerçek görüntü; arşivin olmadığı yerde 3D ve yapay zekâ">Real interviews and real footage; 3D and AI where no archive exists</p>
+        <p data-en="Five documentaries we edited and produced, from true crime to history. For FLAWLESS we interviewed Leonardo Notarbartolo, who led the 2003 Antwerp diamond heist, online; he tells the plan in his own words. Scenes with no archive footage are built in 3D and with generative AI, and FLAWLESS is subtitled in Turkish, English and Italian." data-tr="Gerçek suçtan tarihe, kurgusunu ve yapımını üstlendiğimiz beş belgesel. FLAWLESS için 2003 Antwerp elmas soygununun lideri Leonardo Notarbartolo ile çevrim içi röportaj yaptık; planı filmde kendisi anlatıyor. Arşivde görüntüsü olmayan sahneleri 3D ve üretken yapay zekâ ile kurduk; FLAWLESS&#x27;ın Türkçe, İngilizce ve İtalyanca altyazısı var.">Five documentaries we edited and produced, from true crime to history. For FLAWLESS we interviewed Leonardo Notarbartolo, who led the 2003 Antwerp diamond heist, online; he tells the plan in his own words. Scenes with no archive footage are built in 3D and with generative AI, and FLAWLESS is subtitled in Turkish, English and Italian.</p>
+        <a class="btn btn-grad mc-cta" href="/documentary/" data-en="See the documentaries →" data-tr="Belgeselleri izle →">See the documentaries →</a>
       </div>
     </article>
     <article class="ay-feature reveal" id="aydinlikevler-175">
