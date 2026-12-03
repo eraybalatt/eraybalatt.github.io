@@ -59,9 +59,9 @@ SUBPAGES = [
           "Kayseri'deki 800 yıllık şifahanenin storyboard'dan son kareye 12 adımlık süreci: 23 kameralı Blender maketi, "
           "hareket, Çini Turkuazı paleti. Eray Balat, Citrine Studio."},
     {"src": "flawless/index.html", "dir": "flawless", "mode": "html",
-     "t": "FLAWLESS — Antwerp Elmas Soygunu · CITRINE · Eray Balat",
+     "t": "FLAWLESS: Antwerp Elmas Soygunu · CITRINE · Eray Balat",
      "d": "FLAWLESS: 2003 Antwerp Elmas Soygunu'nu yeniden kuran 4K yapay zekâ belgeseli; soygunun lideri "
-          "Leonardo Notarbartolo ile özel röportaj. Yönetmen: Eray Balat."},
+          "Leonardo Notarbartolo ile çevrim içi röportaj. Yönetmen: Eray Balat."},
     # 19 Kas 2026: Alphan İnşaat gayrimenkul reklamları vaka sayfası (kaynak: ALPHAN - Aydinlikevler 175/19_Portfolyo_Vaka_Calismasi)
     {"src": "aydinlikevler-175/index.html", "dir": "aydinlikevler-175", "mode": "text",
      "t": "Aydınlıkevler 175 · Gerçek çekim, 3D ve yapay zekâyla gayrimenkul reklamı · Eray Balat",
