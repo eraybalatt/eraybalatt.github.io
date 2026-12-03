@@ -290,6 +290,11 @@ def build(src_rel, lang, cfg, meta_all, tmap=None):
         for a in soup.select('a[href^="/moons-candle/"]'):
             a["href"] = f"/{lang}" + a["href"]
 
+    # 3 Ara 2026: /documentary/ reads ?lang= in every site language (setLang() keeps a[data-doc] in sync at runtime)
+    if lang != "en":
+        for a in soup.select('a[href="/documentary/"]'):
+            a["href"] = f"/documentary/?lang={lang}"
+
     # 6b) attribute translations + (extra languages) the AI-translation note in the footer
     if src_rel == "index.html":
         translate_attrs(soup, lang)
