@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>(function(){var d=document.documentElement,l,q=(/[?&]lang=(en|tr)(?:&|$)/.exec(location.search)||[])[1];if(q){try{l=sessionStorage.getItem('lang@'+location.pathname+location.search)}catch(e){}l=l||q}if(!l){try{l=localStorage.getItem('lang')}catch(e){}}l=l==='tr'?'tr':'en';d.lang=l;if(l==='tr'){d.className+=' lw';setTimeout(function(){d.classList.remove('lw')},3000)}})();</script>
+<script>(function(){var d=document.documentElement,L=["en","tr","fr","de","it","es","pt","fi","zh","ja","ko","ar"],l,q=(/[?&]lang=([a-z]{2})(?:&|$)/.exec(location.search)||[])[1];if(L.indexOf(q)<0)q=0;if(q){try{l=sessionStorage.getItem('lang@'+location.pathname+location.search)}catch(e){}if(L.indexOf(l)<0)l=q}if(!l){try{l=localStorage.getItem('lang')}catch(e){}}if(L.indexOf(l)<0)l='en';d.lang=l;if(l==='ar')d.dir='rtl';if(l!=='en'){d.className+=' lw';setTimeout(function(){d.classList.remove('lw')},3000);if(l!=='tr')window.I18N=fetch('/documentary/i18n/'+l+'.json?v=1').then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return null})}})();</script>
 <title>Documentary Editing · Subtitles, motion graphics and 3D · Eray Balat</title>
 <meta name="description" content="Documentary editing from raw footage to publish: editing, AI-assisted subtitles and translation, motion graphics, 3D animation, color and sound. Eray Balat, Citrine.">
 <meta name="robots" content="noindex, nofollow">
@@ -15,17 +15,17 @@
 <meta property="og:site_name" content="Eray Balat">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="tr_TR">
-<meta property="og:image" content="https://eraybalat.com/documentary/og-documentary-en-v1.jpg">
+<meta property="og:image" content="https://eraybalat.com/documentary/og-documentary-en-v2.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Documentary Editing: Leonardo Notarbartolo and 3D frames from the films, in a tiled wall frame">
+<meta property="og:image:alt" content="Documentary Editing: Leonardo Notarbartolo in the interview, with 3D frames from the films, in a tiled wall frame">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@documenteray">
 <meta name="twitter:title" content="Documentary Editing · Eray Balat">
 <meta name="twitter:description" content="Interviews, real footage, 3D and graphics: documentaries edited ready to publish.">
-<meta name="twitter:image" content="https://eraybalat.com/documentary/og-documentary-en-v1.jpg">
-<meta name="twitter:image:alt" content="Documentary Editing: Leonardo Notarbartolo and 3D frames from the films, in a tiled wall frame">
+<meta name="twitter:image" content="https://eraybalat.com/documentary/og-documentary-en-v2.jpg">
+<meta name="twitter:image:alt" content="Documentary Editing: Leonardo Notarbartolo in the interview, with 3D frames from the films, in a tiled wall frame">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
 <link rel="stylesheet" href="/fonts/fonts.css">
@@ -287,42 +287,128 @@ nav.top .nr{display:flex;align-items:center;gap:10px}
 .lang button:focus-visible{outline:2px solid var(--gold);outline-offset:-5px}
 .lw body{visibility:hidden}
 @media (max-width:560px){.brand .bc{display:none}}
+/* === 3 Ara 2026: ana sayfanın çini paleti. Panel lacivert-mavi, vurgu gök mavisi, başlık krem; altın yalnız çerçevedeki ince çizgi.
+   Düğmeler sitrin taşı: soluk şampanya-bal, mat, parlama ve animasyon yok. Kırmızı timeline numaraları aynı kalır === */
+:root{--pn:#15386d;--pn2:#112f5e;--rail:#1f4f9e;--cream:#f3e6c8;--ink:#f6ecd6;--sky:#8ecbee;--sky2:#a6d4f2;--navy:#0b2142;--tx:#e3eaf1;--tx2:#d6e2ef;--tx3:#b3c4da;--ln:rgba(120,190,255,.24);--panel:rgba(120,190,255,.08)}
+body{color:var(--tx)}
+main{background:var(--pn)}
+nav.top .glass.blur{background:var(--rail)}
+nav.top .in{padding-left:0;padding-right:0;padding-inline:20px 10px}
+nav.top ul a{color:#e0eeff}
+nav.top ul a:hover{color:#fff;background:rgba(255,255,255,.1)}
+.brand{color:var(--ink)}.brand b{color:#a9d6f3}
+.glass,.glass.gold,.facts li,.m3 figure,.proof li{background:var(--panel);border-color:rgba(120,190,255,.22)}
+h1,h2,h3{color:var(--ink)}
+h1 em,h2 em{color:var(--sky)}
+.eyebrow,.eyebrow.sky{color:var(--sky2)}
+.eyebrow::before{content:"";display:inline-block;width:6px;height:6px;transform:rotate(45deg);background:var(--rail);box-shadow:0 0 0 2px var(--cream);margin-inline:2px 13px;vertical-align:.18em}
+.person .who,.three .card i,.quote cite{color:var(--sky2)}
+.facts b,.legend b,.zooms figcaption b,.list b,.proof b,.m3 figcaption,.offer .mail,.quote blockquote{color:var(--ink)}
+.nums b,.steps li::before,.m3 figcaption b{color:var(--sky)}
+.list li::before{background:var(--sky)}
+.steps,.steps li{border-color:var(--ln)}
+.ai{color:#d3ebfa;border-color:rgba(142,203,238,.5);background:rgba(142,203,238,.1)}
+.subs button{border-color:rgba(166,212,242,.6);color:var(--tx)}
+.subs button[aria-pressed=true]{background:var(--sky);color:var(--navy);border-color:var(--sky)}
+:focus-visible,.subs button:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+.offer.glass{border:2px solid var(--sky);background:var(--pn2)}
+footer{background:var(--pn2);color:var(--tx2)}
+footer a{color:var(--ink)}
+/* sitrin taşı düğme: üstte soluk sitrin, altta çok hafif sıcak bal; ince koyu bal kenar, lacivert yazı */
+.btn{border-radius:3px;background:linear-gradient(180deg,#f3e5b8,#e8cf91);color:#12274a;border:1px solid #a9843f;box-shadow:inset 0 1px 0 rgba(255,251,238,.5)}
+.btn:hover{filter:none;background:linear-gradient(180deg,#f6eac6,#ecd59d)}
+.btn.ghost{background:transparent;border:1.5px solid rgba(243,230,200,.72);color:var(--ink);box-shadow:none}
+.btn.ghost:hover{background:rgba(243,230,200,.1)}
+/* dil seçici: EN | TR + küre menüsü (ana sayfadaki düzen); seçili dil gök mavisi */
+.lang{border:1px solid rgba(243,230,200,.55);border-radius:3px}
+.lang button{color:var(--ink)}
+.lang button+button{border-left:0;border-inline-start:1px solid rgba(243,230,200,.35)}
+.lang button[aria-pressed=true],.lang .globe.on{background:var(--sky);color:var(--navy)}
+.lang .globe{display:inline-flex;align-items:center;gap:5px;padding:9px 10px}
+.lang .globe svg{display:block;flex:none}
+.lang .globe .lg-code:empty{display:none}
+.lang button:focus-visible{outline:2px solid var(--sky);outline-offset:-4px}
+.nr{position:relative}
+.lang-menu{position:absolute;top:calc(100% + 12px);inset-inline-end:0;z-index:40;width:236px;display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:8px;background:var(--pn2);border:2px solid var(--cream);border-radius:3px;box-shadow:0 0 0 2px #5a3b22,0 16px 34px rgba(3,10,24,.5)}
+.lang-menu[hidden]{display:none}
+.lang-menu button{all:unset;cursor:pointer;display:block;padding:9px 10px;border-radius:2px;font:500 15px/1.25 var(--sans);color:var(--tx)}
+.lang-menu button:hover{background:rgba(142,203,238,.16)}
+.lang-menu button:focus-visible{outline:2px solid var(--sky);outline-offset:-2px}
+.lang-menu button[aria-pressed=true]{background:var(--sky);color:var(--navy)}
+html:not([dir=rtl]) .lang-menu [dir=rtl]{text-align:left}
+.lang-menu .lm-note{grid-column:1/-1;padding:7px 10px 2px;font:500 12.5px/1.3 var(--sans);color:var(--tx3)}
+/* yön ve yazı sistemleri: Arapça sağdan sola, CJK harf aralığı yok */
+.hero,.sub-h,.films{text-align:start}
+.subs>span{margin-right:0;margin-inline-end:4px}
+html[dir=rtl] .nums b{direction:ltr;text-align:right}
+.skip,.skip:focus{left:auto;right:auto;inset-inline-start:12px}.skip{top:-80px}.skip:focus{top:12px}
+:lang(ar) body *{letter-spacing:0!important}
+:lang(zh) h1,:lang(zh) h2,:lang(zh) h3,:lang(ja) h1,:lang(ja) h2,:lang(ja) h3,:lang(ko) h1,:lang(ko) h2,:lang(ko) h3{letter-spacing:0}
+:lang(zh) .eyebrow,:lang(ja) .eyebrow,:lang(ko) .eyebrow{letter-spacing:.06em}
+:lang(ja){line-break:strict}
+:lang(ja) h1,:lang(ja) h2,:lang(ja) h3,:lang(ja) .m3 figcaption,:lang(ja) .nums span{word-break:auto-phrase;overflow-wrap:anywhere}
+:lang(ja) .m3 figcaption b{white-space:nowrap}
+/* Çince başlık ve sayı etiketleri yalnız noktalama, boşluk ve <wbr> noktalarında kırılsın */
+:lang(zh) h2,:lang(zh) h3,:lang(zh) .nums span{word-break:keep-all;overflow-wrap:anywhere}
+:lang(ko) body{word-break:keep-all}
+@media (max-width:900px){nav.top .in{padding-inline:14px 8px}nav.top .nr{gap:8px}}
+@media (max-width:560px){.lang button{padding:9px 8px;font-size:13px}.lang .globe{padding:8px 7px}nav.top .btn{padding:9px 10px;font-size:13.5px}}
+/* masaüstü menü: bağlantılar tek satır; 901-1180 px arası daha sıkı; yine sığmazsa (uzun dillerde) dar ekrandaki gibi gizlenir */
+nav.top ul{min-width:0}
+nav.top ul a,nav.top .btn{white-space:nowrap}
+nav.top .nr{flex:none}
+@media (min-width:901px) and (max-width:1180px){nav.top ul a{padding-inline:9px}nav.top .in{gap:10px}}
+nav.top .in.tight ul{visibility:hidden}
+/* dar telefonda marka tek satır kalsın (ör. Japonca "お問い合わせ" uzun) */
+.brand{white-space:nowrap}
+@media (max-width:400px){nav.top .nr{gap:6px}.lang button{padding-inline:7px}.lang .globe{padding-inline:6px}nav.top .btn{padding-inline:9px}}
+@media (max-width:380px){nav.top .btn{padding-inline:8px;font-size:13px}}
+/* 320 px telefonlar: küredeki dil kodu gizlenir (küre yine gök mavisi kalır), nav taşmaz */
+@media (max-width:359px){.lang .globe .lg-code{display:none}.lang button{padding-inline:5px}.lang .globe{padding-inline:5px}nav.top .btn{padding-inline:6px;font-size:12px}nav.top .nr{gap:5px}}
+/* 12 dilde satırlar elle kırılamaz: başlıklar dengeli, paragrafta tek kelimelik son satır olmasın */
+h1,h2,h3,.eyebrow{text-wrap:balance}
+p,figcaption,blockquote,li{text-wrap:pretty}
+/* Japonca/Çince manşet anlam sınırında kırılsın ("へ。", "片。" tek başına kalmasın) */
+:lang(ja) h1{font-size:clamp(2.5rem,5.4vw,4.2rem)}
+:lang(zh) h1{word-break:keep-all;overflow-wrap:anywhere}
+@media (max-width:560px){:lang(ja) h1{font-size:min(2rem,7.8vw)}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main" data-tr="İçeriğe geç">Skip to content</a>
-<nav class="top" aria-label="Page" data-tr-aria-label="Sayfa"><div class="in glass blur">
-  <a class="brand" href="/" data-tr-href="/tr/" lang="en">Eray Balat<span class="bc"> · <b>Citrine</b></span></a>
+<a class="skip" href="#main" data-tr="İçeriğe geç" data-k="skip">Skip to content</a>
+<nav class="top" aria-label="Page" data-tr-aria-label="Sayfa" data-k="nav"><div class="in glass blur">
+  <a class="brand" href="/" data-home lang="en" dir="ltr">Eray Balat<span class="bc"> · <b>Citrine</b></span></a>
   <ul>
-    <li><a href="#filmler" data-tr="Filmler">Films</a></li>
-    <li><a href="#timeline" lang="en">Timeline</a></li>
-    <li><a href="#surec" data-tr="Süreç">Process</a></li>
-    <li><a href="#altyazi" data-tr="Altyazı">Subtitles</a></li>
-    <li><a href="#modelleme" data-tr="3D modelleme">3D modeling</a></li>
+    <li><a href="#filmler" data-tr="Filmler" data-k="n01">Films</a></li>
+    <li><a href="#timeline" data-tr="<span lang=en>Timeline</span>" data-k="n02">Timeline</a></li>
+    <li><a href="#surec" data-tr="Süreç" data-k="n03">Process</a></li>
+    <li><a href="#altyazi" data-tr="Altyazı" data-k="n04">Subtitles</a></li>
+    <li><a href="#modelleme" data-tr="3D modelleme" data-k="n05">3D modeling</a></li>
   </ul>
   <div class="nr">
-    <div class="lang" role="group" aria-label="Language" data-tr-aria-label="Dil"><button type="button" data-lang="en" aria-pressed="true" aria-label="English" lang="en">EN</button><button type="button" data-lang="tr" aria-pressed="false" aria-label="Türkçe" lang="tr">TR</button></div>
-    <a class="btn" href="#iletisim" data-tr="İletişim">Contact</a>
+    <div class="lang" role="group" aria-label="Language" data-tr-aria-label="Dil" data-k="n06"><button type="button" data-lang="en" aria-pressed="true" aria-label="English" lang="en">EN</button><button type="button" data-lang="tr" aria-pressed="false" aria-label="Türkçe" lang="tr">TR</button><button type="button" class="globe" aria-expanded="false" aria-controls="langMenu" aria-label="More languages" title="More languages" data-tr-aria-label="Diğer diller" data-k="n07"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg><span class="lg-code"></span></button></div>
+    <div class="lang-menu" id="langMenu" hidden><button type="button" data-lang="fr" lang="fr" aria-pressed="false">Français</button><button type="button" data-lang="de" lang="de" aria-pressed="false">Deutsch</button><button type="button" data-lang="it" lang="it" aria-pressed="false">Italiano</button><button type="button" data-lang="es" lang="es" aria-pressed="false">Español</button><button type="button" data-lang="pt" lang="pt" aria-pressed="false">Português</button><button type="button" data-lang="fi" lang="fi" aria-pressed="false">Suomi</button><button type="button" data-lang="zh" lang="zh" aria-pressed="false">中文</button><button type="button" data-lang="ja" lang="ja" aria-pressed="false">日本語</button><button type="button" data-lang="ko" lang="ko" aria-pressed="false">한국어</button><button type="button" data-lang="ar" lang="ar" dir="rtl" aria-pressed="false">العربية</button><span class="lm-note" data-tr="Yapay zekâ destekli çeviriler" data-k="n08">AI-assisted translations</span></div>
+    <a class="btn" href="#iletisim" data-tr="İletişim" data-k="n09">Contact</a>
   </div>
 </div></nav>
 
 <main id="main">
 <header class="hero wrap">
-  <div class="eyebrow" data-tr="Belgesel kurgusu · <span lang=en>Citrine</span>">Documentary editing · Citrine</div>
-  <h1 data-tr="Ham görüntüden <em>yayına hazır belgesele.</em>">From raw footage <em>to a documentary ready to publish.</em></h1>
-  <p class="lead" data-tr="Çekimi siz yapın, gerisini biz üstlenelim: kurgu, Türkçe ve İngilizce altyazı, harita ve motion grafik, 3D canlandırma, renk ve ses. Gerçek görüntüyü ve röportajı, üretken yapay zekâ ile kurduğumuz sahnelerle birleştiriyoruz.">You shoot it, we take care of the rest: editing, English and Turkish subtitles, maps and motion graphics, 3D animation, color and sound. We combine real footage and interviews with scenes we build with generative AI.</p>
-  <div class="hcta"><a class="btn" href="#iletisim" data-tr="İletişime geçin">Get in touch</a><a class="btn ghost" href="#filmler" data-tr="Filmleri izleyin">Watch the films</a></div>
+  <div data-k="h01" class="eyebrow" data-tr="Belgesel kurgusu · <span lang=en>Citrine</span>">Documentary editing · Citrine</div>
+  <h1 data-k="h02" data-tr="Ham görüntüden <em>yayına hazır belgesele.</em>">From raw footage <em>to a documentary ready to publish.</em></h1>
+  <p data-k="h03" class="lead" data-tr="Çekimi siz yapın, gerisini biz üstlenelim: kurgu, Türkçe ve İngilizce altyazı, harita ve motion grafik, 3D canlandırma, renk ve ses. Gerçek görüntüyü ve röportajı, üretken yapay zekâ ile kurduğumuz sahnelerle birleştiriyoruz.">You shoot it, we take care of the rest: editing, English and Turkish subtitles, maps and motion graphics, 3D animation, color and sound. We combine real footage and interviews with scenes we build with generative AI.</p>
+  <div class="hcta"><a data-k="h04" class="btn" href="#iletisim" data-tr="İletişime geçin">Get in touch</a><a data-k="h05" class="btn ghost" href="#filmler" data-tr="Filmleri izleyin">Watch the films</a></div>
   <ul class="facts">
-    <li data-tr="<b>Röportaj ve gerçek görüntü</b>Hikâyeyi röportaj ve gerçek görüntü taşır; kurguyu bunların üstüne kurarız."><b>Interviews and real footage</b>The interview and the real footage carry the story; we build the edit on top of them.</li>
-    <li data-tr="<b>3D ve grafik</b>Görüntüsü olmayan yerleri 3D ile modelleriz; tarih, rota ve veriyi grafikle anlatırız."><b>3D and graphics</b>Where there is no footage, we model it in 3D; dates, routes and data are told with graphics.</li>
-    <li data-tr="<b>Çok dilli altyazı</b>Türkçe ve İngilizce altyazı, istenirse başka diller. FLAWLESS üç dilde altyazılı."><b>Multilingual subtitles</b>English and Turkish subtitles, other languages on request. FLAWLESS is subtitled in three languages.</li>
+    <li data-k="h06" data-tr="<b>Röportaj ve gerçek görüntü</b>Hikâyeyi röportaj ve gerçek görüntü taşır; kurguyu bunların üstüne kurarız."><b>Interviews and real footage</b>The interview and the real footage carry the story; we build the edit on top of them.</li>
+    <li data-k="h07" data-tr="<b>3D ve grafik</b>Görüntüsü olmayan yerleri 3D ile modelleriz; tarih, rota ve veriyi grafikle anlatırız."><b>3D and graphics</b>Where there is no footage, we model it in 3D; dates, routes and data are told with graphics.</li>
+    <li data-k="h08" data-tr="<b>Çok dilli altyazı</b>Türkçe ve İngilizce altyazı, istenirse başka diller. FLAWLESS üç dilde altyazılı."><b>Multilingual subtitles</b>English and Turkish subtitles, other languages on request. FLAWLESS is subtitled in three languages.</li>
   </ul>
 </header>
 
 <section class="wrap" id="filmler" aria-labelledby="fi-h">
-  <div class="eyebrow" data-tr="Gerçek kişiler, gerçek röportajlar">Real people, real interviews</div>
-  <h2 id="fi-h" data-tr="Filmin merkezinde <em>gerçek röportaj</em>">Built around <em>a real interview</em></h2>
-  <p class="lead" data-tr="İki filmimizde hikâyeyi bir röportaj taşıyor: soygunun lideri Leonardo Notarbartolo ve eski FBI özel ajanı Erdal Kaya.">In two of our films, an interview carries the story: Leonardo Notarbartolo, the leader of the heist, and former FBI special agent Erdal Kaya.</p>
+  <div data-k="f01" class="eyebrow" data-tr="Gerçek kişiler, gerçek röportajlar">Real people, real interviews</div>
+  <h2 data-k="f02" id="fi-h" data-tr="Filmin merkezinde <em>gerçek röportaj</em>">Built around <em>a real interview</em></h2>
+  <p data-k="f03" class="lead" data-tr="İki filmimizde hikâyeyi bir röportaj taşıyor: soygunun lideri Leonardo Notarbartolo ve eski FBI özel ajanı Erdal Kaya.">In two of our films, an interview carries the story: Leonardo Notarbartolo, the leader of the heist, and former FBI special agent Erdal Kaya.</p>
   <div class="people">
     <article class="person glass">
       <video id="main-v" controls playsinline preload="none" poster="/documentary/v/1ufJ0az67v0.jpg?v=3" crossorigin="anonymous">
@@ -332,67 +418,67 @@ nav.top .nr{display:flex;align-items:center;gap:10px}
         <track kind="subtitles" srclang="it" label="Italiano" src="/documentary/v/1ufJ0az67v0.it.vtt">
       </video>
       <div class="px">
-        <div class="who" data-tr="Leonardo Notarbartolo · soygunun lideri">Leonardo Notarbartolo · leader of the heist</div>
-        <h3 data-tr="<span lang=en>FLAWLESS</span>: Antwerp Elmas Soygunu">FLAWLESS: The Antwerp Diamond Heist</h3>
-        <p data-tr="2003'te Antwerp'te kasayı boşaltan ekibin liderine ulaştık ve çevrim içi röportaj yaptık. Planı, kasayı ve yakalanmasına yol açan hatayı filmde kendisi anlatıyor.">We reached the leader of the crew that emptied the Antwerp vault in 2003 and interviewed him online. In the film, he explains the plan, the vault and the mistake that got him caught.</p>
-        <small data-tr="16:55 · gerçek suç belgeseli">16:55 · true crime documentary</small>
-        <div class="subs" role="group" aria-label="Subtitle language" data-tr-aria-label="Altyazı dili"><span data-tr="ALTYAZI">SUBTITLES</span>
+        <div data-k="f04" class="who" data-tr="Leonardo Notarbartolo · soygunun lideri">Leonardo Notarbartolo · leader of the heist</div>
+        <h3 data-k="f05" data-tr="<span lang=en>FLAWLESS</span>: Antwerp Elmas Soygunu">FLAWLESS: The Antwerp Diamond Heist</h3>
+        <p data-k="f06" data-tr="2003'te Antwerp'te kasayı boşaltan ekibin liderine ulaştık ve çevrim içi röportaj yaptık. Planı, kasayı ve yakalanmasına yol açan hatayı filmde kendisi anlatıyor.">We reached the leader of the crew that emptied the Antwerp vault in 2003 and interviewed him online. In the film, he explains the plan, the vault and the mistake that got him caught.</p>
+        <small data-k="f07" data-tr="16:55 · gerçek suç belgeseli">16:55 · true crime documentary</small>
+        <div data-k="f08" class="subs" role="group" aria-label="Subtitle language" data-tr-aria-label="Altyazı dili"><span data-k="f09" data-tr="ALTYAZI">SUBTITLES</span>
           <button type="button" data-sub="en" aria-pressed="true" lang="en">English</button>
           <button type="button" data-sub="tr" aria-pressed="false" lang="tr">Türkçe</button>
           <button type="button" data-sub="it" aria-pressed="false" lang="it">Italiano</button>
-          <button type="button" data-sub="" aria-pressed="false" data-tr="Kapalı">Off</button>
+          <button data-k="f10" type="button" data-sub="" aria-pressed="false" data-tr="Kapalı">Off</button>
         </div>
       </div>
     </article>
     <article class="person glass">
       <video controls playsinline preload="none" poster="/documentary/v/kirk.jpg?v=3"><source src="/documentary/v/kirk.mp4" type="video/mp4"></video>
       <div class="px">
-        <div class="who" data-tr="Erdal Kaya · eski FBI özel ajanı">Erdal Kaya · former FBI special agent</div>
-        <h3 data-tr="Charlie Kirk suikastı nasıl gerçekleşti">How the Charlie Kirk Shooting Happened, Explained by Former FBI Special Agent</h3>
-        <p data-tr="Erdal Kaya ile röportaj yaptık. Olay yeri 3D olarak yeniden kuruldu; atış, kaçış ve soruşturma adım adım gösterildi.">We interviewed Erdal Kaya. The scene was rebuilt in 3D, and the shot, the escape and the investigation are shown step by step.</p>
-        <small data-tr="17:06 · güncel olay belgeseli">17:06 · current events documentary</small>
+        <div data-k="f11" class="who" data-tr="Erdal Kaya · eski FBI özel ajanı">Erdal Kaya · former FBI special agent</div>
+        <h3 data-k="f12" data-tr="Charlie Kirk suikastı nasıl gerçekleşti">How the Charlie Kirk Shooting Happened, Explained by Former FBI Special Agent</h3>
+        <p data-k="f13" data-tr="Erdal Kaya ile röportaj yaptık. Olay yeri 3D olarak yeniden kuruldu; atış, kaçış ve soruşturma adım adım gösterildi.">We interviewed Erdal Kaya. The scene was rebuilt in 3D, and the shot, the escape and the investigation are shown step by step.</p>
+        <small data-k="f14" data-tr="17:06 · güncel olay belgeseli">17:06 · current events documentary</small>
       </div>
     </article>
   </div>
   <div class="sub-h">
-    <div class="eyebrow" data-tr="Yapay zekâ destekli belgeseller">AI-assisted documentaries</div>
-    <p data-tr="Bu üç filmde arşivde bulunmayan sahneler yapay zekâ ve 3D ile üretildi. Her iş için o günün en iyi aracını kullanıyoruz; hikâye, kurgu ve son karar bizde.">In these three films, scenes that don't exist in any archive were made with AI and 3D. We use the best tool of the day for each job; the story, the edit and the final call stay with us.</p>
+    <div data-k="f15" class="eyebrow" data-tr="Yapay zekâ destekli belgeseller">AI-assisted documentaries</div>
+    <p data-k="f16" data-tr="Bu üç filmde arşivde bulunmayan sahneler yapay zekâ ve 3D ile üretildi. Her iş için o günün en iyi aracını kullanıyoruz; hikâye, kurgu ve son karar bizde.">In these three films, scenes that don't exist in any archive were made with AI and 3D. We use the best tool of the day for each job; the story, the edit and the final call stay with us.</p>
   </div>
   <div class="films">
     <article class="film glass">
       <video controls playsinline preload="none" poster="/documentary/v/e03z7CpMMfc.jpg?v=3"><source src="/documentary/v/e03z7CpMMfc.mp4" type="video/mp4"></video>
-      <div><h3 data-tr="Roma'nın donmaya bıraktığı 40 asker">The 40 Soldiers Rome Left to Freeze</h3><small data-tr="13:35 · tarih belgeseli">13:35 · history documentary</small></div>
+      <div><h3 data-k="f17" data-tr="Roma'nın donmaya bıraktığı 40 asker">The 40 Soldiers Rome Left to Freeze</h3><small data-k="f18" data-tr="13:35 · tarih belgeseli">13:35 · history documentary</small></div>
     </article>
     <article class="film glass">
       <video controls playsinline preload="none" poster="/documentary/v/74d4u-aRZPQ.jpg?v=3"><source src="/documentary/v/74d4u-aRZPQ.mp4" type="video/mp4"></video>
-      <div><h3 data-tr="CIA'dan 298 külçe altın alan sahte pilot">How a Fake Pilot Took 298 Gold Bars From the CIA</h3><small data-tr="10:21 · gerçek suç belgeseli">10:21 · true crime documentary</small></div>
+      <div><h3 data-k="f19" data-tr="CIA'dan 298 külçe altın alan sahte pilot">How a Fake Pilot Took 298 Gold Bars From the CIA</h3><small data-k="f20" data-tr="10:21 · gerçek suç belgeseli">10:21 · true crime documentary</small></div>
     </article>
     <article class="film glass">
       <video controls playsinline preload="none" poster="/documentary/v/gLDKC20MErs.jpg?v=3"><source src="/documentary/v/gLDKC20MErs.mp4" type="video/mp4"></video>
-      <div><h3 data-tr="DEA'nın gözü önünde kaybolan 1,4 milyon hap">The DEA Watched 1.4 Million Fentanyl Pills Walk Away</h3><small data-tr="10:25 · gerçek suç belgeseli">10:25 · true crime documentary</small></div>
+      <div><h3 data-k="f21" data-tr="DEA'nın gözü önünde kaybolan 1,4 milyon hap">The DEA Watched 1.4 Million Fentanyl Pills Walk Away</h3><small data-k="f22" data-tr="10:25 · gerçek suç belgeseli">10:25 · true crime documentary</small></div>
     </article>
   </div>
 </section>
 
 <section class="wrap" id="modelleme" aria-labelledby="md-h">
-  <div class="eyebrow" data-tr="3D modelleme">3D modeling</div>
-  <h2 id="md-h" data-tr="Görüntüsü olmayan yerleri <em>3D ile kuruyoruz</em>">Where there is no footage, <em>we build it in 3D</em></h2>
-  <p class="lead" data-tr="Filmlerden kareler. Hepsi 3D modelleme: bina, sokak, kasa odası, etkinlik alanı, Roma dönemi yapılar, ev, jet ve mahkeme salonu ayrı ayrı modellendi ve ışıklandırıldı.">Frames from the films, all of them 3D modeling: the building, the street, the vault room, the event venue, the Roman-era buildings, the house, the jet and the courtroom were each modeled and lit.</p>
+  <div data-k="m01" class="eyebrow" data-tr="3D modelleme">3D modeling</div>
+  <h2 data-k="m02" id="md-h" data-tr="Görüntüsü olmayan yerleri <em>3D ile kuruyoruz</em>">Where there is no footage, <em>we build it in 3D</em></h2>
+  <p data-k="m03" class="lead" data-tr="Filmlerden kareler. Hepsi 3D modelleme: bina, sokak, kasa odası, etkinlik alanı, Roma dönemi yapılar, ev, jet ve mahkeme salonu ayrı ayrı modellendi ve ışıklandırıldı.">Frames from the films, all of them 3D modeling: the building, the street, the vault room, the event venue, the Roman-era buildings, the house, the jet and the courtroom were each modeled and lit.</p>
   <div class="m3">
-    <figure><figcaption data-tr="3D modelleme · <b><span lang=en>FLAWLESS</span></b>">3D modeling · <b>FLAWLESS</b></figcaption><div class="g2"><img src="/documentary/f/3d-flawless-gece.jpg" width="800" height="450" alt="FLAWLESS, 3D: building and street at night, with lit windows" data-tr-alt="FLAWLESS, 3D: gece, ışıklı pencereleriyle bina ve sokak" loading="lazy" decoding="async"><img src="/documentary/f/3d-flawless-saat.jpg" width="800" height="450" alt="FLAWLESS, 3D: building with a large clock on its corner, and barriers" data-tr-alt="FLAWLESS, 3D: köşesinde büyük saat olan bina ve bariyerler" loading="lazy" decoding="async"><img src="/documentary/f/3d-flawless-kasa.jpg" width="800" height="450" alt="FLAWLESS, 3D: broken safe deposit boxes, gold and cash" data-tr-alt="FLAWLESS, 3D: kırılmış kasa kutuları, altın ve para" loading="lazy" decoding="async"><img src="/documentary/f/3d-flawless-elmas.jpg" width="800" height="450" alt="FLAWLESS, 3D: rough diamonds in a pouch" data-tr-alt="FLAWLESS, 3D: kesenin içinde ham elmaslar" loading="lazy" decoding="async"></div></figure>
-    <figure><figcaption data-tr="3D modelleme · <b>Charlie Kirk suikastı</b>">3D modeling · <b>Charlie Kirk shooting</b></figcaption><div class="g2"><img src="/documentary/f/3d-kirk-alan-1.jpg" width="800" height="450" alt="Kirk film, 3D: event venue and crowd, angled view from above" data-tr-alt="Kirk filmi, 3D: etkinlik alanı ve kalabalık, yukarıdan çapraz görünüm" loading="lazy" decoding="async"><img src="/documentary/f/3d-kirk-alan-2.jpg" width="800" height="450" alt="Kirk film, 3D: event venue and crowd, front view" data-tr-alt="Kirk filmi, 3D: etkinlik alanı ve kalabalık, karşıdan görünüm" loading="lazy" decoding="async"><img src="/documentary/f/3d-kirk-alan-3.jpg" width="800" height="450" alt="Kirk film, 3D: tent, barriers and crowd, close view" data-tr-alt="Kirk filmi, 3D: çadır, bariyerler ve kalabalık, yakın görünüm" loading="lazy" decoding="async"><img src="/documentary/f/3d-kirk-alan-4.jpg" width="640" height="360" alt="Kirk film, 3D: crowd and a staff member in front of a barrier" data-tr-alt="Kirk filmi, 3D: bariyer önündeki kalabalık ve görevli" loading="lazy" decoding="async"></div></figure>
-    <figure><figcaption data-tr="3D modelleme · <b>Roma'nın 40 askeri</b>">3D modeling · <b>Rome's 40 soldiers</b></figcaption><div class="g2"><img src="/documentary/f/3d-roma-hamam.jpg" width="800" height="450" alt="Rome film, 3D: lit stone bathhouse in the snow" data-tr-alt="Roma filmi, 3D: karda ışıklı taş hamam" loading="lazy" decoding="async"><img src="/documentary/f/3d-roma-kapi.jpg" width="800" height="450" alt="Rome film, 3D: arched wooden door between columns" data-tr-alt="Roma filmi, 3D: sütunlar arasında kemerli ahşap kapı" loading="lazy" decoding="async"><img src="/documentary/f/3d-roma-odun.jpg" width="800" height="450" alt="Rome film, 3D: pile of firewood on the ice and its reflection" data-tr-alt="Roma filmi, 3D: buz üstünde odun yığını ve yansıması" loading="lazy" decoding="async"><img src="/documentary/f/3d-roma-halka.jpg" width="800" height="450" alt="Rome film, 3D: forty soldiers in a ring on the ice, from above" data-tr-alt="Roma filmi, 3D: buz üstünde halka olmuş kırk asker, yukarıdan" loading="lazy" decoding="async"></div></figure>
-    <figure><figcaption data-tr="3D modelleme · <b>Sahte pilot</b>">3D modeling · <b>The fake pilot</b></figcaption><div class="g2"><img src="/documentary/f/3d-pilot-mahalle.jpg" width="800" height="450" alt="Fake pilot film, 3D: suburban house and cars, from above" data-tr-alt="Sahte pilot filmi, 3D: banliyöde ev ve araçlar, yukarıdan" loading="lazy" decoding="async"><img src="/documentary/f/3d-pilot-jet.jpg" width="800" height="450" alt="Fake pilot film, 3D: private jet on the apron at sunset" data-tr-alt="Sahte pilot filmi, 3D: gün batımında apronda özel jet" loading="lazy" decoding="async"><img src="/documentary/f/3d-pilot-altin.jpg" width="800" height="450" alt="Fake pilot film, 3D: bags full of gold bars and gloves on a table" data-tr-alt="Sahte pilot filmi, 3D: masada altın külçe dolu çantalar ve eldiven" loading="lazy" decoding="async"><img src="/documentary/f/3d-pilot-mahkeme.jpg" width="800" height="450" alt="Fake pilot film, 3D: courtroom" data-tr-alt="Sahte pilot filmi, 3D: mahkeme salonu" loading="lazy" decoding="async"></div></figure>
+    <figure><figcaption data-k="m04" data-tr="3D modelleme · <b><span lang=en>FLAWLESS</span></b>">3D modeling · <b>FLAWLESS</b></figcaption><div class="g2"><img data-k="m05" src="/documentary/f/3d-flawless-gece.jpg" width="800" height="450" alt="FLAWLESS, 3D: building and street at night, with lit windows" data-tr-alt="FLAWLESS, 3D: gece, ışıklı pencereleriyle bina ve sokak" loading="lazy" decoding="async"><img data-k="m06" src="/documentary/f/3d-flawless-saat.jpg" width="800" height="450" alt="FLAWLESS, 3D: building with a large clock on its corner, and barriers" data-tr-alt="FLAWLESS, 3D: köşesinde büyük saat olan bina ve bariyerler" loading="lazy" decoding="async"><img data-k="m07" src="/documentary/f/3d-flawless-kasa.jpg" width="800" height="450" alt="FLAWLESS, 3D: broken safe deposit boxes, gold and cash" data-tr-alt="FLAWLESS, 3D: kırılmış kasa kutuları, altın ve para" loading="lazy" decoding="async"><img data-k="m08" src="/documentary/f/3d-flawless-elmas.jpg" width="800" height="450" alt="FLAWLESS, 3D: rough diamonds in a pouch" data-tr-alt="FLAWLESS, 3D: kesenin içinde ham elmaslar" loading="lazy" decoding="async"></div></figure>
+    <figure><figcaption data-k="m09" data-tr="3D modelleme · <b>Charlie Kirk suikastı</b>">3D modeling · <b>Charlie Kirk shooting</b></figcaption><div class="g2"><img data-k="m10" src="/documentary/f/3d-kirk-alan-1.jpg" width="800" height="450" alt="Kirk film, 3D: event venue and crowd, angled view from above" data-tr-alt="Kirk filmi, 3D: etkinlik alanı ve kalabalık, yukarıdan çapraz görünüm" loading="lazy" decoding="async"><img data-k="m11" src="/documentary/f/3d-kirk-alan-2.jpg" width="800" height="450" alt="Kirk film, 3D: event venue and crowd, front view" data-tr-alt="Kirk filmi, 3D: etkinlik alanı ve kalabalık, karşıdan görünüm" loading="lazy" decoding="async"><img data-k="m12" src="/documentary/f/3d-kirk-alan-3.jpg" width="800" height="450" alt="Kirk film, 3D: tent, barriers and crowd, close view" data-tr-alt="Kirk filmi, 3D: çadır, bariyerler ve kalabalık, yakın görünüm" loading="lazy" decoding="async"><img data-k="m13" src="/documentary/f/3d-kirk-alan-4.jpg" width="640" height="360" alt="Kirk film, 3D: crowd and a staff member in front of a barrier" data-tr-alt="Kirk filmi, 3D: bariyer önündeki kalabalık ve görevli" loading="lazy" decoding="async"></div></figure>
+    <figure><figcaption data-k="m14" data-tr="3D modelleme · <b>Roma'nın 40 askeri</b>">3D modeling · <b>Rome's 40 soldiers</b></figcaption><div class="g2"><img data-k="m15" src="/documentary/f/3d-roma-hamam.jpg" width="800" height="450" alt="Rome film, 3D: lit stone bathhouse in the snow" data-tr-alt="Roma filmi, 3D: karda ışıklı taş hamam" loading="lazy" decoding="async"><img data-k="m16" src="/documentary/f/3d-roma-kapi.jpg" width="800" height="450" alt="Rome film, 3D: arched wooden door between columns" data-tr-alt="Roma filmi, 3D: sütunlar arasında kemerli ahşap kapı" loading="lazy" decoding="async"><img data-k="m17" src="/documentary/f/3d-roma-odun.jpg" width="800" height="450" alt="Rome film, 3D: pile of firewood on the ice and its reflection" data-tr-alt="Roma filmi, 3D: buz üstünde odun yığını ve yansıması" loading="lazy" decoding="async"><img data-k="m18" src="/documentary/f/3d-roma-halka.jpg" width="800" height="450" alt="Rome film, 3D: forty soldiers in a ring on the ice, from above" data-tr-alt="Roma filmi, 3D: buz üstünde halka olmuş kırk asker, yukarıdan" loading="lazy" decoding="async"></div></figure>
+    <figure><figcaption data-k="m19" data-tr="3D modelleme · <b>Sahte pilot</b>">3D modeling · <b>The fake pilot</b></figcaption><div class="g2"><img data-k="m20" src="/documentary/f/3d-pilot-mahalle.jpg" width="800" height="450" alt="Fake pilot film, 3D: suburban house and cars, from above" data-tr-alt="Sahte pilot filmi, 3D: banliyöde ev ve araçlar, yukarıdan" loading="lazy" decoding="async"><img data-k="m21" src="/documentary/f/3d-pilot-jet.jpg" width="800" height="450" alt="Fake pilot film, 3D: private jet on the apron at sunset" data-tr-alt="Sahte pilot filmi, 3D: gün batımında apronda özel jet" loading="lazy" decoding="async"><img data-k="m22" src="/documentary/f/3d-pilot-altin.jpg" width="800" height="450" alt="Fake pilot film, 3D: bags full of gold bars and gloves on a table" data-tr-alt="Sahte pilot filmi, 3D: masada altın külçe dolu çantalar ve eldiven" loading="lazy" decoding="async"><img data-k="m23" src="/documentary/f/3d-pilot-mahkeme.jpg" width="800" height="450" alt="Fake pilot film, 3D: courtroom" data-tr-alt="Sahte pilot filmi, 3D: mahkeme salonu" loading="lazy" decoding="async"></div></figure>
   </div>
 </section>
 
 <section class="wrap" id="timeline" aria-labelledby="tl-h">
-  <div class="eyebrow" data-tr="Kurgunun arkası">Behind the edit</div>
-  <h2 id="tl-h" data-tr="Bir bölüm <em>kurgu masasında</em> böyle görünür">What an episode looks like <em>in the edit</em></h2>
-  <p class="lead" data-tr="FLAWLESS'ın gerçek kurgu dosyası. Önce senaryodaki bölümleri kurduk, sonra röportajdan seçtiğimiz cümleleri sıraya dizdik. Gerçek görüntü, 3D sahneler ve grafik bu konuşmanın üstüne katman katman yerleşti; ses tasarımı, müzik ve altyazı en son bağlandı. Sekiz video ve sekiz ses kanalı; kırmızı numaralar aşağıda açıklanıyor.">The actual project file of FLAWLESS. First we laid out the sections from the script, then we put the lines we chose from the interview in order. Real footage, 3D scenes and graphics were layered on top of that conversation; sound design, music and subtitles came last. Eight video and eight audio tracks; the red numbers are explained below.</p>
+  <div data-k="t01" class="eyebrow" data-tr="Kurgunun arkası">Behind the edit</div>
+  <h2 data-k="t02" id="tl-h" data-tr="Bir bölüm <em>kurgu masasında</em> böyle görünür">What an episode looks like <em>in the edit</em></h2>
+  <p data-k="t03" class="lead" data-tr="FLAWLESS'ın gerçek kurgu dosyası. Önce senaryodaki bölümleri kurduk, sonra röportajdan seçtiğimiz cümleleri sıraya dizdik. Gerçek görüntü, 3D sahneler ve grafik bu konuşmanın üstüne katman katman yerleşti; ses tasarımı, müzik ve altyazı en son bağlandı. Sekiz video ve sekiz ses kanalı; kırmızı numaralar aşağıda açıklanıyor.">The actual project file of FLAWLESS. First we laid out the sections from the script, then we put the lines we chose from the interview in order. Real footage, 3D scenes and graphics were layered on top of that conversation; sound design, music and subtitles came last. Eight video and eight audio tracks; the red numbers are explained below.</p>
   <figure class="tl glass">
     <div class="tlw">
-      <img src="/flawless/timeline.webp" width="1830" height="1040" alt="Main timeline of the FLAWLESS documentary in Adobe Premiere Pro: section markers, subtitle tracks, color and grain layers, eight video and eight audio tracks" data-tr-alt="Adobe Premiere Pro'da FLAWLESS belgeselinin ana zaman çizelgesi: bölüm işaretleri, altyazı kanalları, renk ve gren katmanları, sekiz video ve sekiz ses kanalı" loading="lazy" decoding="async">
+      <img data-k="t04" src="/flawless/timeline.webp" width="1830" height="1040" alt="Main timeline of the FLAWLESS documentary in Adobe Premiere Pro: section markers, subtitle tracks, color and grain layers, eight video and eight audio tracks" data-tr-alt="Adobe Premiere Pro'da FLAWLESS belgeselinin ana zaman çizelgesi: bölüm işaretleri, altyazı kanalları, renk ve gren katmanları, sekiz video ve sekiz ses kanalı" loading="lazy" decoding="async">
       <span class="dot" style="left:32%;top:8.2%" aria-hidden="true">1</span>
       <span class="dot" style="left:44%;top:15.4%" aria-hidden="true">2</span>
       <span class="dot" style="left:70%;top:22.2%" aria-hidden="true">3</span>
@@ -401,122 +487,122 @@ nav.top .nr{display:flex;align-items:center;gap:10px}
       <span class="dot" style="left:52%;top:58%" aria-hidden="true">6</span>
     </div>
     <ol class="legend">
-      <li><div data-tr="<b>Bölüm işaretleri</b>Senaryodaki yapı timeline'ın üstünde işaretli: açılış, plan, soygun, kaçış, hata. Kurgu bu iskelete göre ilerler."><b>Section markers</b>The structure from the script is marked along the top of the timeline: opening, plan, heist, escape, mistake. The edit follows this skeleton.</div></li>
-      <li><div data-tr="<b>Altyazı kanalları</b>Altyazı iki ayrı kanalda durur. Yeni bir dil eklemek kurguya dokunmadan yapılır."><b>Subtitle tracks</b>Subtitles sit on two separate tracks. A new language can be added without touching the edit.</div></li>
-      <li><div data-tr="<b>Renk ve gren</b>Bütün filme tek katmandan uygulanır; röportaj, gerçek görüntü ve 3D aynı görünümde birleşir."><b>Color and grain</b>Applied to the whole film from a single layer, so the interview, the real footage and the 3D share one look.</div></li>
-      <li><div data-tr="<b>Görüntü katmanları</b>Röportaj, gerçek görüntü, 3D sahne ve motion grafik üst üste ayrı kanallarda; klipler türüne göre renk kodlu."><b>Video layers</b>Interview, real footage, 3D scenes and motion graphics stacked on separate tracks; clips are color-coded by type.</div></li>
-      <li><div data-tr="<b>Röportaj seçkisi</b>Röportajdan seçilen cümleler önce sıraya dizilir, görüntü bu konuşmaya oturtulur. Tempo buradan gelir."><b>Interview selects</b>The lines chosen from the interview are put in order first, and the picture is cut to that conversation. This is where the pace comes from.</div></li>
-      <li><div data-tr="<b>Ses tasarımı ve müzik</b>Müzik, ortam sesi ve efektler ayrı kanallarda; konuşma hep önde kalacak şekilde mikslenir."><b>Sound design and music</b>Music, ambience and effects on separate tracks, mixed so the voice always stays in front.</div></li>
+      <li><div data-k="t05" data-tr="<b>Bölüm işaretleri</b>Senaryodaki yapı timeline'ın üstünde işaretli: açılış, plan, soygun, kaçış, hata. Kurgu bu iskelete göre ilerler."><b>Section markers</b>The structure from the script is marked along the top of the timeline: opening, plan, heist, escape, mistake. The edit follows this skeleton.</div></li>
+      <li><div data-k="t06" data-tr="<b>Altyazı kanalları</b>Altyazı iki ayrı kanalda durur. Yeni bir dil eklemek kurguya dokunmadan yapılır."><b>Subtitle tracks</b>Subtitles sit on two separate tracks. A new language can be added without touching the edit.</div></li>
+      <li><div data-k="t07" data-tr="<b>Renk ve gren</b>Bütün filme tek katmandan uygulanır; röportaj, gerçek görüntü ve 3D aynı görünümde birleşir."><b>Color and grain</b>Applied to the whole film from a single layer, so the interview, the real footage and the 3D share one look.</div></li>
+      <li><div data-k="t08" data-tr="<b>Görüntü katmanları</b>Röportaj, gerçek görüntü, 3D sahne ve motion grafik üst üste ayrı kanallarda; klipler türüne göre renk kodlu."><b>Video layers</b>Interview, real footage, 3D scenes and motion graphics stacked on separate tracks; clips are color-coded by type.</div></li>
+      <li><div data-k="t09" data-tr="<b>Röportaj seçkisi</b>Röportajdan seçilen cümleler önce sıraya dizilir, görüntü bu konuşmaya oturtulur. Tempo buradan gelir."><b>Interview selects</b>The lines chosen from the interview are put in order first, and the picture is cut to that conversation. This is where the pace comes from.</div></li>
+      <li><div data-k="t10" data-tr="<b>Ses tasarımı ve müzik</b>Müzik, ortam sesi ve efektler ayrı kanallarda; konuşma hep önde kalacak şekilde mikslenir."><b>Sound design and music</b>Music, ambience and effects on separate tracks, mixed so the voice always stays in front.</div></li>
     </ol>
   </figure>
   <div class="zooms">
-    <figure class="glass"><img src="/documentary/tl-a.jpg?v=2" width="576" height="324" alt="Close-up: blue COLD OPEN section marker, with two Subtitle tracks and orange subtitle lines below it" data-tr-alt="Yakın plan: mavi COLD OPEN bölüm işareti, altında iki Subtitle kanalı ve turuncu altyazı satırları" loading="lazy" decoding="async"><figcaption data-tr="<b>Bölüm işareti ve altyazı</b>Mavi şerit COLD OPEN bölüm işareti. Altında iki altyazı kanalı ve turuncu altyazı satırları."><b>Section marker and subtitles</b>The blue strip is the COLD OPEN section marker. Below it, two subtitle tracks and orange subtitle lines.</figcaption></figure>
-    <figure class="glass"><img src="/documentary/tl-b.jpg?v=2" width="800" height="450" alt="Close-up: stacked video tracks V1 to V5 with colored clips" data-tr-alt="Yakın plan: V1'den V5'e üst üste görüntü kanalları ve renkli klipler" loading="lazy" decoding="async"><figcaption data-tr="<b>Görüntü kanalları V1 ile V5</b>Üst üste beş görüntü kanalı; klipler türüne göre renk kodlu."><b>Video tracks V1 to V5</b>Five stacked video tracks; clips are color-coded by type.</figcaption></figure>
-    <figure class="glass"><img src="/documentary/tl-c.jpg?v=2" width="800" height="450" alt="Close-up: eight audio tracks A1 to A8 with waveforms" data-tr-alt="Yakın plan: A1'den A8'e sekiz ses kanalı ve dalga formları" loading="lazy" decoding="async"><figcaption data-tr="<b>Ses kanalları A1 ile A8</b>Sekiz ses kanalı alt alta, her klibin dalga formu görünüyor."><b>Audio tracks A1 to A8</b>Eight audio tracks stacked, with each clip's waveform visible.</figcaption></figure>
+    <figure class="glass"><img data-k="t11" src="/documentary/tl-a.jpg?v=2" width="576" height="324" alt="Close-up: blue COLD OPEN section marker, with two Subtitle tracks and orange subtitle lines below it" data-tr-alt="Yakın plan: mavi COLD OPEN bölüm işareti, altında iki Subtitle kanalı ve turuncu altyazı satırları" loading="lazy" decoding="async"><figcaption data-k="t12" data-tr="<b>Bölüm işareti ve altyazı</b>Mavi şerit COLD OPEN bölüm işareti. Altında iki altyazı kanalı ve turuncu altyazı satırları."><b>Section marker and subtitles</b>The blue strip is the COLD OPEN section marker. Below it, two subtitle tracks and orange subtitle lines.</figcaption></figure>
+    <figure class="glass"><img data-k="t13" src="/documentary/tl-b.jpg?v=2" width="800" height="450" alt="Close-up: stacked video tracks V1 to V5 with colored clips" data-tr-alt="Yakın plan: V1'den V5'e üst üste görüntü kanalları ve renkli klipler" loading="lazy" decoding="async"><figcaption data-k="t14" data-tr="<b>Görüntü kanalları V1 ile V5</b>Üst üste beş görüntü kanalı; klipler türüne göre renk kodlu."><b>Video tracks V1 to V5</b>Five stacked video tracks; clips are color-coded by type.</figcaption></figure>
+    <figure class="glass"><img data-k="t15" src="/documentary/tl-c.jpg?v=2" width="800" height="450" alt="Close-up: eight audio tracks A1 to A8 with waveforms" data-tr-alt="Yakın plan: A1'den A8'e sekiz ses kanalı ve dalga formları" loading="lazy" decoding="async"><figcaption data-k="t16" data-tr="<b>Ses kanalları A1 ile A8</b>Sekiz ses kanalı alt alta, her klibin dalga formu görünüyor."><b>Audio tracks A1 to A8</b>Eight audio tracks stacked, with each clip's waveform visible.</figcaption></figure>
   </div>
 </section>
 
 <section class="wrap" id="surec" aria-labelledby="su-h">
-  <div class="eyebrow sky" data-tr="Nasıl çalışıyoruz">How we work</div>
-  <h2 id="su-h" data-tr="Altı adımda <em>bir bölüm</em>">An episode <em>in six steps</em></h2>
-  <p class="lead" data-tr="Yapay zekâ tekrar eden işi alır: döküm, arama, ilk çeviri, ses temizliği. Hikâye, kesme kararı ve son kontrol bizde kalır.">AI takes on the repetitive work: transcription, search, first-pass translation, audio cleanup. The story, the cutting decisions and the final check stay with us.</p>
+  <div data-k="s01" class="eyebrow sky" data-tr="Nasıl çalışıyoruz">How we work</div>
+  <h2 data-k="s02" id="su-h" data-tr="Altı adımda <em>bir bölüm</em>">An episode <em>in six steps</em></h2>
+  <p data-k="s03" class="lead" data-tr="Yapay zekâ tekrar eden işi alır: döküm, arama, ilk çeviri, ses temizliği. Hikâye, kesme kararı ve son kontrol bizde kalır.">AI takes on the repetitive work: transcription, search, first-pass translation, audio cleanup. The story, the cutting decisions and the final check stay with us.</p>
   <ol class="steps">
-    <li><h3 data-tr="Döküm ve seçim">Transcripts and selects</h3><div><p data-tr="Bütün ham görüntü yazıya dökülür. Saatlerce çekim aranabilir bir metne dönüşür, iyi anlar kaybolmaz.">All raw footage is transcribed. Hours of footage become searchable text, so good moments don't get lost.</p><span class="ai" data-tr="Yapay zekâ: döküm ve arama">AI: transcription and search</span></div></li>
-    <li><h3 data-tr="Hikâye iskeleti">Story outline</h3><div><p data-tr="Kesmeden önce kâğıt üstünde kurarız: açılış kancası, bölümler, doruk, kapanış. Onayınızdan sonra kurguya geçeriz.">Before cutting, we build it on paper: the opening hook, the sections, the climax, the ending. Once you approve, we start editing.</p></div></li>
-    <li><h3 data-tr="Kurgu">Editing</h3><div><p data-tr="30 ile 60 dakikalık bölümlerde tempo düşmesin diye sahne sahne keseriz. Önce anlatım, sonra görüntü.">We cut scene by scene so 30 to 60 minute episodes keep their pace. Story first, then picture.</p></div></li>
-    <li><h3 data-tr="Grafik ve 3D">Graphics and 3D</h3><div><p data-tr="Harita ve rota animasyonu, isim ve tarih yazıları, veri grafikleri. Kameranın giremediği yer ve dönem 3D ile kurulur.">Map and route animation, name and date titles, data graphics. Places and periods the camera couldn't reach are built in 3D.</p><span class="ai" data-tr="Yapay zekâ: görsel üretimi">AI: image generation</span></div></li>
-    <li><h3 data-tr="Renk ve ses">Color and sound</h3><div><p data-tr="Farklı kameralar tek görünüme çekilir. Rüzgâr, uğultu ve yankı temizlenir; müzik ve efekt mikslenir.">Footage from different cameras is matched to one look. Wind, hum and echo are cleaned up; music and effects are mixed.</p><span class="ai" data-tr="Yapay zekâ: ses temizliği">AI: audio cleanup</span></div></li>
-    <li><h3 data-tr="Altyazı ve teslim">Subtitles and delivery</h3><div><p data-tr="Türkçe ve İngilizce altyazı, istenirse başka diller. Kapak, başlık seçenekleri ve kısa videolarla birlikte teslim.">English and Turkish subtitles, other languages on request. Delivered with a thumbnail, title options and short clips.</p><span class="ai" data-tr="Yapay zekâ: ilk çeviri">AI: first-pass translation</span></div></li>
+    <li><h3 data-k="s04" data-tr="Döküm ve seçim">Transcripts and selects</h3><div><p data-k="s05" data-tr="Bütün ham görüntü yazıya dökülür. Saatlerce çekim aranabilir bir metne dönüşür, iyi anlar kaybolmaz.">All raw footage is transcribed. Hours of footage become searchable text, so good moments don't get lost.</p><span data-k="s06" class="ai" data-tr="Yapay zekâ: döküm ve arama">AI: transcription and search</span></div></li>
+    <li><h3 data-k="s07" data-tr="Hikâye iskeleti">Story outline</h3><div><p data-k="s08" data-tr="Kesmeden önce kâğıt üstünde kurarız: açılış kancası, bölümler, doruk, kapanış. Onayınızdan sonra kurguya geçeriz.">Before cutting, we build it on paper: the opening hook, the sections, the climax, the ending. Once you approve, we start editing.</p></div></li>
+    <li><h3 data-k="s09" data-tr="Kurgu">Editing</h3><div><p data-k="s10" data-tr="30 ile 60 dakikalık bölümlerde tempo düşmesin diye sahne sahne keseriz. Önce anlatım, sonra görüntü.">We cut scene by scene so 30 to 60 minute episodes keep their pace. Story first, then picture.</p></div></li>
+    <li><h3 data-k="s11" data-tr="Grafik ve 3D">Graphics and 3D</h3><div><p data-k="s12" data-tr="Harita ve rota animasyonu, isim ve tarih yazıları, veri grafikleri. Kameranın giremediği yer ve dönem 3D ile kurulur.">Map and route animation, name and date titles, data graphics. Places and periods the camera couldn't reach are built in 3D.</p><span data-k="s13" class="ai" data-tr="Yapay zekâ: görsel üretimi">AI: image generation</span></div></li>
+    <li><h3 data-k="s14" data-tr="Renk ve ses">Color and sound</h3><div><p data-k="s15" data-tr="Farklı kameralar tek görünüme çekilir. Rüzgâr, uğultu ve yankı temizlenir; müzik ve efekt mikslenir.">Footage from different cameras is matched to one look. Wind, hum and echo are cleaned up; music and effects are mixed.</p><span data-k="s16" class="ai" data-tr="Yapay zekâ: ses temizliği">AI: audio cleanup</span></div></li>
+    <li><h3 data-k="s17" data-tr="Altyazı ve teslim">Subtitles and delivery</h3><div><p data-k="s18" data-tr="Türkçe ve İngilizce altyazı, istenirse başka diller. Kapak, başlık seçenekleri ve kısa videolarla birlikte teslim.">English and Turkish subtitles, other languages on request. Delivered with a thumbnail, title options and short clips.</p><span data-k="s19" class="ai" data-tr="Yapay zekâ: ilk çeviri">AI: first-pass translation</span></div></li>
   </ol>
 </section>
 
 <section class="wrap" id="altyazi" aria-labelledby="al-h">
-  <div class="eyebrow" data-tr="Altyazı ve çeviri">Subtitles and translation</div>
-  <h2 id="al-h" data-tr="Kanalı <em>dünyaya açan</em> kısım">The part that <em>takes your channel worldwide</em></h2>
+  <div data-k="a01" class="eyebrow" data-tr="Altyazı ve çeviri">Subtitles and translation</div>
+  <h2 data-k="a02" id="al-h" data-tr="Kanalı <em>dünyaya açan</em> kısım">The part that <em>takes your channel worldwide</em></h2>
   <div class="two">
     <div class="card glass">
-      <h3 data-tr="Yapay zekâ taslağı çıkarır, biz bitiririz">AI drafts it, we finish it</h3>
+      <h3 data-k="a03" data-tr="Yapay zekâ taslağı çıkarır, biz bitiririz">AI drafts it, we finish it</h3>
       <ul class="list">
-        <li><div data-tr="<b>Döküm.</b> Konuşma yapay zekâyla yazıya dökülür; özel isimler, yer adları ve terimler elle düzeltilir."><b>Transcription.</b> Speech is transcribed with AI; names, places and terms are corrected by hand.</div></li>
-        <li><div data-tr="<b>Çeviri.</b> İlk çeviri yapay zekâdan gelir. Her satır okunur; espri, deyim ve yerel söyleyiş elden geçer."><b>Translation.</b> The first translation comes from AI. Every line is read; jokes, idioms and local phrasing are reworked by hand.</div></li>
-        <li><div data-tr="<b>Zamanlama.</b> Satırlar konuşmanın ritmine oturtulur, okunacak kadar ekranda kalır."><b>Timing.</b> Lines are timed to the rhythm of the speech and stay on screen long enough to read.</div></li>
-        <li><div data-tr="<b>Teslim.</b> YouTube için SRT ve VTT dosyası, istenirse görüntüye gömülü sürüm."><b>Delivery.</b> SRT and VTT files for YouTube, or a burned-in version on request.</div></li>
+        <li><div data-k="a04" data-tr="<b>Döküm.</b> Konuşma yapay zekâyla yazıya dökülür; özel isimler, yer adları ve terimler elle düzeltilir."><b>Transcription.</b> Speech is transcribed with AI; names, places and terms are corrected by hand.</div></li>
+        <li><div data-k="a05" data-tr="<b>Çeviri.</b> İlk çeviri yapay zekâdan gelir. Her satır okunur; espri, deyim ve yerel söyleyiş elden geçer."><b>Translation.</b> The first translation comes from AI. Every line is read; jokes, idioms and local phrasing are reworked by hand.</div></li>
+        <li><div data-k="a06" data-tr="<b>Zamanlama.</b> Satırlar konuşmanın ritmine oturtulur, okunacak kadar ekranda kalır."><b>Timing.</b> Lines are timed to the rhythm of the speech and stay on screen long enough to read.</div></li>
+        <li><div data-k="a07" data-tr="<b>Teslim.</b> YouTube için SRT ve VTT dosyası, istenirse görüntüye gömülü sürüm."><b>Delivery.</b> SRT and VTT files for YouTube, or a burned-in version on request.</div></li>
       </ul>
     </div>
     <div class="card glass">
-      <h3 data-tr="Buradan deneyin">Try it here</h3>
-      <p style="margin-top:12px;color:var(--tx2)" data-tr="Yukarıdaki FLAWLESS oynatıcısında Türkçe, İngilizce ve İtalyanca altyazı var; dili oynatıcının altındaki düğmelerle değiştirin.">The FLAWLESS player above has English, Turkish and Italian subtitles; switch the language with the buttons under the player.</p>
+      <h3 data-k="a08" data-tr="Buradan deneyin">Try it here</h3>
+      <p data-k="a09" style="margin-top:12px;color:var(--tx2)" data-tr="Yukarıdaki FLAWLESS oynatıcısında Türkçe, İngilizce ve İtalyanca altyazı var; dili oynatıcının altındaki düğmelerle değiştirin.">The FLAWLESS player above has English, Turkish and Italian subtitles; switch the language with the buttons under the player.</p>
       <ul class="list">
-        <li><div data-tr="<b>Üç dilde altyazı.</b> Türkçe, İngilizce, İtalyanca."><b>Subtitles in three languages.</b> English, Turkish, Italian.</div></li>
+        <li><div data-k="a10" data-tr="<b>Üç dilde altyazı.</b> Türkçe, İngilizce, İtalyanca."><b>Subtitles in three languages.</b> English, Turkish, Italian.</div></li>
       </ul>
-      <p style="margin-top:20px"><a class="btn ghost" href="#main-v" data-tr="Oynatıcıya dön ↑">Back to the player ↑</a></p>
+      <p style="margin-top:20px"><a data-k="a11" class="btn ghost" href="#main-v" data-tr="Oynatıcıya dön ↑">Back to the player ↑</a></p>
     </div>
   </div>
 </section>
 
 <section class="wrap" aria-labelledby="re-h">
-  <div class="eyebrow" data-tr="Referans film">Reference film</div>
+  <div data-k="r01" class="eyebrow" data-tr="Referans film">Reference film</div>
   <h2 id="re-h">FLAWLESS</h2>
   <div class="quote glass">
-    <img src="/flawless/cover-notarbartolo.webp" width="1280" height="720" alt="Interview frame of Leonardo Notarbartolo from the FLAWLESS documentary" data-tr-alt="FLAWLESS belgeselinden Leonardo Notarbartolo röportaj karesi" loading="lazy" decoding="async">
+    <img data-k="r02" src="/flawless/cover-notarbartolo.webp" width="1280" height="720" alt="Interview frame of Leonardo Notarbartolo from the FLAWLESS documentary" data-tr-alt="FLAWLESS belgeselinden Leonardo Notarbartolo röportaj karesi" loading="lazy" decoding="async">
     <div class="q">
-      <blockquote data-tr="“Belgesel için sana minnettarım, çok beğendim.”">“I am grateful to you for the documentary. I like it very much.”</blockquote>
-      <cite data-tr="Leonardo Notarbartolo, bitmiş film hakkında">Leonardo Notarbartolo, on the finished film</cite>
-      <p data-tr="2003 Antwerp elmas soygununun lideriyle çevrim içi röportaj yaptık; planı, kasayı ve o tek hatayı filmde kendisi anlatıyor. Bitmiş filmi izledi; yorumu yukarıda.">We interviewed the leader of the 2003 Antwerp diamond heist online; in the film, he explains the plan, the vault and that one mistake in his own words. He watched the finished film; his comment is above.</p>
+      <blockquote data-k="r03" data-tr="“Belgesel için sana minnettarım, çok beğendim.”">“I am grateful to you for the documentary. I like it very much.”</blockquote>
+      <cite data-k="r04" data-tr="Leonardo Notarbartolo, bitmiş film hakkında">Leonardo Notarbartolo, on the finished film</cite>
+      <p data-k="r05" data-tr="2003 Antwerp elmas soygununun lideriyle çevrim içi röportaj yaptık; planı, kasayı ve o tek hatayı filmde kendisi anlatıyor. Bitmiş filmi izledi; yorumu yukarıda.">We interviewed the leader of the 2003 Antwerp diamond heist online; in the film, he explains the plan, the vault and that one mistake in his own words. He watched the finished film; his comment is above.</p>
     </div>
   </div>
   <ul class="nums">
-    <li class="glass"><b>30+</b><span data-tr="özel 3D sahne">custom 3D scenes</span></li>
-    <li class="glass"><b>35</b><span data-tr="motion grafik">motion graphics</span></li>
-    <li class="glass"><b>8 + 8</b><span data-tr="video ve ses kanalı">video and audio tracks</span></li>
-    <li class="glass"><b>3</b><span data-tr="dil: İngilizce, İtalyanca, Türkçe">languages: English, Italian, Turkish</span></li>
+    <li class="glass"><b>30+</b><span data-k="r06" data-tr="özel 3D sahne">custom 3D scenes</span></li>
+    <li class="glass"><b>35</b><span data-k="r07" data-tr="motion grafik">motion graphics</span></li>
+    <li class="glass"><b>8 + 8</b><span data-k="r08" data-tr="video ve ses kanalı">video and audio tracks</span></li>
+    <li class="glass"><b>3</b><span data-k="r09" data-tr="dil: İngilizce, İtalyanca, Türkçe">languages: English, Italian, Turkish</span></li>
   </ul>
 </section>
 
 <section class="wrap" aria-labelledby="ge-h">
-  <div class="eyebrow sky" data-tr="Gezi ve saha belgeseli için">For travel and field documentaries</div>
-  <h2 id="ge-h" data-tr="Kanala <em>ne katarız</em>">What we <em>bring to your channel</em></h2>
+  <div data-k="g01" class="eyebrow sky" data-tr="Gezi ve saha belgeseli için">For travel and field documentaries</div>
+  <h2 data-k="g02" id="ge-h" data-tr="Kanala <em>ne katarız</em>">What we <em>bring to your channel</em></h2>
   <div class="two">
     <div class="card glass">
       <ul class="list" style="margin-top:0">
-        <li><div data-tr="<b>Uzun bölüm kurgusu.</b> Örnek filmlerimiz 10 ile 17 dakika; 30 ile 60 dakikalık bölümleri de aynı yöntemle, güçlü bir açılışla kurarız."><b>Long episode editing.</b> Our sample films run 10 to 17 minutes; we cut 30 to 60 minute episodes the same way, with a strong opening.</div></li>
-        <li><div data-tr="<b>Harita ve rota animasyonu.</b> Filmlerimizdeki harita grafiklerini sizin güzergâhınıza uygularız; izleyici nerede olduğunu bilir."><b>Map and route animation.</b> We apply the map graphics from our films to your route, so viewers always know where they are.</div></li>
-        <li><div data-tr="<b>Tarih bölümlerinde 3D.</b> FLAWLESS'taki kasa ve bina gibi, görüntüsü olmayan yerleri 3D ile kurarız."><b>3D for history segments.</b> Like the vault and the building in FLAWLESS, we build places with no footage in 3D.</div></li>
-        <li><div data-tr="<b>İki dilde altyazı.</b> Aynı bölüm Türkçe ve İngilizce konuşan izleyiciye aynı gün çıkar."><b>Subtitles in two languages.</b> The same episode reaches English and Turkish speaking viewers on the same day.</div></li>
+        <li><div data-k="g03" data-tr="<b>Uzun bölüm kurgusu.</b> Örnek filmlerimiz 10 ile 17 dakika; 30 ile 60 dakikalık bölümleri de aynı yöntemle, güçlü bir açılışla kurarız."><b>Long episode editing.</b> Our sample films run 10 to 17 minutes; we cut 30 to 60 minute episodes the same way, with a strong opening.</div></li>
+        <li><div data-k="g04" data-tr="<b>Harita ve rota animasyonu.</b> Filmlerimizdeki harita grafiklerini sizin güzergâhınıza uygularız; izleyici nerede olduğunu bilir."><b>Map and route animation.</b> We apply the map graphics from our films to your route, so viewers always know where they are.</div></li>
+        <li><div data-k="g05" data-tr="<b>Tarih bölümlerinde 3D.</b> FLAWLESS'taki kasa ve bina gibi, görüntüsü olmayan yerleri 3D ile kurarız."><b>3D for history segments.</b> Like the vault and the building in FLAWLESS, we build places with no footage in 3D.</div></li>
+        <li><div data-k="g06" data-tr="<b>İki dilde altyazı.</b> Aynı bölüm Türkçe ve İngilizce konuşan izleyiciye aynı gün çıkar."><b>Subtitles in two languages.</b> The same episode reaches English and Turkish speaking viewers on the same day.</div></li>
       </ul>
     </div>
     <div class="card glass">
       <ul class="list" style="margin-top:0">
-        <li><div data-tr="<b>Takvimli teslim.</b> Teslim tarihleri yayın takviminize göre baştan belirlenir."><b>Scheduled delivery.</b> Delivery dates are set up front to match your publishing schedule.</div></li>
-        <li><div data-tr="<b>Tek muhatap.</b> Bütün notlarınız tek kişiye gider."><b>One point of contact.</b> All your notes go to one person.</div></li>
-        <li><div data-tr="<b>Düzeltme turları.</b> Notlar zaman koduyla alınır, sürüm sürüm işlenir."><b>Revision rounds.</b> Notes are taken with timecodes and worked in version by version.</div></li>
-        <li><div data-tr="<b>Faturalı çalışma.</b> Her iş resmî faturayla yapılır."><b>Invoiced work.</b> Every job comes with an official invoice.</div></li>
+        <li><div data-k="g07" data-tr="<b>Takvimli teslim.</b> Teslim tarihleri yayın takviminize göre baştan belirlenir."><b>Scheduled delivery.</b> Delivery dates are set up front to match your publishing schedule.</div></li>
+        <li><div data-k="g08" data-tr="<b>Tek muhatap.</b> Bütün notlarınız tek kişiye gider."><b>One point of contact.</b> All your notes go to one person.</div></li>
+        <li><div data-k="g09" data-tr="<b>Düzeltme turları.</b> Notlar zaman koduyla alınır, sürüm sürüm işlenir."><b>Revision rounds.</b> Notes are taken with timecodes and worked in version by version.</div></li>
+        <li><div data-k="g10" data-tr="<b>Faturalı çalışma.</b> Her iş resmî faturayla yapılır."><b>Invoiced work.</b> Every job comes with an official invoice.</div></li>
       </ul>
     </div>
   </div>
 </section>
 
 <section class="wrap" aria-labelledby="ek-h">
-  <div class="eyebrow" data-tr="Ekip">Team</div>
-  <h2 id="ek-h" data-tr="Kim yapıyor">Who makes it</h2>
+  <div data-k="e01" class="eyebrow" data-tr="Ekip">Team</div>
+  <h2 data-k="e02" id="ek-h" data-tr="Kim yapıyor">Who makes it</h2>
   <div class="three">
-    <div class="card glass"><b>Eray Balat</b><i lang="en">Film Director &amp; Creative Producer</i><span data-tr="Yönetmenlik, yazım, kurgu ve anlatım.">Directing, writing, editing and storytelling.</span></div>
-    <div class="card glass"><b>Berkay Efe Balat</b><i lang="en">Film Director &amp; Video Producer</i><span data-tr="Yönetmenlik, yazım, kurgu ve anlatım; 3D ve yapay zekâ görselleri.">Directing, writing, editing and storytelling; 3D and AI visuals.</span></div>
+    <div class="card glass"><b>Eray Balat</b><i lang="en">Film Director &amp; Creative Producer</i><span data-k="e03" data-tr="Yönetmenlik, yazım, kurgu ve anlatım.">Directing, writing, editing and storytelling.</span></div>
+    <div class="card glass"><b>Berkay Efe Balat</b><i lang="en">Film Director &amp; Video Producer</i><span data-k="e04" data-tr="Yönetmenlik, yazım, kurgu ve anlatım; 3D ve yapay zekâ görselleri.">Directing, writing, editing and storytelling; 3D and AI visuals.</span></div>
   </div>
   <ul class="proof">
-    <li data-tr="<b>Birincilik</b> · Generative Media Hackathon Istanbul 2026, Creative Track"><b>1st place</b> · Generative Media Hackathon Istanbul 2026, Creative Track</li>
-    <li data-tr="Erciyes Üniversitesi Radyo, Televizyon ve Sinema">Erciyes University, Radio, Television and Cinema</li>
-    <li data-tr="ABD, Avrupa ve Türkiye'den müşteriler">Clients in the US, Europe and Türkiye</li>
+    <li data-k="e05" data-tr="<b>Birincilik</b> · Generative Media Hackathon Istanbul 2026, Creative Track"><b>1st place</b> · Generative Media Hackathon Istanbul 2026, Creative Track</li>
+    <li data-k="e06" data-tr="Erciyes Üniversitesi Radyo, Televizyon ve Sinema">Erciyes University, Radio, Television and Cinema</li>
+    <li data-k="e07" data-tr="ABD, Avrupa ve Türkiye'den müşteriler">Clients in the US, Europe and Türkiye</li>
   </ul>
 </section>
 
 <section class="wrap" id="iletisim" aria-labelledby="il-h">
   <div class="offer glass gold">
-    <div class="eyebrow" data-tr="Yeni bir proje için">For a new project</div>
-    <h2 id="il-h" data-tr="İletişime geçin">Get in touch</h2>
-    <p data-tr="Projenizin kapsamını yazın; kapsama göre fiyat ve takvim çıkaralım. Stüdyo olarak kurgu, altyazı, 3D ve grafik hizmetini en güncel yapay zekâ araçlarıyla birlikte sunuyoruz.">Tell us the scope of your project and we'll put together a price and a schedule to match. As a studio, we offer editing, subtitles, 3D and graphics together with the latest AI tools.</p>
+    <div data-k="c01" class="eyebrow" data-tr="Yeni bir proje için">For a new project</div>
+    <h2 data-k="c02" id="il-h" data-tr="İletişime geçin">Get in touch</h2>
+    <p data-k="c03" data-tr="Projenizin kapsamını yazın; kapsama göre fiyat ve takvim çıkaralım. Stüdyo olarak kurgu, altyazı, 3D ve grafik hizmetini en güncel yapay zekâ araçlarıyla birlikte sunuyoruz.">Tell us the scope of your project and we'll put together a price and a schedule to match. As a studio, we offer editing, subtitles, 3D and graphics together with the latest AI tools.</p>
     <div class="cta">
-      <a class="btn" href="mailto:eray@eraybalat.com?subject=Documentary%20editing" data-tr-href="mailto:eray@eraybalat.com?subject=Belgesel%20kurgusu" data-tr="E-posta gönderin">Send an email</a>
+      <a data-k="c04" class="btn" href="mailto:eray@eraybalat.com?subject=Documentary%20editing" data-tr-href="mailto:eray@eraybalat.com?subject=Belgesel%20kurgusu" data-tr="E-posta gönderin">Send an email</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/eraybalat/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn ghost" href="https://www.instagram.com/documenteray/" target="_blank" rel="noopener">Instagram</a>
       <a class="btn ghost" href="https://x.com/documenteray" target="_blank" rel="noopener" lang="en">X</a>
@@ -525,32 +611,54 @@ nav.top .nr{display:flex;align-items:center;gap:10px}
   </div>
 </section>
 </main>
-<footer>Eray Balat · Citrine · <a href="/" data-tr-href="/tr/">eraybalat.com</a></footer>
+<footer>Eray Balat · Citrine · <a href="/" data-home>eraybalat.com</a></footer>
 
 <script>
 (function(){
+/* 12 dil, yerinde: İngilizce sayfada, Türkçe data-tr'de, diğer 10 dil /documentary/i18n/<dil>.json'da (yalnız seçilince yüklenir).
+   Seçim paylaşılan localStorage 'lang' anahtarında; ?lang=xx kabul edilir, adres değişmez. */
 var D=document,H=D.documentElement,v=D.getElementById('main-v'),
 SB=[].slice.call(D.querySelectorAll('.subs button')),
-LB=[].slice.call(D.querySelectorAll('.lang button')),
-X=[].slice.call(D.querySelectorAll('[data-tr]')),
-AT=['alt','aria-label','href'],
+LB=[].slice.call(D.querySelectorAll('[data-lang]')),
+K=[].slice.call(D.querySelectorAll('[data-k]')),
+R=[].slice.call(D.querySelectorAll('[data-tr-href]')),
+HM=[].slice.call(D.querySelectorAll('[data-home]')),
+G=D.querySelector('.globe'),M=D.getElementById('langMenu'),GC=G.querySelector('.lg-code'),
 TI={en:D.title,tr:'Belgesel kurgusu · Kurgu, altyazı, motion grafik ve 3D · Eray Balat'},
-cl='en',cur='en',manual=false;
-X.forEach(function(e){e._en=e.innerHTML});
-AT.forEach(function(a){[].forEach.call(D.querySelectorAll('[data-tr-'+a+']'),function(e){e['_en_'+a]=e.getAttribute(a)})});
-/* FLAWLESS altyazısı: varsayılan sayfa dili, elle seçilirse o kalır */
+ST={en:1,tr:1,it:1},C={},cl,want,cur='en',manual=false;
+K.forEach(function(e){e._a=e.hasAttribute('data-tr')?'':e.hasAttribute('data-tr-alt')?'alt':'aria-label';e._en=e._a?e.getAttribute(e._a):e.innerHTML});
+R.forEach(function(e){e._hen=e.getAttribute('href')});
+/* masaüstü menü bu dilde ve genişlikte sığmıyorsa gizlenir */
+var NV=D.querySelector('nav.top .in'),NU=NV.querySelector('ul');
+function fit(){NV.classList.toggle('tight',NU.scrollWidth>NU.clientWidth+1)}
+/* FLAWLESS altyazısı: sayfa dilinde parça varsa o (en, tr, it), yoksa İngilizce; elle seçilirse o kalır */
 function sub(l){cur=l;for(var i=0;i<v.textTracks.length;i++){var t=v.textTracks[i];t.mode=(l&&t.language===l)?'showing':'disabled'}SB.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.sub===l)})}
-function lang(l){var tr=l==='tr';
-if(l!==cl){X.forEach(function(e){e.innerHTML=tr?e.getAttribute('data-tr'):e._en});
-AT.forEach(function(a){[].forEach.call(D.querySelectorAll('[data-tr-'+a+']'),function(e){e.setAttribute(a,tr?e.getAttribute('data-tr-'+a):e['_en_'+a])})});cl=l}
-H.lang=l;D.title=TI[l];
+function set(l,T){
+K.forEach(function(e){var s=l==='en'?e._en:l==='tr'?e.getAttribute('data-tr'+(e._a?'-'+e._a:'')):T[e.dataset.k];if(s==null)s=e._en;
+if(e._a){e.setAttribute(e._a,s);if(e.hasAttribute('title'))e.setAttribute('title',s)}else e.innerHTML=s});
+R.forEach(function(e){e.setAttribute('href',l==='tr'?e.getAttribute('data-tr-href'):e._hen)});
+HM.forEach(function(e){e.setAttribute('href',l==='en'?'/':'/'+l+'/')});
+H.lang=l;H.dir=l==='ar'?'rtl':'ltr';D.title=T?T._title:TI[l];
 LB.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l)});
-if(!manual)sub(l);
-H.classList.remove('lw')}
+var x=l!=='en'&&l!=='tr';G.classList.toggle('on',x);GC.textContent=x?l.toUpperCase():'';
+if(!manual)sub(ST[l]?l:'en');
+cl=l;H.classList.remove('lw');fit()}
+function lang(l){want=l;if(l==='en'||l==='tr'){set(l);return}
+var p=C[l]?Promise.resolve(C[l]):(!cl&&window.I18N?window.I18N:fetch('/documentary/i18n/'+l+'.json?v=1').then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return null}));
+p.then(function(T){if(want!==l)return;if(T){C[l]=T;set(l,T)}else if(cl&&C[cl])set(cl,C[cl]);else set(cl==='tr'?'tr':'en')})}
+/* küre menüsü: ana sayfadaki gibi açılır, dışarı tıklayınca ya da Escape ile kapanır */
+function close(f){M.hidden=true;G.setAttribute('aria-expanded','false');if(f)G.focus()}
+function open(){M.hidden=false;G.setAttribute('aria-expanded','true');(M.querySelector('[aria-pressed=true]')||M.querySelector('button')).focus({preventScroll:true})}
+G.addEventListener('click',function(e){e.stopPropagation();M.hidden?open():close()});
+D.addEventListener('click',function(e){if(!M.hidden&&!M.contains(e.target))close()});
+D.addEventListener('keydown',function(e){if(e.key==='Escape'&&!M.hidden)close(1)});
+M.addEventListener('focusout',function(e){if(!M.hidden&&!M.contains(e.relatedTarget)&&e.relatedTarget!==G)close(!e.relatedTarget)});
+LB.forEach(function(b){b.addEventListener('click',function(){var l=b.dataset.lang;lang(l);try{localStorage.setItem('lang',l)}catch(e){}try{if(/[?&]lang=/.test(location.search))sessionStorage.setItem('lang@'+location.pathname+location.search,l)}catch(e){}if(M.contains(b))close(1)})});
 SB.forEach(function(b){b.addEventListener('click',function(){manual=true;sub(b.dataset.sub)})});
 v.addEventListener('loadedmetadata',function(){sub(cur)});
-LB.forEach(function(b){b.addEventListener('click',function(){var l=b.dataset.lang;lang(l);try{localStorage.setItem('lang',l)}catch(e){}try{if(/[?&]lang=/.test(location.search))sessionStorage.setItem('lang@'+location.pathname+location.search,l)}catch(e){}})});
-lang(H.lang==='tr'?'tr':'en');
+lang(H.lang);
+if(window.ResizeObserver)new ResizeObserver(fit).observe(NV);else addEventListener('resize',fit);
+if(D.fonts)D.fonts.ready.then(fit);
 /* one film at a time */
 var vs=[].slice.call(D.querySelectorAll('video'));
 vs.forEach(function(x){x.addEventListener('play',function(){vs.forEach(function(y){if(y!==x)y.pause()})})});
