@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Belgesel kurgusu · Kurgu, altyazı, motion grafik ve 3D · Eray Balat</title>
-<meta name="description" content="Belgesel kurgusu: ham görüntüden yayına. Kurgu, yapay zekâ destekli altyazı ve çeviri, motion grafik, 3D canlandırma, renk ve ses. Eray Balat, Citrine Studio.">
+<meta name="description" content="Belgesel kurgusu: ham görüntüden yayına. Kurgu, yapay zekâ destekli altyazı ve çeviri, motion grafik, 3D canlandırma, renk ve ses. Eray Balat, Citrine.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://eraybalat.com/documentary/">
 <meta property="og:type" content="website">
@@ -189,7 +189,7 @@ section{padding-top:92px}
 .legend b{font:600 1.05rem/1.35 var(--sans);color:#fff}
 .zooms{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
 .zooms figure{padding:12px 12px 18px}
-.zooms img{width:100%;height:190px;object-fit:cover;border-radius:6px;background:#111}
+.zooms img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#111}
 .zooms figcaption{padding:14px 8px 0;font-size:16px;color:var(--tx2)}
 .zooms figcaption b{display:block;font:600 1.1rem/1.3 var(--sans);color:#fff;margin-bottom:4px}
 .band{margin-top:70px;padding:34px 38px;border-radius:12px;background:var(--gold);color:#151003;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
@@ -228,6 +228,12 @@ footer a{color:#fff}
 .eyebrow.sky{color:var(--gold)}
 .ai{font-size:14px}
 .subs>span{font-size:13px}
+#main-v{scroll-margin-top:90px}
+.dot,.legend li::before{background:#d81e1e}
+.gal figcaption{top:8px;bottom:auto}
+.offer .mail{margin-top:20px;font:600 1.3rem/1.3 var(--sans);color:#fff;user-select:all;-webkit-user-select:all}
+.offer .send{margin-top:6px;font-size:1rem;color:var(--tx2)}
+@media (min-width:901px){.quote{grid-template-columns:minmax(0,1.1fr) 1fr}.quote img{height:auto;aspect-ratio:16/9;align-self:center}}
 video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff}
 @media (max-width:900px){
  main{margin:8px 6px 0;box-shadow:0 0 0 3px #04101f,0 0 0 4px rgba(255,207,74,.55)}
@@ -261,7 +267,7 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
 
 <main id="main">
 <header class="hero wrap">
-  <div class="eyebrow">Belgesel kurgusu · <span lang="en">Citrine Studio</span></div>
+  <div class="eyebrow">Belgesel kurgusu · <span lang="en">Citrine</span></div>
   <h1>Ham görüntüden <em>yayına hazır belgesele.</em></h1>
   <p class="lead">Çekimi siz yapın, gerisini biz üstlenelim: kurgu, Türkçe ve İngilizce altyazı, harita ve motion grafik, 3D canlandırma, renk ve ses. Gerçek görüntüyü ve röportajı, üretken yapay zekâ ile kurduğumuz sahnelerle birleştiriyoruz.</p>
   <div class="hcta"><a class="btn" href="#teklif">Ücretsiz deneme kurgusu isteyin</a><a class="btn ghost" href="#filmler">Filmleri izleyin</a></div>
@@ -288,7 +294,7 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
         <div class="who">Leonardo Notarbartolo · soygunun lideri</div>
         <h3><span lang="en">FLAWLESS</span>: Antwerp Elmas Soygunu</h3>
         <p>2003'te Antwerp'te kasayı boşaltan ekibin liderine ulaştık ve çevrim içi röportaj yaptık. Planı, kasayı ve yakalanmasına yol açan hatayı filmde kendisi anlatıyor.</p>
-        <small>16:56 · gerçek suç belgeseli</small>
+        <small>16:55 · gerçek suç belgeseli</small>
         <div class="subs" role="group" aria-label="Altyazı dili"><span>ALTYAZI</span>
           <button type="button" data-sub="tr" aria-pressed="true">Türkçe</button>
           <button type="button" data-sub="en" aria-pressed="false">English</button>
@@ -303,11 +309,10 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
         <div class="who">Erdal Kaya · eski FBI özel ajanı</div>
         <h3>Charlie Kirk suikastı nasıl gerçekleşti</h3>
         <p>Erdal Kaya ile röportaj yaptık. Olay yeri 3D olarak yeniden kuruldu; atış, kaçış ve soruşturma adım adım gösterildi.</p>
-        <small>17:07 · güncel olay belgeseli</small>
+        <small>17:06 · güncel olay belgeseli</small>
       </div>
     </article>
   </div>
-  <p class="mix"><b>Nasıl yapıyoruz:</b> gerçek görüntüyü ve röportajı temel alıyoruz. Arşivde olmayan sahneleri 3D ve üretken yapay zekâ ile kurup aynı filmin içinde birleştiriyoruz.</p>
 
   <div class="sub-h">
     <div class="eyebrow">Yapay zekâ destekli belgeseller</div>
@@ -315,16 +320,16 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
   </div>
   <div class="films">
     <article class="film glass">
-      <video controls playsinline preload="none" poster="/documentary/v/e03z7CpMMfc.jpg"><source src="/documentary/v/e03z7CpMMfc.mp4" type="video/mp4"></video>
-      <div><h3>Roma'nın donmaya bıraktığı 40 asker</h3><small>13:36 · tarih belgeseli</small></div>
+      <video controls playsinline preload="none" poster="/documentary/v/e03z7CpMMfc.jpg?v=2"><source src="/documentary/v/e03z7CpMMfc.mp4" type="video/mp4"></video>
+      <div><h3>Roma'nın donmaya bıraktığı 40 asker</h3><small>13:35 · tarih belgeseli</small></div>
     </article>
     <article class="film glass">
-      <video controls playsinline preload="none" poster="/documentary/v/74d4u-aRZPQ.jpg"><source src="/documentary/v/74d4u-aRZPQ.mp4" type="video/mp4"></video>
-      <div><h3>CIA'dan 298 külçe altın alan sahte pilot</h3><small>10:22 · gerçek suç belgeseli</small></div>
+      <video controls playsinline preload="none" poster="/documentary/v/74d4u-aRZPQ.jpg?v=2"><source src="/documentary/v/74d4u-aRZPQ.mp4" type="video/mp4"></video>
+      <div><h3>CIA'dan 298 külçe altın alan sahte pilot</h3><small>10:21 · gerçek suç belgeseli</small></div>
     </article>
     <article class="film glass">
       <video controls playsinline preload="none" poster="/documentary/v/gLDKC20MErs.jpg"><source src="/documentary/v/gLDKC20MErs.mp4" type="video/mp4"></video>
-      <div><h3>DEA'nın gözü önünde kaybolan 1,4 milyon hap</h3><small>10:26 · gerçek suç belgeseli</small></div>
+      <div><h3>DEA'nın gözü önünde kaybolan 1,4 milyon hap</h3><small>10:25 · gerçek suç belgeseli</small></div>
     </article>
   </div>
 </section>
@@ -353,9 +358,9 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
     </ol>
   </figure>
   <div class="zooms">
-    <figure class="glass"><img src="/documentary/tl-a.jpg" alt="Timeline'ın üst kısmı: bölüm işaretleri ve altyazı kanalları" loading="lazy" decoding="async"><figcaption><b>Bölümler ve altyazı</b>Her bölüm işaretli, altyazılar kendi kanalında. Yeni dil eklemek kurguya dokunmaz.</figcaption></figure>
-    <figure class="glass"><img src="/documentary/tl-b.jpg" alt="Timeline'ın orta kısmı: üst üste görüntü katmanları" loading="lazy" decoding="async"><figcaption><b>Görüntü katmanları</b>Röportaj, arşiv, 3D sahne ve grafik ayrı kanallarda, renk kodlu.</figcaption></figure>
-    <figure class="glass"><img src="/documentary/tl-c.jpg" alt="Timeline'ın alt kısmı: anlatım, müzik ve efekt kanalları" loading="lazy" decoding="async"><figcaption><b>Ses kanalları</b>Anlatım, müzik, ortam sesi ve efekt ayrı ayrı mikslenir.</figcaption></figure>
+    <figure class="glass"><img src="/documentary/tl-a.jpg?v=2" width="576" height="324" alt="Yakın plan: mavi COLD OPEN bölüm işareti, altında iki Subtitle kanalı ve turuncu altyazı satırları" loading="lazy" decoding="async"><figcaption><b>Bölüm işareti ve altyazı</b>Mavi şerit COLD OPEN bölüm işareti. Altında iki altyazı kanalı ve turuncu altyazı satırları.</figcaption></figure>
+    <figure class="glass"><img src="/documentary/tl-b.jpg?v=2" width="800" height="450" alt="Yakın plan: V1'den V5'e üst üste görüntü kanalları ve renkli klipler" loading="lazy" decoding="async"><figcaption><b>Görüntü kanalları V1 ile V5</b>Üst üste beş görüntü kanalı; klipler türüne göre renk kodlu.</figcaption></figure>
+    <figure class="glass"><img src="/documentary/tl-c.jpg?v=2" width="800" height="450" alt="Yakın plan: A1'den A8'e sekiz ses kanalı ve dalga formları" loading="lazy" decoding="async"><figcaption><b>Ses kanalları A1 ile A8</b>Sekiz ses kanalı alt alta, her klibin dalga formu görünüyor.</figcaption></figure>
   </div>
   <div class="band"><div><b>Kendi görüntünüzde görmek ister misiniz?</b><span>5 ile 10 dakikalık ham görüntü gönderin, 48 saatte kurgulanmış hâlini ücretsiz teslim edelim.</span></div><a class="btn" href="#teklif">Deneme kurgusu isteyin</a></div>
 </section>
@@ -389,12 +394,11 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
     </div>
     <div class="card glass">
       <h3>Buradan deneyin</h3>
-      <p style="margin-top:12px;color:var(--tx2)">Sayfanın başındaki oynatıcıda FLAWLESS üç dilde altyazıyla oynuyor. Dili değiştirmek için oynatıcının altındaki düğmeleri kullanın.</p>
+      <p style="margin-top:12px;color:var(--tx2)">Yukarıdaki FLAWLESS oynatıcısında Türkçe, İngilizce ve İtalyanca altyazı var; dili oynatıcının altındaki düğmelerle değiştirin.</p>
       <ul class="list">
-        <li><div><b>Türkçe ve İngilizce altyazı.</b></div></li>
-        <li><div><b>İtalyanca dublaj.</b> Filmin İtalyanca sürümü, anlatıcının klonlanmış sesiyle seslendirildi.</div></li>
+        <li><div><b>Üç dilde altyazı.</b> Türkçe, İngilizce, İtalyanca.</div></li>
       </ul>
-      <p style="margin-top:20px"><a class="btn ghost" href="#filmler">Oynatıcıya dön ↑</a></p>
+      <p style="margin-top:20px"><a class="btn ghost" href="#main-v">Oynatıcıya dön ↑</a></p>
     </div>
   </div>
 </section>
@@ -414,7 +418,7 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
     <div class="q">
       <blockquote>“Belgesel için sana minnettarım, çok beğendim.”</blockquote>
       <cite>Leonardo Notarbartolo, bitmiş film hakkında</cite>
-      <p>2003 Antwerp elmas soygununun lideriyle çevrim içi röportaj yaptık; plan, kasa ve o tek hata filmde kendi ağzından anlatılıyor. Filmi izledi ve onayladı.</p>
+      <p>2003 Antwerp elmas soygununun lideriyle çevrim içi röportaj yaptık; planı, kasayı ve o tek hatayı filmde kendisi anlatıyor. Bitmiş filmi izledi; yorumu yukarıda.</p>
     </div>
   </div>
   <ul class="nums">
@@ -431,18 +435,18 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
   <div class="two">
     <div class="card glass">
       <ul class="list" style="margin-top:0">
-        <li><div><b>Uzun bölüm kurgusu.</b> 30 ile 60 dakikalık bölümler, ilk dakikada izleyiciyi tutan açılışla.</div></li>
-        <li><div><b>Harita ve rota animasyonu.</b> İzleyici nerede olduğunu her an bilir.</div></li>
-        <li><div><b>Tarih bölümlerinde 3D.</b> Yıkılmış bir kale, eski bir pazar, kayıp bir yol yeniden kurulur.</div></li>
-        <li><div><b>Çok dilli altyazı.</b> Aynı bölüm Türkçe ve İngilizce izleyiciye birlikte çıkar.</div></li>
+        <li><div><b>Uzun bölüm kurgusu.</b> Örnek filmlerimiz 10 ile 17 dakika; 30 ile 60 dakikalık bölümleri de aynı yöntemle, güçlü bir açılışla kurarız.</div></li>
+        <li><div><b>Harita ve rota animasyonu.</b> Filmlerimizdeki harita grafiklerini sizin güzergâhınıza uygularız; izleyici nerede olduğunu bilir.</div></li>
+        <li><div><b>Tarih bölümlerinde 3D.</b> FLAWLESS'taki kasa ve bina gibi, görüntüsü olmayan yerleri 3D ile kurarız.</div></li>
+        <li><div><b>İki dilde altyazı.</b> Aynı bölüm Türkçe ve İngilizce konuşan izleyiciye aynı gün çıkar.</div></li>
       </ul>
     </div>
     <div class="card glass">
       <ul class="list" style="margin-top:0">
-        <li><div><b>Takvimli teslim.</b> Haftada birkaç bölümlük yayın düzenine göre plan yapılır.</div></li>
-        <li><div><b>Tek muhatap.</b> Kurgu, grafik ve altyazı için ayrı ayrı kişi aramazsınız.</div></li>
+        <li><div><b>Takvimli teslim.</b> Teslim tarihleri yayın takviminize göre baştan belirlenir.</div></li>
+        <li><div><b>Tek muhatap.</b> Bütün notlarınız tek kişiye gider.</div></li>
         <li><div><b>Düzeltme turları.</b> Notlar zaman koduyla alınır, sürüm sürüm işlenir.</div></li>
-        <li><div><b>Faturalı çalışma.</b></div></li>
+        <li><div><b>Faturalı çalışma.</b> Her iş resmî faturayla yapılır.</div></li>
       </ul>
     </div>
   </div>
@@ -452,11 +456,11 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
   <div class="eyebrow">Ekip</div>
   <h2 id="ek-h">Kim yapıyor</h2>
   <div class="three">
-    <div class="card glass"><b>Eray Balat</b><i lang="en">Film Director &amp; Creative Producer</i><span>Yönetmen, yazar, kurgu ve anlatım.</span></div>
-    <div class="card glass"><b>Berkay Efe Balat</b><i lang="en">Film Director &amp; Video Producer</i><span>Yönetmen, yazar, kurgu ve anlatım; 3D ve yapay zekâ görselleri.</span></div>
+    <div class="card glass"><b>Eray Balat</b><i lang="en">Film Director &amp; Creative Producer</i><span>Yönetmenlik, yazım, kurgu ve anlatım.</span></div>
+    <div class="card glass"><b>Berkay Efe Balat</b><i lang="en">Film Director &amp; Video Producer</i><span>Yönetmenlik, yazım, kurgu ve anlatım; 3D ve yapay zekâ görselleri.</span></div>
   </div>
   <ul class="proof">
-    <li><b>1.lik</b> · Generative Media Hackathon Istanbul 2026, Creative Track</li>
+    <li><b>Birincilik</b> · Generative Media Hackathon Istanbul 2026, Creative Track</li>
     <li>Erciyes Üniversitesi Radyo, Televizyon ve Sinema</li>
     <li>ABD, Avrupa ve Türkiye'den müşteriler</li>
   </ul>
@@ -467,11 +471,13 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
     <div class="eyebrow">Deneme kurgusu</div>
     <h2 id="te-h">Önce görün, <em>sonra karar verin</em></h2>
     <p>Ham görüntünüzden 5 ile 10 dakikalık bir bölüm gönderin. 48 saat içinde kurgulanmış, Türkçe ve İngilizce altyazılı hâlini ücretsiz teslim edelim. Beğenirseniz devam ederiz.</p>
-    <div class="cta"><a class="btn" href="mailto:eray@eraybalat.com?subject=Belgesel%20kurgusu">Deneme kurgusu isteyin: eray@eraybalat.com</a><a class="btn ghost" href="/tr/flawless/">FLAWLESS vaka sayfası</a></div>
+    <div class="cta"><a class="btn" href="mailto:eray@eraybalat.com?subject=Belgesel%20kurgusu">Deneme kurgusu isteyin</a><a class="btn ghost" href="/tr/flawless/">FLAWLESS vaka sayfası</a></div>
+    <p class="mail">eray@eraybalat.com</p>
+    <p class="send">Görüntüyü Drive ya da WeTransfer bağlantısıyla gönderebilirsiniz.</p>
   </div>
 </section>
 </main>
-<footer>Eray Balat · Citrine Studio · <a href="/tr/">eraybalat.com</a></footer>
+<footer>Eray Balat · Citrine · <a href="/tr/">eraybalat.com</a></footer>
 
 <script>
 (function(){
