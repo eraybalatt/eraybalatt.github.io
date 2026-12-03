@@ -33,14 +33,12 @@
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--tx);font:400 17px/1.62 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(180deg,rgba(3,14,26,.30),rgba(3,14,26,.62) 520px,rgba(3,14,26,.70)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='w' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.045' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='5' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3Crect width='160' height='160' fill='%2307223a'/%3E%3Cg filter='url%28%23w%29' stroke='%23031221' stroke-width='3' stroke-linejoin='round'%3E%3Cpath d='M80.0 40.0L68.3 51.7L68.3 68.3L51.7 68.3L40.0 80.0L28.3 68.3L11.7 68.3L11.7 51.7L0.0 40.0L11.7 28.3L11.7 11.7L28.3 11.7L40.0 0.0L51.7 11.7L68.3 11.7L68.3 28.3Z' fill='%230d3a5c'/%3E%3Cpath d='M160.0 40.0L148.3 51.7L148.3 68.3L131.7 68.3L120.0 80.0L108.3 68.3L91.7 68.3L91.7 51.7L80.0 40.0L91.7 28.3L91.7 11.7L108.3 11.7L120.0 0.0L131.7 11.7L148.3 11.7L148.3 28.3Z' fill='%230b3252'/%3E%3Cpath d='M80.0 120.0L68.3 131.7L68.3 148.3L51.7 148.3L40.0 160.0L28.3 148.3L11.7 148.3L11.7 131.7L0.0 120.0L11.7 108.3L11.7 91.7L28.3 91.7L40.0 80.0L51.7 91.7L68.3 91.7L68.3 108.3Z' fill='%230f4166'/%3E%3Cpath d='M160.0 120.0L148.3 131.7L148.3 148.3L131.7 148.3L120.0 160.0L108.3 148.3L91.7 148.3L91.7 131.7L80.0 120.0L91.7 108.3L91.7 91.7L108.3 91.7L120.0 80.0L131.7 91.7L148.3 91.7L148.3 108.3Z' fill='%230a2c49'/%3E%3Cpath d='M0 -9l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M80 -9l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M160 -9l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M0 71l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M80 71l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M160 71l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M0 151l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M80 151l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M160 151l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Ccircle cx='40' cy='40' r='5' fill='%235d4a1c'/%3E%3Ccircle cx='120' cy='40' r='5' fill='%235d4a1c'/%3E%3Ccircle cx='40' cy='120' r='5' fill='%235d4a1c'/%3E%3Ccircle cx='120' cy='120' r='5' fill='%235d4a1c'/%3E%3C/g%3E%3C/svg%3E") center top/160px}
-body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .96  0 0 0 0 .9  0 0 0 0 .78  0 0 0 .55 -.18'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url%28%23n%29'/%3E%3C/svg%3E");opacity:.5}
 a{color:inherit}
 img,video{max-width:100%;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding-left:22px;padding-right:22px}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#000;padding:8px 12px;z-index:50}
 .glass{position:relative;background:linear-gradient(150deg,rgba(154,209,255,.085),rgba(154,209,255,.035) 46%,rgba(252,195,0,.035));border:1px solid var(--ln);border-radius:20px;box-shadow:inset 0 1px 0 rgba(214,236,255,.16),0 26px 60px -34px rgba(0,0,0,.85)}
-.glass.blur{-webkit-backdrop-filter:blur(16px) saturate(1.25);backdrop-filter:blur(16px) saturate(1.25);background:rgba(8,26,51,.62)}
+.glass.blur{background:rgba(8,26,51,.62)}
 .glass.gold{border-color:var(--lna);background:linear-gradient(150deg,rgba(252,195,0,.11),rgba(252,195,0,.03) 50%,rgba(154,209,255,.05))}
 nav.top{position:sticky;top:12px;z-index:30;margin:12px auto 0;max-width:1120px;padding:0 22px}
 nav.top .in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 10px 9px 20px;border-radius:999px}
@@ -143,19 +141,17 @@ footer a{color:var(--tx2)}
  .quote{grid-template-columns:1fr}.quote img{max-height:260px}
  .dot{width:20px;height:20px;margin:-10px 0 0 -10px;font-size:10px;box-shadow:0 0 0 3px rgba(252,195,0,.26)}
  section{padding-top:70px}
- .glass.blur{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(8,26,51,.95)}
+ .glass.blur{background:#061427}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* === Okunaklı katman: çini duvar yalnız kenarda, içerik düz lacivert sayfada === */
 :root{--tx:#ffffff;--tx2:#d5e0ee;--tx3:#9fb3cb;--gold:#ffcf4a;--panel:#0c2444;--ln:#24476f;--sans:"Instrument Sans",Inter,system-ui,sans-serif}
 body{font:400 18px/1.65 Inter,system-ui,sans-serif;color:var(--tx)}
-body::before{background:linear-gradient(rgba(3,12,24,.35),rgba(3,12,24,.35)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cfilter id='w' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.045' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='5' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3Crect width='160' height='160' fill='%2307223a'/%3E%3Cg filter='url%28%23w%29' stroke='%23031221' stroke-width='3' stroke-linejoin='round'%3E%3Cpath d='M80.0 40.0L68.3 51.7L68.3 68.3L51.7 68.3L40.0 80.0L28.3 68.3L11.7 68.3L11.7 51.7L0.0 40.0L11.7 28.3L11.7 11.7L28.3 11.7L40.0 0.0L51.7 11.7L68.3 11.7L68.3 28.3Z' fill='%230d3a5c'/%3E%3Cpath d='M160.0 40.0L148.3 51.7L148.3 68.3L131.7 68.3L120.0 80.0L108.3 68.3L91.7 68.3L91.7 51.7L80.0 40.0L91.7 28.3L91.7 11.7L108.3 11.7L120.0 0.0L131.7 11.7L148.3 11.7L148.3 28.3Z' fill='%230b3252'/%3E%3Cpath d='M80.0 120.0L68.3 131.7L68.3 148.3L51.7 148.3L40.0 160.0L28.3 148.3L11.7 148.3L11.7 131.7L0.0 120.0L11.7 108.3L11.7 91.7L28.3 91.7L40.0 80.0L51.7 91.7L68.3 91.7L68.3 108.3Z' fill='%230f4166'/%3E%3Cpath d='M160.0 120.0L148.3 131.7L148.3 148.3L131.7 148.3L120.0 160.0L108.3 148.3L91.7 148.3L91.7 131.7L80.0 120.0L91.7 108.3L91.7 91.7L108.3 91.7L120.0 80.0L131.7 91.7L148.3 91.7L148.3 108.3Z' fill='%230a2c49'/%3E%3Cpath d='M0 -9l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M80 -9l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M160 -9l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M0 71l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M80 71l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M160 71l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M0 151l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M80 151l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Cpath d='M160 151l9 9-9 9-9-9z' fill='%235d4a1c'/%3E%3Ccircle cx='40' cy='40' r='5' fill='%235d4a1c'/%3E%3Ccircle cx='120' cy='40' r='5' fill='%235d4a1c'/%3E%3Ccircle cx='40' cy='120' r='5' fill='%235d4a1c'/%3E%3Ccircle cx='120' cy='120' r='5' fill='%235d4a1c'/%3E%3C/g%3E%3C/svg%3E") center top/160px}
-body::after{display:none}
 main{max-width:1240px;margin:16px auto 0;background:#07182e;border:1px solid #2b5c8f;box-shadow:0 0 0 6px #04101f,0 0 0 7px rgba(255,207,74,.55);padding-bottom:70px}
 .wrap{max-width:1120px;padding-left:44px;padding-right:44px}
 nav.top{max-width:1240px;padding:0;top:10px}
 .glass,.glass.gold{border-radius:10px;border:1px solid var(--ln);background:var(--panel);box-shadow:none}
-.glass.blur{background:#061427;border-radius:8px;border:1px solid #2b5c8f;-webkit-backdrop-filter:none;backdrop-filter:none}
+.glass.blur{background:#061427;border-radius:8px;border:1px solid #2b5c8f}
 .brand{font:600 13px/1 var(--sans);letter-spacing:.12em;color:#fff}.brand b{color:var(--gold);font-weight:600}
 nav.top ul a{font-size:15px;font-weight:500;color:var(--tx2);border-radius:6px}
 .btn{padding:15px 26px;border-radius:8px;font:600 16px/1 var(--sans);background:var(--gold);color:#151003;box-shadow:none}
@@ -254,8 +250,20 @@ footer a{color:#fff}
 .strip .gal{grid-template-columns:repeat(3,1fr);gap:8px;margin-top:0}
 .gal-note{margin-top:22px}
 video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff}
+/* çini duvar (ana sayfayla aynı karo), ortada lacivert sayfa */
+body{background:#5fa9d8 url(/assets/cini-tile.webp) 0 0/118px 118px repeat}
+main{border:3px solid #f3e6c8;border-radius:3px;box-shadow:0 0 0 2px #5a3b22;outline:1.5px solid #e3a52f;outline-offset:-9px}
+nav.top .glass.blur{border:2px solid #f3e6c8;border-radius:3px;box-shadow:0 0 0 2px #5a3b22}
+footer{border:2px solid #f3e6c8;border-radius:3px;box-shadow:0 0 0 2px #5a3b22}
+.m3{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.m3 figure{padding:12px;border-radius:10px;background:var(--panel);border:1px solid var(--ln)}
+.m3 figcaption{padding:2px 4px 12px;font:600 1.05rem/1.3 var(--sans);color:#fff}
+.m3 figcaption b{color:var(--gold);font-weight:600}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.g2 img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px;background:#000}
 @media (max-width:900px){
- main{margin:8px 6px 0;box-shadow:0 0 0 3px #04101f,0 0 0 4px rgba(255,207,74,.55)}
+ main{margin:8px 6px 0;outline-offset:-7px}
+ .m3{grid-template-columns:1fr}
  nav.top{margin:8px 6px 0}
  .wrap{padding-left:18px;padding-right:18px}
  body{font-size:17px}
@@ -279,6 +287,7 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
     <li><a href="#timeline" lang="en">Timeline</a></li>
     <li><a href="#surec">Süreç</a></li>
     <li><a href="#altyazi">Altyazı</a></li>
+    <li><a href="#modelleme">3D modelleme</a></li>
   </ul>
   <a class="btn" href="#iletisim">İletişim</a>
 </div></nav>
@@ -351,10 +360,22 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
   </div>
 </section>
 
+<section class="wrap" id="modelleme" aria-labelledby="md-h">
+  <div class="eyebrow">3D modelleme</div>
+  <h2 id="md-h">Görüntüsü olmayan yerleri <em>3D ile kuruyoruz</em></h2>
+  <p class="lead">Filmlerden kareler. Hepsi 3D modelleme: bina, sokak, kasa odası, etkinlik alanı, Roma dönemi yapılar, ev, jet ve mahkeme salonu ayrı ayrı modellendi ve ışıklandırıldı.</p>
+  <div class="m3">
+    <figure><figcaption>3D modelleme · <b><span lang="en">FLAWLESS</span></b></figcaption><div class="g2"><img src="/documentary/f/3d-flawless-gece.jpg" width="800" height="450" alt="FLAWLESS, 3D: gece, ışıklı pencereleriyle bina ve sokak" loading="lazy" decoding="async"><img src="/documentary/f/3d-flawless-saat.jpg" width="800" height="450" alt="FLAWLESS, 3D: köşesinde büyük saat olan bina ve bariyerler" loading="lazy" decoding="async"><img src="/documentary/f/3d-flawless-kasa.jpg" width="800" height="450" alt="FLAWLESS, 3D: kırılmış kasa kutuları, altın ve para" loading="lazy" decoding="async"><img src="/documentary/f/3d-flawless-elmas.jpg" width="800" height="450" alt="FLAWLESS, 3D: kesenin içinde ham elmaslar" loading="lazy" decoding="async"></div></figure>
+    <figure><figcaption>3D modelleme · <b>Charlie Kirk suikastı</b></figcaption><div class="g2"><img src="/documentary/f/3d-kirk-alan-1.jpg" width="800" height="450" alt="Kirk filmi, 3D: etkinlik alanı ve kalabalık, yukarıdan çapraz görünüm" loading="lazy" decoding="async"><img src="/documentary/f/3d-kirk-alan-2.jpg" width="800" height="450" alt="Kirk filmi, 3D: etkinlik alanı ve kalabalık, karşıdan görünüm" loading="lazy" decoding="async"><img src="/documentary/f/3d-kirk-alan-3.jpg" width="800" height="450" alt="Kirk filmi, 3D: çadır, bariyerler ve kalabalık, yakın görünüm" loading="lazy" decoding="async"><img src="/documentary/f/3d-kirk-alan-4.jpg" width="640" height="360" alt="Kirk filmi, 3D: bariyer önündeki kalabalık ve görevli" loading="lazy" decoding="async"></div></figure>
+    <figure><figcaption>3D modelleme · <b>Roma'nın 40 askeri</b></figcaption><div class="g2"><img src="/documentary/f/3d-roma-hamam.jpg" width="800" height="450" alt="Roma filmi, 3D: karda ışıklı taş hamam" loading="lazy" decoding="async"><img src="/documentary/f/3d-roma-kapi.jpg" width="800" height="450" alt="Roma filmi, 3D: sütunlar arasında kemerli ahşap kapı" loading="lazy" decoding="async"><img src="/documentary/f/3d-roma-odun.jpg" width="800" height="450" alt="Roma filmi, 3D: buz üstünde odun yığını ve yansıması" loading="lazy" decoding="async"><img src="/documentary/f/3d-roma-halka.jpg" width="800" height="450" alt="Roma filmi, 3D: buz üstünde halka olmuş kırk asker, yukarıdan" loading="lazy" decoding="async"></div></figure>
+    <figure><figcaption>3D modelleme · <b>Sahte pilot</b></figcaption><div class="g2"><img src="/documentary/f/3d-pilot-mahalle.jpg" width="800" height="450" alt="Sahte pilot filmi, 3D: banliyöde ev ve araçlar, yukarıdan" loading="lazy" decoding="async"><img src="/documentary/f/3d-pilot-jet.jpg" width="800" height="450" alt="Sahte pilot filmi, 3D: gün batımında apronda özel jet" loading="lazy" decoding="async"><img src="/documentary/f/3d-pilot-altin.jpg" width="800" height="450" alt="Sahte pilot filmi, 3D: masada altın külçe dolu çantalar ve eldiven" loading="lazy" decoding="async"><img src="/documentary/f/3d-pilot-mahkeme.jpg" width="800" height="450" alt="Sahte pilot filmi, 3D: mahkeme salonu" loading="lazy" decoding="async"></div></figure>
+  </div>
+</section>
+
 <section class="wrap" id="timeline" aria-labelledby="tl-h">
   <div class="eyebrow">Kurgunun arkası</div>
   <h2 id="tl-h">Bir bölüm <em>kurgu masasında</em> böyle görünür</h2>
-  <p class="lead">FLAWLESS'ın gerçek kurgu dosyası. Sekiz video ve sekiz ses kanalı; her sahne, grafik, altyazı, müzik ve efekt elle yerleştirildi. Kırmızı numaralar aşağıda açıklanıyor.</p>
+  <p class="lead">FLAWLESS'ın gerçek kurgu dosyası. Önce senaryodaki bölümleri kurduk, sonra röportajdan seçtiğimiz cümleleri sıraya dizdik. Gerçek görüntü, 3D sahneler ve grafik bu konuşmanın üstüne katman katman yerleşti; ses tasarımı, müzik ve altyazı en son bağlandı. Sekiz video ve sekiz ses kanalı; kırmızı numaralar aşağıda açıklanıyor.</p>
   <figure class="tl glass">
     <div class="tlw">
       <img src="/flawless/timeline.webp" width="1830" height="1040" alt="Adobe Premiere Pro'da FLAWLESS belgeselinin ana zaman çizelgesi: bölüm işaretleri, altyazı kanalları, renk ve gren katmanları, sekiz video ve sekiz ses kanalı" loading="lazy" decoding="async">
@@ -366,12 +387,12 @@ video::cue{font:600 1em Inter,sans-serif;background:rgba(3,12,24,.85);color:#fff
       <span class="dot" style="left:52%;top:58%" aria-hidden="true">6</span>
     </div>
     <ol class="legend">
-      <li><div><b>Bölüm işaretleri</b>Hikâyenin iskeleti timeline'ın üstünde: açılış, plan, soygun, kaçış, hata.</div></li>
-      <li><div><b>Altyazı kanalları</b>İki ayrı altyazı kanalı. Dil eklemek kurguyu bozmaz.</div></li>
-      <li><div><b>Renk ve gren</b>Bütün filme tek katmandan uygulanır, görünüm baştan sona aynı kalır.</div></li>
-      <li><div><b>Görüntü katmanları</b>Çekim, arşiv, 3D sahne ve motion grafik ayrı kanallarda, renk kodlu.</div></li>
-      <li><div><b>Anlatım</b>Ses önce kurulur, görüntü ona oturur. Tempo buradan gelir.</div></li>
-      <li><div><b>Müzik ve efekt</b>Müzik, ortam sesi ve efektler ayrı kanallarda mikslenir.</div></li>
+      <li><div><b>Bölüm işaretleri</b>Senaryodaki yapı timeline'ın üstünde işaretli: açılış, plan, soygun, kaçış, hata. Kurgu bu iskelete göre ilerler.</div></li>
+      <li><div><b>Altyazı kanalları</b>Altyazı iki ayrı kanalda durur. Yeni bir dil eklemek kurguya dokunmadan yapılır.</div></li>
+      <li><div><b>Renk ve gren</b>Bütün filme tek katmandan uygulanır; röportaj, gerçek görüntü ve 3D aynı görünümde birleşir.</div></li>
+      <li><div><b>Görüntü katmanları</b>Röportaj, gerçek görüntü, 3D sahne ve motion grafik üst üste ayrı kanallarda; klipler türüne göre renk kodlu.</div></li>
+      <li><div><b>Röportaj seçkisi</b>Röportajdan seçilen cümleler önce sıraya dizilir, görüntü bu konuşmaya oturtulur. Tempo buradan gelir.</div></li>
+      <li><div><b>Ses tasarımı ve müzik</b>Müzik, ortam sesi ve efektler ayrı kanallarda; konuşma hep önde kalacak şekilde mikslenir.</div></li>
     </ol>
   </figure>
   <div class="zooms">
