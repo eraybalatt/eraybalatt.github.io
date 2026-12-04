@@ -89,6 +89,10 @@ Son güncelleme / Last updated: 2026-12-01
   - [Image-to-video aracınız görselinizi görmüyor olabilir](https://eraybalat.com/yazilar/image-to-video-baslangic-karesi/): Gerçek başlangıç karesi ile stil referansı arasındaki fark ve tek üretimlik test.
 - [Writing (English)](https://eraybalat.com/blog/): Index of articles on AI filmmaking craft.
 
+## Documentary
+
+- [Documentary editing and production (English, 12 languages)](https://eraybalat.com/documentary/): Documentary editing from raw footage to publish: editing, AI-assisted subtitles and translation, motion graphics, 3D animation, color and sound. Work includes the FLAWLESS documentary.
+
 ## Sık sorulanlar / FAQ
 
 - [Sık Sorulan Sorular (Türkçe)](https://eraybalat.com/sss/)

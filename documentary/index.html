@@ -6,7 +6,7 @@
 <script>(function(){var d=document.documentElement,L=["en","tr","fr","de","it","es","pt","fi","zh","ja","ko","ar"],l,q=(/[?&]lang=([a-z]{2})(?:&|$)/.exec(location.search)||[])[1];if(L.indexOf(q)<0)q=0;if(q){try{l=sessionStorage.getItem('lang@'+location.pathname+location.search)}catch(e){}if(L.indexOf(l)<0)l=q}if(!l){try{l=localStorage.getItem('lang')}catch(e){}}if(L.indexOf(l)<0)l='en';d.lang=l;if(l==='ar')d.dir='rtl';if(l!=='en'){d.className+=' lw';setTimeout(function(){d.classList.remove('lw')},3000);if(l!=='tr')window.I18N=fetch('/documentary/i18n/'+l+'.json?v=1').then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return null})}})();</script>
 <title>Documentary Editing · Subtitles, motion graphics and 3D · Eray Balat</title>
 <meta name="description" content="Documentary editing from raw footage to publish: editing, AI-assisted subtitles and translation, motion graphics, 3D animation, color and sound. Eray Balat, Citrine.">
-<meta name="robots" content="noindex, nofollow">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://eraybalat.com/documentary/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Documentary Editing · Eray Balat">
