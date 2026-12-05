@@ -480,10 +480,12 @@
     });
   });
 
-  // archery opening
+  // archery opening (skip for reduced motion or repeat visits in the same session)
   (function(){
     var intro=document.getElementById('intro'); if(!intro) return;
-    if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){ intro.parentNode&&intro.parentNode.removeChild(intro); return; }
+    var seen=false; try{ seen=!!sessionStorage.getItem('eb_leather_intro'); }catch(e){}
+    if(seen || (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)){ intro.parentNode&&intro.parentNode.removeChild(intro); return; }
+    try{ sessionStorage.setItem('eb_leather_intro','1'); }catch(e){}
     document.body.classList.add('introlock');
     var cleared=false;
     function unlock(){ document.body.classList.remove('introlock'); }

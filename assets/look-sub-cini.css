@@ -85,6 +85,12 @@ html:not(#sj) .btn-s:hover{background:rgba(243,230,200,.1) !important}
 html:not(#sj) .qform .chip span{border-radius:3px !important;border-color:var(--sj-line-2) !important}
 html:not(#sj) .qform .chip input:checked+span{background:var(--sj-sky) !important;border-color:var(--sj-sky) !important;color:#0f2b55 !important}
 html:not(#sj) .qform :is(input[type=email],textarea){background:var(--sj-field) !important;border-color:var(--sj-line-2) !important;border-radius:3px !important}
+html:not(#sj) .cta .qform-alt a{background:none !important;color:var(--sj-sky-t) !important;padding:0 !important;border:0 !important;border-bottom:1px solid rgba(166,212,242,.45) !important;border-radius:0 !important;font-weight:600 !important}
+html:not(#sj) .copy-email{display:inline-flex;align-items:center;margin-left:8px;padding:4px 10px;border-radius:3px !important;border:1px solid var(--sj-line-2) !important;background:var(--sj-field) !important;color:var(--sj-ink) !important;font-family:var(--mono,monospace);font-size:.74rem;letter-spacing:.04em;cursor:pointer;vertical-align:middle}
+html:not(#sj) .copy-email:hover{background:var(--sj-card) !important}
+html:not(#sj) .copy-email[data-copied="1"]{background:var(--sj-cream) !important;color:#12305c !important;border-color:var(--sj-cream) !important}
+html:not(#sj) .card .card-go{display:inline-block;margin-top:12px;font-size:.86rem;font-weight:600;color:var(--sj-sky-t) !important;text-decoration:none;border-bottom:1px solid rgba(166,212,242,.45);padding-bottom:1px}
+html:not(#sj) .card .card-go:hover{color:#fff !important;border-bottom-color:#fff !important}
 
 /* ---- 404: karatay yıldızı yerine rayın madalyonu, büyük krem 404 ---- */
 html:not(#sj) body>div.wrap>svg.star{display:none !important}

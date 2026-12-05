@@ -402,5 +402,18 @@
     "ja": "ドキュメンタリー『FLAWLESS』のカバー",
     "ko": "다큐멘터리 FLAWLESS 표지",
     "ar": "غلاف الفيلم الوثائقي FLAWLESS"
+  },
+  "Copy email address": {
+    "tr": "E-posta adresini kopyala",
+    "fr": "Copier l’adresse e-mail",
+    "de": "E-Mail-Adresse kopieren",
+    "it": "Copia indirizzo email",
+    "es": "Copiar correo electrónico",
+    "pt": "Copiar endereço de e-mail",
+    "fi": "Kopioi sähköpostiosoite",
+    "zh": "复制邮箱地址",
+    "ja": "メールアドレスをコピー",
+    "ko": "이메일 주소 복사",
+    "ar": "نسخ البريد الإلكتروني"
   }
 }

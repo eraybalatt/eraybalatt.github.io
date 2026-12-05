@@ -66,4 +66,8 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
+# LLM-friendly factual summaries:
+# https://eraybalat.com/llms.txt
+# https://eraybalat.com/llms-full.txt
+
 Sitemap: https://eraybalat.com/sitemap.xml

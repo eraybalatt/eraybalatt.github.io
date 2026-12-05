@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://api.web3forms.com https://cloudflareinsights.com; base-uri 'self'; form-action 'self' https://api.web3forms.com; object-src 'none'; upgrade-insecure-requests" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -36,6 +36,9 @@
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "Service", "@id": "https://eraybalat.com/ai-video-production-europe/#service", "name": "AI video production for brands and agencies in Europe", "serviceType": "AI video production", "provider": [{"@id": "https://eraybalat.com/#eray"}, {"@id": "https://eraybalat.com/#studio"}], "url": "https://eraybalat.com/ai-video-production-europe/", "areaServed": [{"@type": "Place", "name": "Europe"}, {"@type": "Country", "name": "Germany"}, {"@type": "Country", "name": "France"}, {"@type": "Country", "name": "Italy"}, {"@type": "Country", "name": "Spain"}, {"@type": "Country", "name": "Netherlands"}, {"@type": "Country", "name": "Austria"}, {"@type": "Country", "name": "Switzerland"}, {"@type": "Country", "name": "United Kingdom"}, {"@type": "Country", "name": "Türkiye"}, {"@type": "Country", "name": "United States"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Eray Balat", "item": "https://eraybalat.com/"}, {"@type": "ListItem", "position": 2, "name": "AI video production for brands and agencies in Europe", "item": "https://eraybalat.com/ai-video-production-europe/"}]}
 </script>
 <style>
 :root{--bg:#3a5069;--bg-soft:#43607c;--text:#f6f8fa;--muted:#d3dde7;--c1:#8cc8ff;--c2:#8cc8ff;--c3:#b4dbff;
@@ -168,15 +171,28 @@ footer a:hover{text-decoration:underline}
 <p>Email eray@eraybalat.com with a short brief: how many films, their length, the formats and the deadline. You get a fixed quote within 24 hours, and a 20 to 30 minute online call locks down the project.</p>
 </div>
 </details>
-  <section class="cta">
+  <section class="cta" id="brief">
     <h2>Send a brief</h2>
     <p>A few sentences are enough: what the film is for, how many versions and formats, and the deadline. A fixed quote comes back within 24 hours.</p>
-    <a href="mailto:eray@eraybalat.com">eray@eraybalat.com</a>
+    <form class="qform" id="brief-form" method="post" action="https://api.web3forms.com/submit" autocomplete="on">
+      <input type="hidden" name="access_key" value="b77ff153-998f-4550-aaff-2e1c474df49d" />
+      <input type="hidden" name="subject" value="New project inquiry — eraybalat.com [en · /ai-video-production-europe/]" />
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <fieldset><legend>What do you need?</legend><label class="chip"><input type="radio" name="project_type" value="Brand or product film" /><span>Brand film</span></label><label class="chip"><input type="radio" name="project_type" value="UGC / social ad" /><span>UGC / social ad</span></label><label class="chip"><input type="radio" name="project_type" value="Fashion / product film" /><span>Fashion / product</span></label><label class="chip"><input type="radio" name="project_type" value="Documentary" /><span>Documentary</span></label><label class="chip"><input type="radio" name="project_type" value="Something else" /><span>Other</span></label></fieldset>
+      <fieldset><legend>Timeline (optional)</legend><label class="chip"><input type="radio" name="timeline" value="Urgent (1-2 weeks)" /><span>1–2 weeks</span></label><label class="chip"><input type="radio" name="timeline" value="This month" /><span>This month</span></label><label class="chip"><input type="radio" name="timeline" value="Flexible" /><span>Flexible</span></label></fieldset>
+      <div><label class="ql" for="qf-email">Your email</label><input id="qf-email" type="email" name="email" autocomplete="email" placeholder="name@company.com" required /></div>
+      <div><label class="ql" for="qf-msg">Your brief &amp; deadline</label><textarea id="qf-msg" name="message" rows="4" placeholder="Formats, languages, rough length, deadline" required></textarea></div>
+      <button type="submit" class="form-send">Get my quote →</button>
+      <p class="ct-note">Free, no obligation. Fixed quote within 24 hours (GMT+3, EU overlap).</p>
+      <p class="form-status" aria-live="polite"></p>
+    </form>
+    <p class="qform-alt">Prefer email? <a href="mailto:eray@eraybalat.com">eray@eraybalat.com</a><button type="button" class="copy-email" data-copy="eray@eraybalat.com" aria-label="Copy email address">Copy</button> · <a href="/privacy/">Privacy</a></p>
   </section>
   <footer>
     <p>Eray Balat · Film Director &amp; Creative Producer · Citrine Studio, Türkiye. Working with clients across Europe, the US and Türkiye.<br /><a href="/">Portfolio</a> · <a href="/hire/">Services</a> · <a href="/documentary/">Documentary</a> · <a href="/faq/">FAQ (English)</a></p>
   </footer>
 </main>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4e23e795ac2a4578be43001c45acbf74", "spa": false}'></script>
+<script src="/assets/quote-form.js" defer></script>
 </body>
 </html>

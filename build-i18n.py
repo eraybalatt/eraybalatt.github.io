@@ -267,12 +267,15 @@ def build(src_rel, lang, cfg, meta_all, tmap=None):
     fixed = absolutise(soup)
 
     # 6) dile bağlı linkler
+    EU_HREF = {"de": "/de/faq/", "fr": "/fr/faq/", "it": "/it/faq/", "es": "/es/faq/"}
     for a in soup.select("a[data-faq]"):
         a["href"] = FAQ_HREF.get(lang, FAQ_HREF["en"])
     for a in soup.select("a[data-hire]"):
         a["href"] = HIRE_HREF.get(lang, HIRE_HREF["en"])
     for a in soup.select("a[data-blog]"):
         a["href"] = BLOG_HREF.get(lang, BLOG_HREF["en"])
+    for a in soup.select("a[data-eu]"):
+        a["href"] = EU_HREF.get(lang, "/ai-video-production-europe/")
     # Detective mode (/files/) has its own Turkish build at /tr/files/
     for a in soup.select('a[href="/files/"]'):
         a["href"] = FILES_HREF.get(lang, FILES_HREF["en"])
@@ -313,12 +316,12 @@ def build(src_rel, lang, cfg, meta_all, tmap=None):
             el.attrs.pop("data-en", None)
             el.attrs.pop("data-tr", None)
 
-    # 7) JSON-LD: sayfa düğümünü bu dile bağla
+    # 7) JSON-LD: sayfa düğümünü bu dile bağla (geçersiz JSON varsa sessizce atlama, derlemeyi durdur)
     for s in soup.find_all("script", type="application/ld+json"):
         try:
             data = json.loads(s.string)
-        except Exception:
-            continue
+        except Exception as exc:
+            sys.exit(f"build-i18n: invalid JSON-LD in {src_rel}: {exc}")
         for node in data.get("@graph", []):
             if node.get("@type") in ("ProfilePage", "WebPage"):
                 node["@id"] = f"{url}#page"
@@ -457,8 +460,8 @@ def build_sub(job, lang="tr", tmap=None):
     for sc in soup.find_all("script", type="application/ld+json"):
         try:
             data = json.loads(sc.string)
-        except Exception:
-            continue
+        except Exception as exc:
+            sys.exit(f"build-i18n: invalid JSON-LD in {job['src']}: {exc}")
         if isinstance(data, dict) and data.get("url"):
             data["url"] = page_url
             data["inLanguage"] = lang

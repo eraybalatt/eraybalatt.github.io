@@ -30,6 +30,9 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
 <link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="preload" href="/fonts/instrument-serif-latin-c008db.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://eraybalat.com/documentary/#service","name":"Documentary editing, 3D reconstruction, motion graphics and multilingual subtitles","alternateName":"Belgesel kurgusu, 3D rekonstrüksiyon, motion grafik ve çok dilli altyazı","serviceType":"Documentary editing and post-production","description":"End-to-end documentary editing from raw footage to publish: story structure, editing, AI-assisted multilingual subtitles and translation, map and route motion graphics, 3D historical reconstruction, color grading and sound design.","url":"https://eraybalat.com/documentary/","provider":[{"@id":"https://eraybalat.com/#eray"},{"@id":"https://eraybalat.com/#studio"}],"areaServed":[{"@type":"Country","name":"Türkiye"},{"@type":"Country","name":"United States"},{"@type":"Country","name":"Germany"},{"@type":"Country","name":"United Kingdom"},{"@type":"Place","name":"Europe"},{"@type":"Place","name":"Worldwide"}],"availableLanguage":["English","Türkçe","Italiano"]},{"@type":"VideoObject","@id":"https://eraybalat.com/documentary/#flawless-preview","name":"FLAWLESS — The Antwerp Diamond Heist (Documentary)","description":"4K documentary on the 2003 Antwerp diamond heist featuring an online interview with Leonardo Notarbartolo, 30+ custom 3D scenes, 35 motion graphics, and subtitles in English, Turkish and Italian.","thumbnailUrl":"https://eraybalat.com/documentary/og-documentary-en-v2.jpg","uploadDate":"2026-06-26","duration":"PT16M56S","contentUrl":"https://eraybalat.com/flawless/","creator":{"@id":"https://eraybalat.com/#eray"}},{"@type":"WebPage","@id":"https://eraybalat.com/documentary/#page","url":"https://eraybalat.com/documentary/","name":"Documentary Editing · Subtitles, motion graphics and 3D · Eray Balat","inLanguage":["en","tr","fr","de","it","es","pt","fi","zh","ja","ko","ar"],"isPartOf":{"@id":"https://eraybalat.com/#website"},"about":{"@id":"https://eraybalat.com/documentary/#service"},"author":{"@id":"https://eraybalat.com/#eray"},"dateModified":"2026-12-05"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Eray Balat","item":"https://eraybalat.com/"},{"@type":"ListItem","position":2,"name":"Documentary Editing","item":"https://eraybalat.com/documentary/"}]}]}
+</script>
 <style>
 :root{--bg:#051426;--bg2:#081d33;--bg3:#0c2c4a;--tx:#f5ecd8;--tx2:rgba(236,240,248,.78);--tx3:rgba(214,226,244,.56);--au:#FCC300;--au2:#ffe07a;--sky:#4cc4ee;--sky2:#a6e2f7;--och:#e0a02e;--ln:rgba(76,196,238,.24);--lna:rgba(252,195,0,.30);--serif:"Instrument Serif",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
 *{box-sizing:border-box;margin:0}
@@ -158,6 +161,17 @@ nav.top{max-width:1240px;padding:0;top:10px}
 nav.top ul a{font-size:15px;font-weight:500;color:var(--tx2);border-radius:6px}
 .btn{padding:15px 26px;border-radius:8px;font:600 16px/1 var(--sans);background:var(--gold);color:#151003;box-shadow:none}
 .btn.ghost{background:transparent;border:1.5px solid #5d86b3;color:#fff}
+.doc-qform{display:grid;gap:12px;max-width:560px;margin:24px auto 0;text-align:left}
+.doc-qform label{display:block;font:500 11.5px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--tx2);margin-bottom:6px}
+.doc-qform input[type=email],.doc-qform textarea{width:100%;background:#061427;border:1px solid #3c6ea2;border-radius:6px;color:#fff;font:400 15.5px/1.5 Inter,system-ui,sans-serif;padding:12px 14px}
+.doc-qform input::placeholder,.doc-qform textarea::placeholder{color:#9fb3cb}
+.doc-qform .form-send{justify-self:start;border:0;cursor:pointer;padding:13px 24px;border-radius:6px;font:600 15px/1 var(--sans);background:var(--gold);color:#151003}
+.doc-qform .form-send:hover{filter:brightness(1.06)}
+.doc-qform .form-send:disabled{opacity:.65;cursor:wait}
+.doc-qform .form-status{margin:0;min-height:1.2em;font-size:14.5px}
+.doc-qform .form-status.ok{color:#a8f0c0}.doc-qform .form-status.err{color:#ffc8bd}
+.doc-copy{display:inline-flex;align-items:center;margin-left:10px;padding:4px 10px;border-radius:5px;border:1px solid #5d86b3;background:#061427;color:#fff;font:500 12px/1 var(--mono);cursor:pointer;vertical-align:middle;user-select:none}
+.doc-copy[data-copied="1"]{background:var(--gold);color:#151003;border-color:var(--gold)}
 nav.top .btn{padding:12px 18px;font-size:15px}
 .eyebrow{display:block;font:600 13.5px/1.4 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 h1{font:600 clamp(2.5rem,5.6vw,4.4rem)/1.05 var(--sans);letter-spacing:-.025em;margin:18px 0 22px;color:#fff}
@@ -601,13 +615,23 @@ p,figcaption,blockquote,li{text-wrap:pretty}
     <div data-k="c01" class="eyebrow" data-tr="Yeni bir proje için">For a new project</div>
     <h2 data-k="c02" id="il-h" data-tr="İletişime geçin">Get in touch</h2>
     <p data-k="c03" data-tr="Projenizin kapsamını yazın; kapsama göre fiyat ve takvim çıkaralım. Stüdyo olarak kurgu, altyazı, 3D ve grafik hizmetini en güncel yapay zekâ araçlarıyla birlikte sunuyoruz.">Tell us the scope of your project and we'll put together a price and a schedule to match. As a studio, we offer editing, subtitles, 3D and graphics together with the latest AI tools.</p>
+    <form class="qform doc-qform" id="doc-brief-form" method="post" action="https://api.web3forms.com/submit" autocomplete="on">
+      <input type="hidden" name="access_key" value="b77ff153-998f-4550-aaff-2e1c474df49d">
+      <input type="hidden" name="project_type" value="Documentary editing &amp; production">
+      <input type="hidden" name="subject" value="New documentary inquiry — eraybalat.com [/documentary/]">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div><label for="doc-email" data-k="c05" data-tr="E-posta adresiniz">Your email</label><input id="doc-email" type="email" name="email" autocomplete="email" placeholder="name@channel.com" required></div>
+      <div><label for="doc-msg" data-k="c06" data-tr="Bölüm sayısı, ham görüntü süresi ve teslim hedefi">Episode count, footage length &amp; target schedule</label><textarea id="doc-msg" name="message" rows="3" placeholder="Channel / topic, episode length, subtitle languages, deadline" required></textarea></div>
+      <button type="submit" class="form-send" data-k="c07" data-tr="Teklif ve takvim iste →">Request quote &amp; schedule →</button>
+      <p class="form-status" aria-live="polite"></p>
+    </form>
     <div class="cta">
-      <a data-k="c04" class="btn" href="mailto:eray@eraybalat.com?subject=Documentary%20editing" data-tr-href="mailto:eray@eraybalat.com?subject=Belgesel%20kurgusu" data-tr="E-posta gönderin">Send an email</a>
+      <a data-k="c04" class="btn ghost" href="mailto:eray@eraybalat.com?subject=Documentary%20editing" data-tr-href="mailto:eray@eraybalat.com?subject=Belgesel%20kurgusu" data-tr="E-posta gönderin">Send an email</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/eraybalat/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn ghost" href="https://www.instagram.com/documenteray/" target="_blank" rel="noopener">Instagram</a>
       <a class="btn ghost" href="https://x.com/documenteray" target="_blank" rel="noopener" lang="en">X</a>
     </div>
-    <p class="mail">eray@eraybalat.com</p>
+    <p class="mail">eray@eraybalat.com<button type="button" class="copy-email doc-copy" data-copy="eray@eraybalat.com" aria-label="Copy email address" data-k="c08" data-tr="Kopyala">Copy</button></p>
   </div>
 </section>
 </main>
@@ -665,5 +689,6 @@ vs.forEach(function(x){x.addEventListener('play',function(){vs.forEach(function(
 })();
 </script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4e23e795ac2a4578be43001c45acbf74", "spa": false}'></script>
+<script src="/assets/quote-form.js" defer></script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8" />
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://api.web3forms.com https://cloudflareinsights.com; base-uri 'self'; form-action 'self' https://api.web3forms.com; object-src 'none'; upgrade-insecure-requests" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -36,6 +36,9 @@
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "Service", "@id": "https://eraybalat.com/es/faq/#service", "name": "Producción de vídeo con IA para marcas y agencias en Europa", "serviceType": "AI video production", "provider": [{"@id": "https://eraybalat.com/#eray"}, {"@id": "https://eraybalat.com/#studio"}], "url": "https://eraybalat.com/es/faq/", "areaServed": [{"@type": "Place", "name": "Europe"}, {"@type": "Country", "name": "Germany"}, {"@type": "Country", "name": "France"}, {"@type": "Country", "name": "Italy"}, {"@type": "Country", "name": "Spain"}, {"@type": "Country", "name": "Netherlands"}, {"@type": "Country", "name": "Austria"}, {"@type": "Country", "name": "Switzerland"}, {"@type": "Country", "name": "United Kingdom"}, {"@type": "Country", "name": "Türkiye"}, {"@type": "Country", "name": "United States"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Eray Balat", "item": "https://eraybalat.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Producción de vídeo con IA para marcas y agencias en Europa", "item": "https://eraybalat.com/es/faq/"}]}
 </script>
 <style>
 :root{--bg:#3a5069;--bg-soft:#43607c;--text:#f6f8fa;--muted:#d3dde7;--c1:#8cc8ff;--c2:#8cc8ff;--c3:#b4dbff;
@@ -84,7 +87,7 @@ footer a:hover{text-decoration:underline}
 </head>
 <body>
 <nav class="topbar" aria-label="Site">
-  <a href="/">← eraybalat.com</a>
+  <a href="/es/">← eraybalat.com</a>
   <div class="tb-langs"><a href="https://eraybalat.com/ai-video-production-europe/" hreflang="en" lang="en">EN</a><a href="https://eraybalat.com/de/faq/" hreflang="de" lang="de">DE</a><a href="https://eraybalat.com/fr/faq/" hreflang="fr" lang="fr">FR</a><a href="https://eraybalat.com/it/faq/" hreflang="it" lang="it">IT</a><a href="https://eraybalat.com/es/faq/" class="on" aria-current="page" hreflang="es" lang="es">ES</a></div>
 </nav>
 <main class="wrap">
@@ -168,15 +171,28 @@ footer a:hover{text-decoration:underline}
 <p>Escriba a eray@eraybalat.com con un brief breve: cuántas piezas, su duración, los formatos y la fecha límite. Recibirá un presupuesto cerrado en un plazo de 24 horas, y una videollamada de 20 a 30 minutos deja el proyecto definido.</p>
 </div>
 </details>
-  <section class="cta">
+  <section class="cta" id="brief">
     <h2>Envíe un brief</h2>
     <p>Bastan unas frases: para qué es el vídeo, cuántas versiones y formatos, y la fecha límite. Recibirá un presupuesto cerrado en un plazo de 24 horas.</p>
-    <a href="mailto:eray@eraybalat.com">eray@eraybalat.com</a>
+    <form class="qform" id="brief-form" method="post" action="https://api.web3forms.com/submit" autocomplete="on">
+      <input type="hidden" name="access_key" value="b77ff153-998f-4550-aaff-2e1c474df49d" />
+      <input type="hidden" name="subject" value="New project inquiry — eraybalat.com [es · /es/faq/]" />
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <fieldset><legend>¿Qué necesitas?</legend><label class="chip"><input type="radio" name="project_type" value="Brand or product film" /><span>Film de marca</span></label><label class="chip"><input type="radio" name="project_type" value="UGC / social ad" /><span>Anuncios UGC / social</span></label><label class="chip"><input type="radio" name="project_type" value="Fashion / product film" /><span>Moda / producto</span></label><label class="chip"><input type="radio" name="project_type" value="Documentary" /><span>Documental</span></label><label class="chip"><input type="radio" name="project_type" value="Something else" /><span>Otro</span></label></fieldset>
+      <fieldset><legend>Plazo (opcional)</legend><label class="chip"><input type="radio" name="timeline" value="Urgent (1-2 weeks)" /><span>1–2 semanas</span></label><label class="chip"><input type="radio" name="timeline" value="This month" /><span>Este mes</span></label><label class="chip"><input type="radio" name="timeline" value="Flexible" /><span>Flexible</span></label></fieldset>
+      <div><label class="ql" for="qf-email">Tu correo</label><input id="qf-email" type="email" name="email" autocomplete="email" placeholder="nombre@empresa.es" required /></div>
+      <div><label class="ql" for="qf-msg">Tu brief y fecha límite</label><textarea id="qf-msg" name="message" rows="4" placeholder="Formatos, idiomas, duración estimada, entrega" required></textarea></div>
+      <button type="submit" class="form-send">Pedir presupuesto →</button>
+      <p class="ct-note">Gratis y sin compromiso. Presupuesto fijo en 24 horas.</p>
+      <p class="form-status" aria-live="polite"></p>
+    </form>
+    <p class="qform-alt">¿Prefieres correo? <a href="mailto:eray@eraybalat.com">eray@eraybalat.com</a><button type="button" class="copy-email" data-copy="eray@eraybalat.com" aria-label="Copiar correo electrónico">Copiar</button> · <a href="/privacy/">Privacy</a></p>
   </section>
   <footer>
-    <p>Eray Balat · Film Director &amp; Creative Producer · Citrine Studio, Turquía. Trabaja con clientes de toda Europa, Estados Unidos y Turquía.<br /><a href="/">Portfolio</a> · <a href="/hire/">Servicios</a> · <a href="/documentary/">Documental</a> · <a href="/faq/">FAQ (inglés)</a></p>
+    <p>Eray Balat · Film Director &amp; Creative Producer · Citrine Studio, Turquía. Trabaja con clientes de toda Europa, Estados Unidos y Turquía.<br /><a href="/es/">Portfolio</a> · <a href="/hire/">Servicios</a> · <a href="/documentary/?lang=es">Documental</a> · <a href="/faq/">FAQ (inglés)</a></p>
   </footer>
 </main>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4e23e795ac2a4578be43001c45acbf74", "spa": false}'></script>
+<script src="/assets/quote-form.js" defer></script>
 </body>
 </html>
