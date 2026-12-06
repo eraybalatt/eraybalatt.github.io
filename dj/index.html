@@ -238,6 +238,75 @@ body.full #left,body.full #right,body.full .sep{display:none!important}body.full
 }
 @media (max-width:400px){#deck{--sz:112px}.tempo{width:40px}.tempo .pad{width:40px}.kp,.grp h5{height:52px}#kb{padding:6px;gap:5px}.kp small{font-size:8.5px;letter-spacing:0;padding:0 1px}.grp h5{font-size:8px;letter-spacing:.04em;padding-left:6px}}
 </style>
+<style id="cini">
+/* === 7 Ara 2026: /documentary ile aynı çini dili. Çini duvar, ortada krem çerçeveli lacivert sayfa; düz paneller, parlama yok;
+   vurgu gök mavisi, başlık krem, ana düğmeler sitrin === */
+:root{--pn:#15386d;--pn2:#112f5e;--navy:#0b2142;--rail:#1f4f9e;--cream:#f3e6c8;--sky:#8ecbee;--sky2:#a6d4f2;
+  --pan:#15386d;--pan2:#15386d;--pan3:#1b4482;--line:rgba(120,190,255,.2);--line2:rgba(142,203,238,.42);--acc:#8ecbee;--cyan:#8ecbee;--ice:#f3e6c8;--ink:#eef3f9;--dim:#b3c4da;--dim2:#93a9c6;
+  --r:6px;--r2:4px;--sans:"Instrument Sans",Inter,ui-sans-serif,system-ui,sans-serif;--fill:rgba(120,190,255,.09);--fill2:rgba(120,190,255,.16)}
+body{background:#5fa9d8 url(/assets/cini-tile.webp) 0 0/118px 118px repeat;padding:26px}
+#app{height:100%;background:var(--pn);border:3px solid var(--cream);border-radius:3px;box-shadow:0 0 0 2px #5a3b22;outline:1.5px solid #e3a52f;outline-offset:-9px;padding:20px 18px 18px}
+.panel{background:var(--fill);border-color:var(--line);box-shadow:none}
+.brand{font:600 25px/1 var(--sans);letter-spacing:-.01em;color:var(--cream)}
+.by{color:var(--sky2);padding-bottom:3px}
+.mark path:nth-child(1){fill:var(--cream)}.mark path:nth-child(2){fill:var(--pn)}.mark path:nth-child(3){fill:var(--sky)}
+.seg{background:transparent;border-radius:3px;border-color:var(--line2)}
+.seg button.on,.btn.on,.pad.on,.chips button.on,.ib.live,body.mixable .pv{background:var(--sky);border-color:var(--sky);color:var(--navy)}
+.seg button:hover:not(.on),.tab:hover{background:var(--fill2)}
+.btn,.pad,.chip,.ib,.mini,.chips button{background:transparent;border-color:var(--line2);border-radius:4px;color:var(--ink)}
+.btn:hover,.pad:hover,.ib:hover,.mini:hover{background:var(--fill2);border-color:var(--sky)}
+.tab{border-radius:4px}.tab.on{background:var(--fill2);border-color:var(--line2);color:var(--cream)}
+.q{background:var(--navy);border-radius:4px}
+.it{background:transparent;border-radius:4px;border-bottom-color:var(--line)}
+.it:hover{background:var(--fill);border-color:var(--line2)}
+.it.on{background:var(--fill2);border-color:var(--sky)}
+.it .tx b{color:var(--cream)}.it .bpm{color:var(--sky2)}
+.it img,.it .art{border-radius:3px;background:var(--pn2);color:var(--sky)}
+/* sitrin: yalnız çal ve DROP */
+#play,#play.on,.kp.warm{background:linear-gradient(180deg,#f3e5b8,#e8cf91);border:1px solid #a9843f;color:#12274a;box-shadow:inset 0 1px 0 rgba(255,251,238,.5)}
+#cue.on{background:var(--cream);border-color:var(--cream);color:var(--navy)}
+.pad.hc.set{box-shadow:inset 0 -3px 0 var(--sky);color:var(--cream)}
+.jog{box-shadow:0 0 0 2px var(--cream),0 0 0 4px #5a3b22}
+.jog.touch,.jog:active{box-shadow:0 0 0 2px var(--sky),0 0 0 4px #5a3b22}
+.plat::before{background:var(--cream);box-shadow:none}.jind::before{box-shadow:0 0 0 2px var(--navy)}
+.lab{box-shadow:0 0 0 2px #050b16,0 0 0 3px var(--cream)}
+.disp{background:conic-gradient(var(--sky) calc(var(--p,0)*1turn),#1a3f7a calc(var(--p,0)*1turn))}
+#tval{color:var(--cream)}
+/* tuşlar: düz karo, renk yalnız ince kenarda ve etikette */
+#kb{background:var(--pn2);border:1px solid var(--line);border-radius:6px;box-shadow:none}
+.grp h5{background:transparent;border:0;box-shadow:none;border-radius:4px;color:var(--sky2);padding-left:4px}
+.kp{border-radius:4px;background:var(--fill);border:1px solid color-mix(in srgb,var(--c) 55%,transparent);box-shadow:none;transition:background .25s,transform .09s}
+.kp b{color:var(--cream);text-shadow:none;font-family:var(--sans)}
+.kp small{color:color-mix(in srgb,var(--c) 35%,#eef3f9)}
+.kp:hover{box-shadow:none;background:var(--fill2);border-color:var(--c)}
+.kp.down{background:var(--c);box-shadow:none;border-color:var(--cream)}
+.kp.on{box-shadow:inset 0 0 0 2px var(--c)}
+.kp.hit::after{border-radius:5px}.kp.hit::before{display:none}
+.kp.warm b,.kp.warm small{color:#12274a}.kp.warm.down{background:#fff3cf}
+.sep::after{background:var(--line2);width:3px}.sep:hover::after,.sep.drag::after{background:var(--cream)}
+#wmeta b,#wtitle{color:var(--cream)}
+#wmix{border-color:var(--sky);background:var(--fill2);color:var(--cream);border-radius:4px}
+#beats i{background:#27518f}#beats i.on{background:var(--sky)}#beats i.on.one{background:var(--cream)}
+#wv,#ov{background:var(--navy);border-radius:4px}
+#stage{background:var(--pn2)}
+#stage img{border-radius:3px;box-shadow:0 0 0 3px var(--cream),0 0 0 5px #5a3b22,0 16px 34px #0008}
+#fxname{font:600 clamp(30px,5.6vw,72px)/1 var(--sans);font-style:normal;letter-spacing:-.02em;color:var(--cream);text-shadow:0 3px 0 var(--navy),0 0 18px #0b214299}
+#hint{font:500 19px var(--sans);font-style:normal;color:var(--cream)}
+#hype{background:var(--navy);border-radius:3px}#hype i{background:linear-gradient(90deg,var(--sky),var(--cream))}
+#ytBox{border-radius:3px;box-shadow:0 0 0 2px var(--cream),0 8px 20px #0009}
+#toast{background:var(--cream);color:var(--navy);border-radius:4px}
+#drop{background:#15386dee}
+.knob{background:var(--pn2);box-shadow:0 0 0 1.5px var(--sky2)}.knob i{background:var(--cream)}
+.knob.kill{background:var(--navy);box-shadow:0 0 0 2px var(--cream)}.knob.kill i{background:var(--sky)}
+.ch{background:transparent;border-radius:4px}
+.meter{background:var(--navy);border-radius:2px}.meter i{background:linear-gradient(0deg,#3f86d8,#8ecbee 62%,#f3e6c8 92%) bottom/100% 150px no-repeat}
+input.vf,input.hf{accent-color:var(--sky)}
+#left,#right{scrollbar-color:#3d6bb0 transparent}
+.foot{color:var(--dim)}
+:focus-visible{outline-color:var(--cream)}
+@media (max-width:1100px){body{padding:8px}#app{height:auto;min-height:calc(100vh - 16px)}}
+@media (max-width:760px){body{padding:6px}#app{padding:14px 10px 12px;outline-offset:-7px}}
+</style>
 </head>
 <body>
 <div id="app">
