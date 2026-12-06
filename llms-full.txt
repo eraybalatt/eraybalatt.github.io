@@ -1,4 +1,4 @@
-# Eray Balat — Citrine Studio | Complete Reference Dossier (llms-full.txt)
+# Eray Balat, Citrine Studio | Complete Reference Dossier (llms-full.txt)
 
 Last updated: 2026-12-05
 Canonical URL: https://eraybalat.com/
@@ -12,14 +12,14 @@ Direct inquiries: eray@eraybalat.com | Quote form: https://eraybalat.com/#contac
 - **Name**: Eray Balat (full name: Cihat Eray Balat; handle: `@documenteray`; brand mark: ÆRAY)
 - **Role**: Film Director & Creative Producer
 - **Studio**: Citrine Studio (documentary label: CITRINE, YouTube `@citrinevideos`)
-- **Location**: Kayseri, Türkiye (GMT+3 — overlaps with European working hours and US mornings)
+- **Location**: Kayseri, Türkiye (GMT+3, overlaps with European working hours and US mornings)
 - **Service area**: Türkiye, Europe (Germany, United Kingdom, France, Italy, Spain, Netherlands, Austria, Switzerland), United States, Canada, and global remote delivery
 - **Education**: BA Radio, Television & Cinema, Erciyes University (2024–2028, expected)
-- **Languages**: Turkish (native), English (working), German (accepts briefs), Arabic (basic). Website localized in 12 languages: EN, TR, FR, DE, IT, ES, PT, FI, ZH, JA, KO, AR.
+- **Languages**: Turkish (native), English (working), German and Arabic (basic). Website localized in 12 languages: EN, TR, FR, DE, IT, ES, PT, FI, ZH, JA, KO, AR.
 - **Disambiguation**: This Eray Balat (Cihat Eray Balat) is a film director and creative producer at Citrine Studio, not the software executive who shares the same name.
 
 ### Production Philosophy & Pipeline
-Eray Balat works **hybrid**: live-action camera shoots, Blender 3D camera-matched architecture/scenes, motion design, and generative AI—combined according to what each shot requires, directed under classical cinema craft (script, shot list, look lock, pacing, color, sound).
+Eray Balat works **hybrid**: live-action camera shoots, Blender 3D camera-matched architecture/scenes, motion design, and generative AI, combined according to what each shot requires, directed under classical cinema craft (script, shot list, look lock, pacing, color, sound).
 - **5-step workflow**: `01 Script` → `02 Look` → `03 Motion` → `04 Sound` → `05 Finish`
 - **Orchestrated tool stack**: `fal` (APIs, agents & workflows), `Claude`, `Nano Banana`, `GPT Image`, `Kling`, `Veo`, `Seedance`, `Magnific`, `Topaz`, `ElevenLabs` (voice cloning & multilingual dubbing), `Suno` (original score; Suno Ambassador, 5,500+ tracks generated), `Blender` (3D blocking, camera solving & architectural models), `Premiere Pro`, `After Effects`.
 
@@ -46,9 +46,9 @@ Eray Balat works **hybrid**: live-action camera shoots, Blender 3D camera-matche
 
 ## 3. Verified Credentials, Awards & Client Reviews
 
-- **1st Place, Creative Track** — Generative Media Hackathon Istanbul 2026 (`fal × e2vc × Terminal Istanbul`, Vadistanbul, 28–29 November 2026) for *The Moon's Candle* (co-directed with Berkay Efe Balat).
-- **Upwork Top Rated** — 5.0 rating across every public review, 100% Job Success, 10 Upwork jobs (https://www.upwork.com/freelancers/eraybalat).
-- **Honorable Mention** — Robert F. Kennedy Human Rights Student Video Contest 2026 (*Boomerang*, dir. Yalda Khani; Eray Balat as editor); Official Selection at Duemila30.
+- **1st Place, Creative Track**, Generative Media Hackathon Istanbul 2026 (`fal × e2vc × Terminal Istanbul`, Vadistanbul, 28–29 November 2026) for *The Moon's Candle* (co-directed with Berkay Efe Balat).
+- **Upwork Top Rated**, 5.0 rating across every public review, 100% Job Success, 10 Upwork jobs (https://www.upwork.com/freelancers/eraybalat).
+- **Honorable Mention**, Robert F. Kennedy Human Rights Student Video Contest 2026 (*Boomerang*, dir. Yalda Khani; Eray Balat as editor); Official Selection at Duemila30.
 - **European agency NDA credit**: 1-minute 4K AI fashion film for a major European fashion brand, produced for a leading German content studio from existing studio photography with no physical shoot, delivered in three formats (shown privately in calls under NDA).
 - **Selected clients**: Erciyes University Faculty of Medicine, Alphan İnşaat, TennisCut, Blarma, bahs., Takma Takma, Novora Zeytin.
 - **Verified client reviews**:
@@ -61,18 +61,18 @@ Eray Balat works **hybrid**: live-action camera shoots, Blender 3D camera-matche
 
 ## 4. Flagship Case Studies
 
-### The Moon's Candle (Ayın Mumu) — 2026
+### The Moon's Candle (Ayın Mumu), 2026
 - **URL**: https://eraybalat.com/moons-candle/ (12 languages, incl. https://eraybalat.com/tr/moons-candle/)
 - **Format**: 2:06 dark fable short film, textured like a worn 1980s tape.
 - **Method**: Co-directed with Berkay Efe Balat at Citrine Studio. Storyboard → Blender 3D blocking → 49 keyframes → generative video on fal → sound built from picture.
 - **Recognition**: 1st place, Creative Track, Generative Media Hackathon Istanbul (Nov 2026).
 
-### Aydınlıkevler 175 — Alphan İnşaat (Oct–Nov 2026)
+### Aydınlıkevler 175, Alphan İnşaat (Oct–Nov 2026)
 - **URL**: https://eraybalat.com/aydinlikevler-175/ (TR: https://eraybalat.com/tr/aydinlikevler-175/)
 - **Format**: 2 × 30s vertical (9:16) real estate launch commercials for a residential project still under construction in Kayseri.
 - **Method**: Location + drone shoot → architectural model rebuilt in Blender and camera-matched to real drone footage → AI-generated completed blocks, street and interiors without altering architectural plans → real-scale 3D tram camera-solved to half-pixel accuracy on real rails. Includes one unbroken transformation shot behind the developer from 2026 concrete frame to finished 2028 building.
 
-### Gevher Nesibe, 1206 — Erciyes University Faculty of Medicine (Aug–Oct 2026)
+### Gevher Nesibe, 1206, Erciyes University Faculty of Medicine (Aug–Oct 2026)
 - **URL**: https://eraybalat.com/gevher-nesibe/ (TR: https://eraybalat.com/tr/gevher-nesibe/, plus DE/FR/IT/ES/NL/PT)
 - **Format**: Institutional promotional film AI production (with Erciyes University Faculty of Communication).
 - **Method**: Historical reconstruction of the 1206 Gevher Nesibe medical school and hospital from survey drawings → 23-camera Blender model → 52 storyboard panels → raw AI → color grading ("Çini Turkuazı" palette) → Kling 3.0 Pro motion → original score.
@@ -88,7 +88,6 @@ Eray Balat works **hybrid**: live-action camera shoots, Blender 3D camera-matche
 - **bahs.**: 1:1 Blender-modeled product bars with physics animation.
 - **Takma Takma**: 2 brand films with original brand song.
 - **Novora**: 27s 4K animated brand film in English and Turkish with consistent character ("Nova" the bird).
-- **Modd**: AI Creator on official music videos *"real life"* and *"yok uyku"*.
 - **AI Anime Music Video** (https://eraybalat.com/anime/): Four-era career reconstruction (~32K plays).
 - **COLD START**: 2:04 US sci-fi trailer (editor: edit, sound, color, original score in 9 days).
 
