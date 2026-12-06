@@ -1,0 +1,70 @@
+{
+ "title": "AI Video Production for US Brands: Ads, UGC & Product Films | Eray Balat",
+ "description": "Remote AI video production for US brands: AI ads, UGC-style ads, product films, music videos and documentaries. Human-directed, hybrid live action, 3D and AI. Fixed quote in 24 hours.",
+ "eyebrow": "United States",
+ "h1": "AI video production for US brands and agencies",
+ "lede": "Citrine Studio makes AI ads, UGC-style ad sets, product films, music videos and documentaries for US teams: human-directed, hybrid live action, 3D and AI, produced remotely from Kayseri, Türkiye.",
+ "qa": [
+  {
+   "q": "Who makes the films?",
+   "a": [
+    "Eray Balat, Film Director & Creative Producer at Citrine Studio in Kayseri, Türkiye, Top Rated on Upwork with US clients. The studio works hybrid: a camera when the film needs one, 3D for spaces and camera moves, AI where it helps.",
+    "The Moon's Candle, a two-minute AI fable, won 1st place in the Creative Track of the Generative Media Hackathon Istanbul 2026 (fal × e2vc × Terminal Istanbul)."
+   ]
+  },
+  {
+   "q": "How does remote production work with a US team?",
+   "a": [
+    "Briefs, reviews and delivery happen online. Türkiye (GMT+3) is eight hours ahead of New York and eleven ahead of Los Angeles in winter (one hour less in summer), so feedback sent at the end of a US day comes back as a new cut the next morning."
+   ]
+  },
+  {
+   "q": "Are AI UGC ads and testimonials legal in the US?",
+   "a": [
+    "AI can produce UGC-style creative, but not fake customer reviews. The FTC rule on consumer reviews and testimonials, in effect since October 21, 2024, bans fake reviews and testimonials, including ones attributed to people who don't exist. AI presenters should deliver brand messaging, not pose as real customers, and material connections must be disclosed under the FTC Endorsement Guides.",
+    "We plan formats around this in the brief. This is not legal advice; your counsel signs off on the final ads."
+   ]
+  },
+  {
+   "q": "Can you use a real actor's likeness or voice?",
+   "a": [
+    "Only with written consent. If a union performer is involved, the SAG-AFTRA 2025 Commercials Contracts require consent before a digital replica is made and informed consent for each use. Reference material you share is never used anywhere else."
+   ]
+  },
+  {
+   "q": "Who owns the rights, and can AI footage be copyrighted?",
+   "a": [
+    "The delivered film and its commercial usage rights sit with the client, with the scope written into the contract. Music is licensed or composed for the project.",
+    "The US Copyright Office's January 2025 report says prompts alone don't make someone an author and purely AI-generated material can't be registered, while human selection, arrangement and modification can be protected. Human direction is what makes the finished film defensible."
+   ]
+  },
+  {
+   "q": "Do you make AI documentaries?",
+   "a": [
+    "Yes. FLAWLESS is a 4K AI documentary on the 2003 Antwerp diamond heist, built with 3D and generative AI around a recorded interview with the heist's mastermind, with a complete Italian dub in the director's cloned voice. Archive reconstruction, 3D scenes and motion graphics are produced for long-form projects."
+   ]
+  },
+  {
+   "q": "How do products and characters stay consistent across a UGC ad set?",
+   "a": [
+    "Each presenter and product gets a locked reference set, wardrobe and lighting rules, and shot-by-shot review, so the same face and the same packaging appear in every variant. Variants for testing (hooks, lengths, aspect ratios) come from one production."
+   ]
+  },
+  {
+   "q": "How is a project priced and how long does it take?",
+   "a": [
+    "Every project gets a fixed quote in USD within 24 hours of a short brief. UGC and short ad sets take 1 to 2 weeks, brand and product films 2 to 3 weeks."
+   ]
+  }
+ ],
+ "cta_h": "Send a brief",
+ "cta_p": "A few sentences are enough: what the film is for, how many versions and formats, and the deadline. A fixed quote comes back within 24 hours.",
+ "footer_line": "Eray Balat · Film Director & Creative Producer · Citrine Studio, Türkiye. Working with brands and agencies in the US, Europe and Türkiye.",
+ "footer_links": {
+  "portfolio": "Portfolio",
+  "services": "Services",
+  "documentary": "Documentary",
+  "faq_en": "Europe FAQ",
+  "faq_href": "/ai-video-production-europe/"
+ }
+}
