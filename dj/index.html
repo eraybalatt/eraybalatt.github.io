@@ -437,7 +437,7 @@ html.kar-off .kar i{animation-play-state:paused}
 <input id="fileIn" type="file" accept="audio/*" hidden>
 <div id="toast"></div>
 
-<script src="data.js?v=5"></script>
+<script src="data.js?v=6"></script>
 <script>
 const APP_NAME='Çini Deck';
 const $=s=>document.querySelector(s);
@@ -955,7 +955,7 @@ function at(x,fn){setTimeout(fn,Math.max(0,(x-ctx.currentTime+(ctx.outputLatency
 const DATA=window.DJ||{songs:[],img:{}};
 /* smart transitions: per-preview level trim, stored beat grid, and hand-measured mix points (shared bar or shared word) */
 const TX=Object.assign({mode:'auto',len:2},store('kd-tx')||{});if(!['auto','beat','word','classic'].includes(TX.mode))TX.mode='auto';if(![1,2,4].includes(TX.len))TX.len=2;
-function txSong(src){const T=DATA.tx;if(!T||typeof src!=='string')return null;for(const k in T.pv)if(src.includes(T.pv[k]))return k;return null;}
+function txSong(src){const T=DATA.tx;if(!T||typeof src!=='string')return null;for(const k in T.pv)if([].concat(T.pv[k]).some(v=>src.includes(v)))return k;return null;}
 function txGrid(el){const id=txSong(el.src),g=id&&DATA.tx.grid[id],I=el.an;if(!g||!I||Math.abs(I.bpm/g[0]-1)>.01)return;Object.assign(I,{bpm:g[0],P:60/g[0],phi:g[1],down:g[2],conf:true});}
 const CHAR=(DATA.img._char||[]).map(n=>({n,st:'char',md:'gpt',sid:'_char'}));
 const CINI=(DATA.img._cini||[]).map(n=>({n,st:'cini',md:'nb',sid:'_cini'})),FUN=(DATA.img._fun||[]).map(n=>({n,st:'komik',md:'nb',sid:'_fun'}));
@@ -975,6 +975,7 @@ function chooseImage(){
   if(styleSel==='komik'&&FUN.length)return from(FUN);
   if(slot==='x'&&CINI.length+FUN.length){const P=(xtra++%2&&FUN.length)||!CINI.length?FUN:CINI;return from(P);}
   const okStyle=x=>styleSel==='mix'||styleSel==='char'||x.st===styleSel;
+  if(song&&!(DATA.img[song.id]||[]).length){const P=styleSel==='komik'&&FUN.length?FUN:styleSel==='cini'&&CINI.length?CINI:CHAR.concat(CINI,FUN);if(P.length)return from(P);}
   if(!song){const c=(pool.any||[]).filter(okStyle),f=c.filter(x=>!seen(x));return c.length?remember({...pick(f.length?f:c),mi:null}):null;}
   const mi=momentIdx(),n=song.moments.length;
   for(const r of [0,1,2,n]){const c=[];for(let k=Math.max(0,mi-r);k<=Math.min(n-1,mi+r);k++)(pool[k]||[]).forEach(x=>{if(okStyle(x)&&!seen(x))c.push({...x,mi:k});});
