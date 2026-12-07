@@ -434,7 +434,7 @@ const T={
   aTrap:['kick','clap','snap','roll','o-hat','rim','riser','airhorn','yeah!','scratch','808'],
   aPhonk:['kick','clap','tambor','cowbell','hat','o-hat','riser','siren','hey!','scratch','808'],
   g:{drm:'Drums',chop:'Chops',loop:'Loops',flt:'Filters',drop:'Drops',nt:'Notes'},lIn:'in',lOut:'out',lExit:'exit',lDrop:'DROP',
-  padsHint:'Press keys or tap pads',more:'More',less:'Less',
+  padsHint:'Bass on the left, highs on the right',more:'More',less:'Less',
   minor:'min',major:'maj',
   tFavs:'Favorites',tPrev:'30 s',qPh:'Search 30 s previews…',ytPh:'Search YouTube or paste a link…',
   searching:'Searching…',noRes:'No results',offline:'You’re offline',sFail:'Search failed, try again',ovNone:'pick a song',
@@ -468,7 +468,7 @@ const T={
   aTrap:['kick','clap','snap','roll','o-hat','rim','riser','airhorn','yeah!','scratch','808'],
   aPhonk:['kick','clap','tambor','cowbell','hat','o-hat','riser','siren','hey!','scratch','808'],
   g:{drm:'Davul',chop:'Kesik',loop:'Loop',flt:'Filtre',drop:'Drop',nt:'Nota'},lIn:'baş',lOut:'son',lExit:'çık',lDrop:'DROP',
-  padsHint:'Tuşlara bas ya da pedlere dokun',more:'Daha',less:'Az',
+  padsHint:'Solda bas, sağda tiz',more:'Daha',less:'Az',
   minor:'min',major:'maj',
   tFavs:'Favoriler',tPrev:'30 sn',qPh:'30 sn önizleme ara…',ytPh:'YouTube’da ara ya da link yapıştır…',
   searching:'Aranıyor…',noRes:'Sonuç yok',offline:'İnternet yok',sFail:'Arama olmadı, tekrar dene',ovNone:'şarkı seç',
@@ -775,14 +775,14 @@ function spNumDown(i){ctx.resume();const P=beatDur(),tt=snap16();showFx(t('fx')[
   else if(i<=5)V.roll(tt);else if(i===6)V.rev(ctx.currentTime,P);else if(i===7)V.scratch(tt);else if(i===8)V.yeah(tt);
   else if(i===9)for(let k=0;k<8;k++)V.hat(tt+k*P/4,.6);else if(i===10)V.scratch(tt);else V.punch(gridT(P)),V.crash(gridT(P));
   at(tt,()=>slam());bumpHype();}
-function qDown(i){if(!need())return;const now=ctx.currentTime,P=beatDur();showFx(t('q')[i]);
+function qDown(k){if(!need())return;const i=ORD_Q[k];const now=ctx.currentTime,P=beatDur();showFx(t('q')[i]);
   [()=>ramp(S.lp.frequency,380,.06),()=>{ramp(S.hp.frequency,1400,.06);ramp(S.dry.gain,2.4,.06);},()=>ramp(S.low.gain,-30,.04),()=>ramp(S.low.gain,10,.04),
    ()=>{ramp(S.vFull.gain,0,.03);ramp(S.vVox.gain,1.5,.03);},()=>{ramp(S.washSend.gain,.9,.08);ramp(S.dry.gain,.55,.2);},
    ()=>{FX.wobble=true;},()=>{ramp(S.vFull.gain,0,.03);ramp(S.vIns.gain,1,.03);},
    ()=>{S.hp.frequency.cancelScheduledValues(now);S.hp.frequency.setValueAtTime(Math.max(20,S.hp.frequency.value),now);S.hp.frequency.exponentialRampToValueAtTime(2500,now+4*P);},
    ()=>{S.echoFb.gain.setTargetAtTime(.5,now,.02);ramp(S.echoSend.gain,.75,.02);}][i]();
   bumpHype();}
-function qUp(i){if(!S||!srcNode)return;const now=ctx.currentTime,P=beatDur();
+function qUp(k){if(!S||!srcNode)return;const i=ORD_Q[k];const now=ctx.currentTime,P=beatDur();
   [()=>ramp(S.lp.frequency,20000,.12),()=>{ramp(S.hp.frequency,20,.1);ramp(S.dry.gain,1,.06);},()=>ramp(S.low.gain,0,.06),()=>ramp(S.low.gain,0,.06),
    ()=>{ramp(S.vVox.gain,0,.04);ramp(S.vIns.gain,0,.04);ramp(S.vFull.gain,1,.04);},()=>{ramp(S.washSend.gain,0,.4);ramp(S.dry.gain,1,.15);},
    ()=>{FX.wobble=false;S.lp.frequency.cancelScheduledValues(now);ramp(S.lp.frequency,20000,.08);},()=>{ramp(S.vVox.gain,0,.04);ramp(S.vIns.gain,0,.04);ramp(S.vFull.gain,1,.04);},
@@ -793,7 +793,10 @@ function duck(tt,depth=.55){if(!S)return;const g=S.duck.gain;g.cancelScheduledVa
 /* ================= ONE-SHOTS ON TOP (sound packs) ================= */
 const AR=['KeyA','KeyS','KeyD','KeyF','KeyG','KeyH','KeyJ','KeyK','KeyL','Semicolon','Quote'];
 const ZR=['KeyZ','KeyX','KeyC','KeyV','KeyB','KeyN','KeyM','Comma','Period','Slash'];
-let PACK='trap',s808=0;const SEQ808=[0,0,7,5,3,0,10,7];
+let PACK='trap',s808=0;
+/* left to right = low to high: 808 and kick on the left, hats, voices and the riser on the right */
+const ORD_A={trap:[10,0,1,2,5,3,4,9,8,7,6],phonk:[10,0,1,2,3,4,5,9,8,7,6]},ORD_Q=[3,2,0,6,4,7,5,9,8,1];
+const oa=i=>ORD_A[PACK==='phonk'?'phonk':'trap'][i];const SEQ808=[0,0,7,5,3,0,10,7];
 function snap16(){return gridT(beatDur()/4,.005);}
 function toBar(){const P=beatDur(),now=ctx.currentTime;let b=gridT(4*P,.05);if(b-now<P)b+=4*P;return b;}
 function next808(){return root-12+SEQ808[(s808++)%SEQ808.length];}
@@ -801,8 +804,8 @@ const A_TRAP=[tt=>{V.kick(tt);duck(tt,.55);},tt=>V.clap(tt),tt=>V.snap(tt),tt=>V
   ()=>{const b=toBar(),n=ctx.currentTime;V.rev(n,b-n);V.punch(b);duck(b,.4);at(b,()=>{slam(true);shake=10;});},tt=>V.horn(tt),tt=>V.yeah(tt),tt=>V.scratch(tt),tt=>{V.e808(tt,next808());duck(tt,.5);}];
 const A_PHONK=[tt=>{V.pkick(tt);duck(tt,.25);},tt=>V.clap(tt),tt=>V.tambor(tt),tt=>V.cowbell(tt,root+24),tt=>V.hat(tt),tt=>V.hat(tt,.9,true),
   ()=>{const b=toBar(),n=ctx.currentTime;V.rev(n,b-n);V.pkick(b);duck(b,.3);at(b,()=>{slam(true);shake=10;});},tt=>V.siren(tt),tt=>V.hey(tt),tt=>V.scratch(tt),tt=>{V.e808(tt,next808(),1.2);duck(tt,.35);}];
-function aDown(i){initAudio();ctx.resume();const tt=snap16();(PACK==='phonk'?A_PHONK:A_TRAP)[i](tt);
-  at(tt,()=>{if(i===0||i===10){shake=Math.max(shake,8);ringFx(W/2,H*.95,W*.7,'#4cc2ff',12);}else burstFx(rnd(.2,.8)*W,rnd(.2,.8)*H,16,pick(['#f3e6c8','#4cc2ff']),5);slam();});bumpHype();}
+function aDown(k){initAudio();ctx.resume();const tt=snap16(),i=oa(k);(PACK==='phonk'?A_PHONK:A_TRAP)[i](tt);
+  at(tt,()=>{if(i===0||i===10){shake=Math.max(shake,8);ringFx(W*(.15+k*.07),H*.95,W*.7,'#4cc2ff',12);}else burstFx(W*(.12+k/10*.76),rnd(.2,.8)*H,16,pick(['#f3e6c8','#4cc2ff']),5);slam();});bumpHype();}
 function zDown(i){initAudio();ctx.resume();const tt=snap16(),m=root+12+pn(i);
   if(PACK==='phonk')V.cowbell(tt,m+(m<60?12:0),.9);else{V.piano(tt,m,.8);if(i>5)V.bell(tt,m+12,.45);}
   at(tt,()=>{const x=W*(.1+i/10*.8),y=H*rnd(.2,.6);burstFx(x,y,14,pick(['#8fe3ff','#4cc2ff','#f3e6c8']));ringFx(x,y,70,'#8fe3ff',2);slam();});bumpHype();}
@@ -937,11 +940,11 @@ const IC={drm:SV('<ellipse cx="12" cy="7.5" rx="8" ry="3"/><path d="M4 7.5v8.5c0
   drop:SV('<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>'),
   nt:SV('<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>')};
 const GROUPS=[
- {id:'drm',c:'#4cc2ff',codes:AR,caps:['A','S','D','F','G','H','J','K','L',';',"'"],lab:i=>t(PACK==='phonk'?'aPhonk':'aTrap')[i],down:aDown},
+ {id:'drm',c:'#4cc2ff',codes:AR,caps:['A','S','D','F','G','H','J','K','L',';',"'"],lab:i=>t(PACK==='phonk'?'aPhonk':'aTrap')[oa(i)],down:aDown},
  {id:'chop',c:'#2fd8ec',codes:NUM.slice(0,4),caps:['1','2','3','4'],lab:i=>['1/2','1/4','1/8','1/16'][i],down:numDown,up:numUp},
  {id:'loop',c:'#8fa8ff',codes:['Digit5','Digit6','BracketLeft','BracketRight','Backslash'],caps:['5','6','[',']','\\'],
   lab:i=>i<2?t('fx')[4+i]:t(['lIn','lOut','lExit'][i-2]),down:i=>{if(i<2)numDown(4+i);else[loopIn,loopOut,loopExit][i-2]();},up:i=>{if(i<2)numUp(4+i);}},
- {id:'flt',c:'#3f86ff',codes:QR,caps:['Q','W','E','R','T','Y','U','I','O','P'],lab:i=>t('q')[i],down:qDown,up:qUp},
+ {id:'flt',c:'#3f86ff',codes:QR,caps:['Q','W','E','R','T','Y','U','I','O','P'],lab:i=>t('q')[ORD_Q[i]],down:qDown,up:qUp},
  {id:'drop',c:'#a5dcff',codes:[...NUM.slice(6),'Space'],caps:['7','8','9','0','-','=','␣'],wide:6,
   lab:i=>i<6?t('fx')[6+i]:t('lDrop'),down:i=>{if(i<6)numDown(6+i);else if(hype.state==='idle')startBuild();},up:i=>{if(i<6)numUp(6+i);}},
  {id:'nt',c:'#6f8dff',more:true,codes:ZR,caps:['Z','X','C','V','B','N','M',',','.','/'],lab:i=>NAMES[(root+pn(i))%12],down:zDown}];
