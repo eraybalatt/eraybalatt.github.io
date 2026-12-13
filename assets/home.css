@@ -345,3 +345,6 @@ html:not(#sj) .ct3-email-row .contact-email{white-space:nowrap;font-size:clamp(.
 html:not(#sj) .copy-email{display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;white-space:nowrap;user-select:none;padding:5px 9px;border-radius:3px;border:1px solid rgba(243,230,200,.48);background:var(--sj-panel-d,#112f5e);color:var(--sj-ink,#f6ecd6);font-family:var(--mono,'IBM Plex Mono',monospace);font-size:.72rem;letter-spacing:.04em;cursor:pointer;line-height:1.2}
 html:not(#sj) .copy-email:hover{background:#1b4382;border-color:var(--sj-cream,#f3e6c8)}
 html:not(#sj) .copy-email[data-copied="1"]{background:var(--sj-cream,#f3e6c8);color:#12305c;border-color:var(--sj-cream,#f3e6c8)}
+#about .wlogos li.wl-eru2 img+img{margin-left:-8px}
+#about .wlogos li.wl-no3 img{height:30px;width:30px}
+@media (min-width:1240px){#about .wlogos{grid-template-columns:repeat(4,minmax(0,1fr));justify-content:normal;gap:8px 24px}}
