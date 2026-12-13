@@ -348,3 +348,9 @@ html:not(#sj) .copy-email[data-copied="1"]{background:var(--sj-cream,#f3e6c8);co
 #about .wlogos li.wl-eru2 img+img{margin-left:-8px}
 #about .wlogos li.wl-no3 img{height:30px;width:30px}
 @media (min-width:1240px){#about .wlogos{grid-template-columns:repeat(4,minmax(0,1fr));justify-content:normal;gap:8px 24px}}
+.hero .y26{position:absolute;z-index:5;top:18px;left:18px;display:flex;align-items:center;gap:12px;padding:7px 8px 7px 14px;background:var(--sj-panel);border:1px solid rgba(243,230,200,.6);border-radius:3px;color:var(--sj-ink);text-decoration:none;font:500 .88rem/1.2 var(--sans);transition:background .2s}
+.hero .y26:hover{background:#1a4686}
+.hero .y26-n{font:400 1.7rem/1 var(--display,"Instrument Serif",serif);letter-spacing:-.03em;color:#9ad1ff}
+.hero .y26-go{background:var(--sj-cream);color:#12305c;border-radius:2px;padding:5px 10px;font-weight:600}
+@media (max-width:879.98px){.hero .y26{top:auto;bottom:auto;left:12px;right:12px;top:66px;justify-content:space-between}}
+

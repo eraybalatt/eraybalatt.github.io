@@ -97,6 +97,8 @@ SUB_TR_HREF["/privacy/"] = "/gizlilik/"
 SUB_TR_HREF["/archive/"] = "/archive/?lang=tr"
 SUB_TR_HREF["/gevher-nesibe/#film"] = "/tr/gevher-nesibe/#film"
 SUB_TR_HREF["/aydinlikevler-175/#films"] = "/tr/aydinlikevler-175/#films"
+# 13 Ara 2026: 2026 özeti TR sayfası
+SUB_TR_HREF["/2026/"] = "/tr/2026/"
 JS_REL = re.compile(r"""(["'])(?!/|https?:|data:|#)([\w\-./]+\.(?:webp|jpe?g|png|mp4|svg|json))\1""")
 
 
