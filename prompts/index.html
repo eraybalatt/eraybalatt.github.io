@@ -81,18 +81,34 @@
     border-radius: 6px;
   }
   .nav-link:hover { color: var(--ink); background: rgba(76, 194, 255, 0.12); }
-  .lang-btn {
-    font-family: var(--mono);
-    font-size: 12px;
-    letter-spacing: 0.1em;
-    color: var(--ink);
-    background: var(--b2);
+
+  /* Segmented EN | TR switcher */
+  .lang-switch {
+    display: inline-flex;
+    align-items: center;
+    background: var(--b1);
     border: 1px solid var(--line);
-    padding: 6px 12px;
+    border-radius: 999px;
+    padding: 3px;
+    gap: 2px;
+  }
+  .lang-opt {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    color: var(--ink2);
+    background: transparent;
+    border: none;
+    padding: 5px 11px;
     border-radius: 999px;
     cursor: pointer;
   }
-  .lang-btn:hover { border-color: var(--acc); color: var(--acc); }
+  .lang-opt:hover { color: var(--ink); }
+  .lang-opt.active {
+    background: var(--amber);
+    color: #07152a;
+  }
 
   header { padding: 64px 0 42px; }
   .eyebrow {
@@ -223,10 +239,13 @@
 <body>
 <div class="wrap">
   <nav class="topbar" aria-label="Primary">
-    <a class="brand" href="/"><strong>Eray Balat</strong><span>/ Prompts</span></a>
+    <a class="brand" href="/"><strong>Eray Balat</strong><span data-en="/ Prompts" data-tr="/ Promptlar">/ Prompts</span></a>
     <div class="nav-right">
       <a class="nav-link" href="/" data-en="Portfolio" data-tr="Portfolyo">Portfolio</a>
-      <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">TR</button>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-opt" type="button" data-set-lang="en">EN</button>
+        <button class="lang-opt" type="button" data-set-lang="tr">TR</button>
+      </div>
     </div>
   </nav>
 
@@ -267,22 +286,33 @@
 
 <script>
 (function () {
-  var btn = document.getElementById('langToggle');
+  var btns = document.querySelectorAll('[data-set-lang]');
   var lang = 'en';
   try {
+    var qp = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
     var saved = localStorage.getItem('promptsLang');
-    if (saved === 'tr' || saved === 'en') lang = saved;
+    if (qp === 'tr' || qp === 'en') lang = qp;
+    else if (saved === 'tr' || saved === 'en') lang = saved;
   } catch (e) {}
+
   function apply(l) {
     lang = l;
     document.documentElement.lang = l;
-    btn.textContent = l === 'en' ? 'TR' : 'EN';
+    document.title = l === 'tr' ? 'Promptlar & Üretim Arşivi — Eray Balat' : 'Prompts & Workflows — Eray Balat';
+    btns.forEach(function (b) {
+      var active = b.getAttribute('data-set-lang') === l;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
     document.querySelectorAll('[data-en]').forEach(function (el) {
       el.textContent = l === 'tr' ? el.getAttribute('data-tr') : el.getAttribute('data-en');
     });
     try { localStorage.setItem('promptsLang', l); } catch (e) {}
   }
-  btn.addEventListener('click', function () { apply(lang === 'en' ? 'tr' : 'en'); });
+
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-set-lang')); });
+  });
   apply(lang);
 })();
 </script>

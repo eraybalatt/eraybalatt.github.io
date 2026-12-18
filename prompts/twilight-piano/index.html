@@ -54,6 +54,10 @@
   a { color: inherit; text-decoration: none; }
   .wrap { max-width: 960px; margin: 0 auto; padding: 0 22px; }
 
+  /* Language visibility helper (preserves inline <code> tags cleanly!) */
+  html[lang="en"] [data-lang="tr"] { display: none !important; }
+  html[lang="tr"] [data-lang="en"] { display: none !important; }
+
   /* Top nav */
   .topbar {
     display: flex;
@@ -76,18 +80,34 @@
   .crumb a:hover { color: var(--acc); }
   .crumb strong { color: var(--ink); font-weight: 500; }
   .nav-right { display: flex; align-items: center; gap: 10px; }
-  .lang-btn {
-    font-family: var(--mono);
-    font-size: 12px;
-    letter-spacing: 0.1em;
-    color: var(--ink);
-    background: var(--b2);
+
+  /* Segmented EN | TR switcher */
+  .lang-switch {
+    display: inline-flex;
+    align-items: center;
+    background: var(--b1);
     border: 1px solid var(--line);
-    padding: 6px 13px;
+    border-radius: 999px;
+    padding: 3px;
+    gap: 2px;
+  }
+  .lang-opt {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    color: var(--ink2);
+    background: transparent;
+    border: none;
+    padding: 5px 11px;
     border-radius: 999px;
     cursor: pointer;
   }
-  .lang-btn:hover { border-color: var(--acc); color: var(--acc); }
+  .lang-opt:hover { color: var(--ink); }
+  .lang-opt.active {
+    background: var(--amber);
+    color: #07152a;
+  }
 
   /* Hero */
   header { padding: 54px 0 36px; }
@@ -125,6 +145,7 @@
   }
   .player-shell video {
     width: 100%;
+    height: auto;
     aspect-ratio: 21 / 9;
     display: block;
     background: #040d1b;
@@ -318,6 +339,7 @@
     padding: 6px 12px;
     border-radius: 999px;
     cursor: pointer;
+    flex-shrink: 0;
   }
   .copy-btn:hover { border-color: var(--acc); color: var(--acc); }
   .copy-btn.copied {
@@ -421,7 +443,10 @@
       <strong>Twilight Piano</strong>
     </div>
     <div class="nav-right">
-      <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">TR</button>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-opt" type="button" data-set-lang="en">EN</button>
+        <button class="lang-opt" type="button" data-set-lang="tr">TR</button>
+      </div>
     </div>
   </nav>
 
@@ -447,7 +472,7 @@
       </div>
       <div class="spec">
         <dt data-en="Video + Audio" data-tr="Video + Ses">Video + Audio</dt>
-        <dd>Meta Muse Video 2 (24s)</dd>
+        <dd data-en="Meta Muse Video 2 (24s)" data-tr="Meta Muse Video 2 (24 sn)">Meta Muse Video 2 (24s)</dd>
       </div>
       <div class="spec">
         <dt data-en="Delivery" data-tr="Çıktı">Delivery</dt>
@@ -560,28 +585,32 @@
           <div class="step-idx">01</div>
           <div>
             <h3 data-en="Generate an A/B/C Keyframe Lookbook (21:9, 2K)" data-tr="21:9 (2K) A/B/C Referans Lookbook Üret">Generate an A/B/C Keyframe Lookbook (21:9, 2K)</h3>
-            <p data-en="Use google/nano-banana-3/edit (for character shots with your face + upper-body reference images) and google/nano-banana-3 (for hands &amp; strings macros). Set aspect_ratio to 21:9 and generate 3 alternatives per scene so you pick the most cohesive sculptural piano, lighting, and skin texture." data-tr="Karakterli planlar için google/nano-banana-3/edit (yüz + bel üstü referanslarıyla), el ve tel makroları için google/nano-banana-3 kullan. aspect_ratio değerini 21:9 seç ve her sahne için 3 alternatif üretip en tutarlı piyano, ışık ve dokuyu seç.">Use <span class="code-inline">google/nano-banana-3/edit</span> (for character shots with your face + upper-body reference images) and <span class="code-inline">google/nano-banana-3</span> (for hands &amp; strings macros). Set <span class="code-inline">aspect_ratio: "21:9"</span> and generate 3 alternatives per scene so you pick the most cohesive sculptural piano, lighting, and skin texture.</p>
+            <p data-lang="en">Use <span class="code-inline">google/nano-banana-3/edit</span> (for character shots with your face + upper-body reference images) and <span class="code-inline">google/nano-banana-3</span> (for hands &amp; strings macros). Set <span class="code-inline">aspect_ratio: "21:9"</span> and generate 3 alternatives per scene so you pick the most cohesive sculptural piano, lighting, and skin texture.</p>
+            <p data-lang="tr">Karakterli planlar için <span class="code-inline">google/nano-banana-3/edit</span> (yüz + bel üstü referanslarıyla), el ve tel makroları için <span class="code-inline">google/nano-banana-3</span> kullan. <span class="code-inline">aspect_ratio: "21:9"</span> seçip her sahneden 3 alternatif üret, en tutarlı piyano, ışık ve dokuyu seç.</p>
           </div>
         </div>
         <div class="step">
           <div class="step-idx">02</div>
           <div>
             <h3 data-en="Eliminate Mismatched Shots Before Video" data-tr="Videoya Geçmeden Uyumsuz Kareleri Ele">Eliminate Mismatched Shots Before Video</h3>
-            <p data-en="Drop any still whose piano silhouette, water saturation, or screen direction conflicts with your hero master (@Image1). Replacing one mismatched wide shot with @Image4 (the piano lid reflection) immediately fixed both color continuity and prop identity." data-tr="Piyano formu, su doygunluğu veya yönü ana geniş planla (@Image1) çelişen kareleri ele. Uyumsuz bir yürüyüş karesini @Image4 (kapak içi portre) ile değiştirmek hem renk sürekliliğini hem piyano bütünlüğünü anında düzeltti.">Drop any still whose piano silhouette, water saturation, or screen direction conflicts with your hero master (<span class="code-inline">@Image1</span>). Replacing one mismatched wide shot with <span class="code-inline">@Image4</span> (the piano lid reflection) immediately fixed both color continuity and prop identity.</p>
+            <p data-lang="en">Drop any still whose piano silhouette, water saturation, or screen direction conflicts with your hero master (<span class="code-inline">@Image1</span>). Replacing one mismatched wide shot with <span class="code-inline">@Image4</span> (the piano lid reflection) immediately fixed both color continuity and prop identity.</p>
+            <p data-lang="tr">Piyano formu, su doygunluğu veya yönü ana geniş planla (<span class="code-inline">@Image1</span>) çelişen kareleri ele. Uyumsuz bir geniş kareyi <span class="code-inline">@Image4</span> (kapak içi portre) ile değiştirmek hem renk sürekliliğini hem piyano bütünlüğünü anında düzeltti.</p>
           </div>
         </div>
         <div class="step">
           <div class="step-idx">03</div>
           <div>
             <h3 data-en="Run Meta Muse Video 2 (reference-to-video, 24s)" data-tr="Meta Muse Video 2 (reference-to-video, 24 sn) Çalıştır">Run Meta Muse Video 2 (reference-to-video, 24s)</h3>
-            <p data-en="Open meta/muse-video-2/reference-to-video on fal. Pass all 8 locked stills in reference_image_urls, set aspect_ratio to 21:9, resolution to 720p, and duration to 24 seconds (24s proved far more reliable than 30s on multi-reference runs). Script every 4–6 second beat explicitly using @Image1..@Image8 plus native audio direction (minor-key acoustic piano, felt hammers, lake breeze, low cello)." data-tr="fal üzerinde meta/muse-video-2/reference-to-video uç noktasını aç. 8 kilitli kareyi reference_image_urls içine sırayla koy, aspect_ratio: 21:9, resolution: 720p ve duration: 24 seç (çoklu referansta 24 sn, 30 sn'ye göre çok daha stabil). Her 4–6 saniyelik kesmeyi @Image1..@Image8 referansları ve doğal müzik/foley yönlendirmesiyle yaz.">Open <span class="code-inline">meta/muse-video-2/reference-to-video</span> on fal. Pass all 8 locked stills in <span class="code-inline">reference_image_urls</span>, set <span class="code-inline">aspect_ratio: "21:9"</span>, <span class="code-inline">resolution: "720p"</span>, and <span class="code-inline">duration: 24</span> (24s proved far more reliable than 30s on multi-reference runs). Script every 4–6 second beat explicitly using <span class="code-inline">@Image1..@Image8</span> plus native audio direction (minor-key acoustic piano, felt hammers, lake breeze, low cello).</p>
+            <p data-lang="en">Open <span class="code-inline">meta/muse-video-2/reference-to-video</span> on fal. Pass all 8 locked stills in <span class="code-inline">reference_image_urls</span>, set <span class="code-inline">aspect_ratio: "21:9"</span>, <span class="code-inline">resolution: "720p"</span>, and <span class="code-inline">duration: 24</span> (24s proved far more reliable than 30s on multi-reference runs). Script every 4–6 second beat explicitly using <span class="code-inline">@Image1..@Image8</span> plus native audio direction (minor-key acoustic piano, felt hammers, lake breeze, low cello).</p>
+            <p data-lang="tr">fal üzerinde <span class="code-inline">meta/muse-video-2/reference-to-video</span> modelini aç. 8 kilitli kareyi <span class="code-inline">reference_image_urls</span> içine sırayla koy, <span class="code-inline">aspect_ratio: "21:9"</span>, <span class="code-inline">resolution: "720p"</span> ve <span class="code-inline">duration: 24</span> seç (çoklu referansta 24 sn, 30 sn'ye göre çok daha stabil). Her 4–6 saniyelik kesmeyi <span class="code-inline">@Image1..@Image8</span> referansları ve doğal müzik/foley yönlendirmesiyle yaz.</p>
           </div>
         </div>
         <div class="step">
           <div class="step-idx">04</div>
           <div>
             <h3 data-en="Final Master &amp; 9:16 Ambient-Blur Reels Export" data-tr="1080p Final Master &amp; 9:16 Ambient-Blur Reels Çıktısı">Final Master &amp; 9:16 Ambient-Blur Reels Export</h3>
-            <p data-en="Upscale the winning 21:9 clip locally to 2560×1080 with Lanczos + loudness normalization (-14 LUFS) for X and LinkedIn. For Instagram Reels, keep the widescreen uncropped at 110% frameless scale over a live Gaussian-blurred duplicate of the video so the twilight cobalt and amber glow reacts dynamically behind the frame." data-tr="Kazanan 21:9 klibi X ve LinkedIn için yerelde 2560×1080 + -14 LUFS ses normalizasyonuyla çıkar. Instagram Reels için geniş kadrajı kesmek yerine, videonun kendi canlı bulanık kopyası üzerine %110 ölçekte çerçevesiz yerleştirerek kobalt-amber ışıltıyı tam ekrana yay.">Upscale the winning 21:9 clip locally to <span class="code-inline">2560×1080</span> with Lanczos + loudness normalization (<span class="code-inline">-14 LUFS</span>) for X and LinkedIn. For Instagram Reels, keep the widescreen uncropped at 110% frameless scale over a live Gaussian-blurred duplicate of the video so the twilight cobalt and amber glow reacts dynamically behind the frame.</p>
+            <p data-lang="en">Upscale the winning 21:9 clip locally to <span class="code-inline">2560×1080</span> with Lanczos + loudness normalization (<span class="code-inline">-14 LUFS</span>) for X and LinkedIn. For Instagram Reels, keep the widescreen uncropped at 110% frameless scale over a live Gaussian-blurred duplicate of the video so the twilight cobalt and amber glow reacts dynamically behind the frame.</p>
+            <p data-lang="tr">Kazanan 21:9 klibi X ve LinkedIn için yerelde <span class="code-inline">2560×1080</span> ve <span class="code-inline">-14 LUFS</span> ses normalizasyonuyla çıkar. Instagram Reels için geniş kadrajı kesmek yerine, videonun kendi canlı bulanık kopyası üzerine %110 ölçekte çerçevesiz yerleştirerek kobalt-amber ışıltıyı tam ekrana yay.</p>
           </div>
         </div>
       </div>
@@ -591,12 +620,12 @@
     <section id="prompts">
       <div class="sec-num" data-en="04 / Exact Copy-Paste Prompts" data-tr="04 / Kopyala-Yapıştır Promptlar">04 / Exact Copy-Paste Prompts</div>
       <h2 data-en="Prompts You Can Reuse Directly" data-tr="Doğrudan Kullanabileceğin Birebir Promptlar">Prompts You Can Reuse Directly</h2>
-      <p class="sec-intro" data-en="Copy any prompt below directly into fal. Replace the location, wardrobe, or instrument while keeping the camera, continuity, and film-print DI color structure intact." data-tr="Aşağıdaki promptları tek tıkla kopyalayıp fal üzerinde kullanabilirsin. Mekânı veya enstrümanı değiştirsen bile kamera, 180° aks kilidi ve film-print DI renk yapısını koruman tutarlılığı sağlar.">Copy any prompt below directly into fal. Replace the location, wardrobe, or instrument while keeping the camera, continuity, and film-print DI color structure intact.</p>
+      <p class="sec-intro" data-en="Copy any prompt below directly into fal. Replace the location, wardrobe, or instrument while keeping the camera, continuity, and film-print DI color structure intact." data-tr="Aşağıdaki promptları tek tıkla kopyalayıp fal üzerinde kullanabilirsin. Promptlar modellerin en iyi sonuç verdiği İngilizce orijinal hâliyle bırakıldı; mekânı veya enstrümanı değiştirirken kamera, 180° aks kilidi ve film-print DI renk yapısını koruman yeterli.">Copy any prompt below directly into fal. Replace the location, wardrobe, or instrument while keeping the camera, continuity, and film-print DI color structure intact.</p>
 
       <div class="prompt-stack">
         <div class="prompt-box">
           <div class="prompt-head">
-            <span class="prompt-title">01 — Meta Muse Video 2 (reference-to-video • 21:9 • 24s)</span>
+            <span class="prompt-title" data-en="01 — Meta Muse Video 2 (reference-to-video • 21:9 • 24s)" data-tr="01 — Meta Muse Video 2 (reference-to-video • 21:9 • 24 sn)">01 — Meta Muse Video 2 (reference-to-video • 21:9 • 24s)</span>
             <button class="copy-btn" type="button" data-copy="p-video">Copy Prompt</button>
           </div>
           <pre class="prompt-body" id="p-video">Theatrical 35mm anamorphic cinema film shot on ARRI Alexa 65 with Panavision C-Series lenses and a unified Kodak 2383 film-print DI color grade across every single cut. Consistent exposure and white balance throughout with zero color shifts between shots: clean, lifted, luminous twilight cobalt and rich cerulean blues opened up across the upper sky and glassy salt-lake reflection, balanced cleanly against a controlled warm amber-ochre sunset horizon, authentic natural skin tones, soft highlight roll-off, rich true blacks, subtle organic film grain, zero purple or pink tones, no text or dialogue. Strict 180-degree continuity rule: the young woman always sits on the right side of the same curved bronze-ribbed obsidian concert grand piano facing screen-left. Audio: haunting melancholic slow minor-key solo acoustic grand piano arpeggios inspired by minimalist dark cinema scores, crisp tactile felt hammer clicks, gentle lake breeze, and subtle low dark cello entering cleanly at 13s.
@@ -610,7 +639,7 @@
 
         <div class="prompt-box">
           <div class="prompt-head">
-            <span class="prompt-title">02 — Keyframe @Image1 (Nano Banana 3 Edit • Wide Master • 21:9)</span>
+            <span class="prompt-title" data-en="02 — Keyframe @Image1 (Nano Banana 3 Edit • Wide Master • 21:9)" data-tr="02 — Referans Kare @Image1 (Nano Banana 3 Edit • Geniş Plan • 21:9)">02 — Keyframe @Image1 (Nano Banana 3 Edit • Wide Master • 21:9)</span>
             <button class="copy-btn" type="button" data-copy="p-still1">Copy Prompt</button>
           </div>
           <pre class="prompt-body" id="p-still1">Ultra-wide 21:9 anamorphic 35mm cinema still at Tuz Gölü salt lake during late sunset bordering twilight blue hour. Saturated deep cobalt-blue upper sky meeting a warm burnt-orange horizon, razor-sharp mirror reflection across shallow glassy salt water, clean air, zero purple or pink tones. Centered in vast negative space stands a rare avant-garde sculptural concert grand piano crafted in glossy black obsidian lacquer with curved brushed-bronze architectural ribs. Seated barefoot on the right side facing screen-left is the same young woman from the reference images, wearing a fitted tailored black wool-silk high-fashion coat, slender smooth ankles resting near the bronze pedals, luminous blue eyes with subtle smudged dark kohl eyeliner. Shot on Kodak Vision3 35mm film, Panavision anamorphic lens, natural exposure, fine organic grain.</pre>
@@ -618,7 +647,7 @@
 
         <div class="prompt-box">
           <div class="prompt-head">
-            <span class="prompt-title">03 — Keyframe @Image3 (Nano Banana 3 • Macro Hands &amp; Keys • 21:9)</span>
+            <span class="prompt-title" data-en="03 — Keyframe @Image3 (Nano Banana 3 • Macro Hands &amp; Keys • 21:9)" data-tr="03 — Referans Kare @Image3 (Nano Banana 3 • El &amp; Tuş Makro • 21:9)">03 — Keyframe @Image3 (Nano Banana 3 • Macro Hands &amp; Keys • 21:9)</span>
             <button class="copy-btn" type="button" data-copy="p-still3">Copy Prompt</button>
           </div>
           <pre class="prompt-body" id="p-still3">Intimate 21:9 anamorphic 35mm macro cinema close-up of slender female pianist hands playing ivory and ebony grand piano keys at late twilight sunset on Tuz Gölü salt lake. Clean short manicured fingernails with chic glossy dark espresso-brown nail polish, tailored black wool-silk sleeves. Warm burnt-amber sunset horizon light skimming the glossy obsidian wood fallboard and bronze trim against luminous twilight cobalt-blue background bokeh. Ultra-shallow depth of field, authentic skin texture, fine 35mm Kodak Vision3 film grain, zero plastic sheen.</pre>
@@ -626,7 +655,7 @@
 
         <div class="prompt-box">
           <div class="prompt-head">
-            <span class="prompt-title">04 — Keyframe @Image6 (Nano Banana 3 Edit • Blue Eyes ECU • 21:9)</span>
+            <span class="prompt-title" data-en="04 — Keyframe @Image6 (Nano Banana 3 Edit • Blue Eyes ECU • 21:9)" data-tr="04 — Referans Kare @Image6 (Nano Banana 3 Edit • Mavi Göz ECU • 21:9)">04 — Keyframe @Image6 (Nano Banana 3 Edit • Blue Eyes ECU • 21:9)</span>
             <button class="copy-btn" type="button" data-copy="p-still6">Copy Prompt</button>
           </div>
           <pre class="prompt-body" id="p-still6">21:9 anamorphic 35mm extreme close-up portrait of the same young woman from the reference images at Tuz Gölü salt lake during late twilight sunset. Piercing luminous blue eyes framed by subtle smudged dark kohl eyeliner and windswept dark bangs, real unretouched skin pores and subtle warm sunset rim light on her cheekbones. Deep cobalt-blue upper sky and glowing burnt-orange horizon bokeh softly out of focus behind her, zero purple or pink tones. Shot on 35mm Kodak Vision3 film with authentic anamorphic lens falloff.</pre>
@@ -647,7 +676,7 @@
   <footer>
     <span>© 2026 Eray Balat — Citrine Studio</span>
     <div class="socials">
-      <a href="/prompts/">All Prompts</a>
+      <a href="/prompts/" data-en="All Prompts" data-tr="Tüm Promptlar">All Prompts</a>
       <a href="https://www.instagram.com/documenteray/" target="_blank" rel="noopener noreferrer">Instagram</a>
       <a href="https://x.com/documenteray" target="_blank" rel="noopener noreferrer">X</a>
       <a href="https://www.linkedin.com/in/eraybalat/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -661,17 +690,26 @@
 
 <script>
 (function () {
-  var btn = document.getElementById('langToggle');
+  var btns = document.querySelectorAll('[data-set-lang]');
   var lang = 'en';
   try {
+    var qp = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
     var saved = localStorage.getItem('promptsLang');
-    if (saved === 'tr' || saved === 'en') lang = saved;
+    if (qp === 'tr' || qp === 'en') lang = qp;
+    else if (saved === 'tr' || saved === 'en') lang = saved;
   } catch (e) {}
 
   function apply(l) {
     lang = l;
     document.documentElement.lang = l;
-    btn.textContent = l === 'en' ? 'TR' : 'EN';
+    document.title = l === 'tr'
+      ? 'Twilight Piano — 21:9 Workflow & Promptlar | Eray Balat'
+      : 'Twilight Piano — 21:9 Workflow & Prompts | Eray Balat';
+    btns.forEach(function (b) {
+      var active = b.getAttribute('data-set-lang') === l;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
     document.querySelectorAll('[data-en]').forEach(function (el) {
       el.textContent = l === 'tr' ? el.getAttribute('data-tr') : el.getAttribute('data-en');
     });
@@ -683,7 +721,9 @@
     try { localStorage.setItem('promptsLang', l); } catch (e) {}
   }
 
-  btn.addEventListener('click', function () { apply(lang === 'en' ? 'tr' : 'en'); });
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-set-lang')); });
+  });
   apply(lang);
 
   // Copy buttons
