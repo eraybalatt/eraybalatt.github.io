@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Twilight Piano — 21:9 Workflow &amp; Prompts | Eray Balat</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4" />
+<meta name="description" content="Complete step-by-step workflow, 8 reference stills, 7 cinematography rules, and exact Meta Muse Video 2 &amp; Nano Banana 3 prompts on fal for Twilight Piano (Tuz Gölü, 21:9)." />
+<meta property="og:title" content="Twilight Piano — 21:9 Workflow &amp; Prompts | Eray Balat" />
+<meta property="og:description" content="How I directed Twilight Piano on Tuz Gölü in 21:9 using Nano Banana 3 and Meta Muse Video 2 on fal — including all 8 reference stills and exact prompts." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://eraybalat.com/prompts/twilight-piano/" />
+<meta property="og:image" content="https://eraybalat.com/prompts/twilight-piano/media/og-twilight-piano.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@documenteray" />
+<meta name="twitter:creator" content="@documenteray" />
+<meta name="twitter:title" content="Twilight Piano — 21:9 Workflow &amp; Prompts | Eray Balat" />
+<meta name="twitter:description" content="All 8 locked keyframes, 7 cinematography rules, and exact Meta Muse Video 2 prompt on fal." />
+<meta name="twitter:image" content="https://eraybalat.com/prompts/twilight-piano/media/og-twilight-piano.jpg" />
+<meta name="theme-color" content="#081a33" />
+<link rel="canonical" href="https://eraybalat.com/prompts/twilight-piano/" />
+<link rel="stylesheet" href="/fonts/fonts.css" />
+<style>
+  :root {
+    --b0: #081a33;
+    --b1: #0c2344;
+    --b2: #12305b;
+    --b3: #183d70;
+    --ink: #f4f7fc;
+    --ink2: #b9c9e0;
+    --line: rgba(145, 190, 248, 0.2);
+    --acc: #4cc2ff;
+    --amber: #f6b665;
+    --serif: 'Instrument Serif', Georgia, serif;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; background: var(--b0); }
+  body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #07152a 0%, #0b2142 42%, #081931 100%);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.68;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 22px; }
+
+  /* Top nav */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .crumb {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink2);
+  }
+  .crumb a:hover { color: var(--acc); }
+  .crumb strong { color: var(--ink); font-weight: 500; }
+  .nav-right { display: flex; align-items: center; gap: 10px; }
+  .lang-btn {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    color: var(--ink);
+    background: var(--b2);
+    border: 1px solid var(--line);
+    padding: 6px 13px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .lang-btn:hover { border-color: var(--acc); color: var(--acc); }
+
+  /* Hero */
+  header { padding: 54px 0 36px; }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(48px, 7.5vw, 82px);
+    line-height: 1.0;
+    letter-spacing: -0.015em;
+    margin-bottom: 16px;
+  }
+  h1 em { font-style: italic; color: #ffdfb0; }
+  .lead {
+    color: var(--ink2);
+    font-size: 17px;
+    max-width: 62ch;
+    margin-bottom: 30px;
+  }
+
+  /* Video showcase */
+  .player-shell {
+    background: #040d1b;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 24px;
+  }
+  .player-shell video {
+    width: 100%;
+    aspect-ratio: 21 / 9;
+    display: block;
+    background: #040d1b;
+  }
+  .specs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .spec {
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .spec dt {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink2);
+    margin-bottom: 4px;
+  }
+  .spec dd {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  /* Sections */
+  section {
+    padding: 54px 0 0;
+    margin-top: 54px;
+    border-top: 1px solid var(--line);
+  }
+  .sec-num {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 8px;
+  }
+  h2 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(32px, 4.5vw, 44px);
+    line-height: 1.08;
+    margin-bottom: 14px;
+  }
+  .sec-intro {
+    color: var(--ink2);
+    max-width: 66ch;
+    margin-bottom: 26px;
+  }
+
+  /* Principles list */
+  .rules-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  .rule-card {
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  .rule-card h3 {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--acc);
+    margin-bottom: 6px;
+  }
+  .rule-card p { font-size: 14px; color: var(--ink2); }
+
+  /* 8 Reference Stills Gallery */
+  .stills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .still-card {
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .still-card img {
+    width: 100%;
+    aspect-ratio: 21 / 9;
+    object-fit: cover;
+    display: block;
+    cursor: zoom-in;
+    background: #051123;
+  }
+  .still-meta {
+    padding: 12px 14px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .still-id {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--amber);
+    flex-shrink: 0;
+  }
+  .still-desc {
+    font-size: 13px;
+    color: var(--ink2);
+    text-align: right;
+  }
+
+  /* Step by step */
+  .steps { display: grid; gap: 16px; }
+  .step {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    gap: 18px;
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .step-idx {
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 500;
+    color: #07152a;
+    background: var(--amber);
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .step h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .step p { font-size: 15px; color: var(--ink2); }
+  .code-inline {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--acc);
+    background: var(--b2);
+    padding: 2px 6px;
+    border-radius: 5px;
+  }
+
+  /* Prompt blocks with Copy button */
+  .prompt-stack { display: grid; gap: 18px; }
+  .prompt-box {
+    background: #061326;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .prompt-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--b1);
+    border-bottom: 1px solid var(--line);
+  }
+  .prompt-title {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--amber);
+  }
+  .copy-btn {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: var(--b2);
+    border: 1px solid var(--line);
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .copy-btn:hover { border-color: var(--acc); color: var(--acc); }
+  .copy-btn.copied {
+    background: var(--amber);
+    color: #07152a;
+    border-color: var(--amber);
+  }
+  .prompt-body {
+    padding: 18px;
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 1.72;
+    color: #e6eefb;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  /* CTA Banner */
+  .cta-banner {
+    margin-top: 60px;
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .cta-banner h2 { font-size: 34px; margin-bottom: 6px; }
+  .cta-banner p { color: var(--ink2); max-width: 52ch; font-size: 15px; }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: var(--amber);
+    color: #07152a;
+    padding: 12px 20px;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+  .btn-primary:hover { background: #ffc77d; }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 10, 20, 0.94);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 100;
+    cursor: zoom-out;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img {
+    max-width: 96vw;
+    max-height: 88vh;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+  }
+
+  footer {
+    margin-top: 56px;
+    border-top: 1px solid var(--line);
+    padding: 26px 0 48px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--ink2);
+  }
+  .socials { display: flex; flex-wrap: wrap; gap: 16px; }
+  .socials a:hover { color: var(--acc); }
+
+  @media (max-width: 780px) {
+    .specs { grid-template-columns: repeat(2, 1fr); }
+    .rules-grid, .stills-grid { grid-template-columns: 1fr; }
+    .step { grid-template-columns: 1fr; gap: 12px; }
+    header { padding: 36px 0 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="topbar" aria-label="Breadcrumb">
+    <div class="crumb">
+      <a href="/">Eray Balat</a>
+      <span>/</span>
+      <a href="/prompts/" data-en="Prompts" data-tr="Promptlar">Prompts</a>
+      <span>/</span>
+      <strong>Twilight Piano</strong>
+    </div>
+    <div class="nav-right">
+      <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">TR</button>
+    </div>
+  </nav>
+
+  <header>
+    <div class="eyebrow" data-en="Workflow #01 • 21:9 Anamorphic • Tuz Gölü" data-tr="Workflow #01 • 21:9 Anamorfik • Tuz Gölü">Workflow #01 • 21:9 Anamorphic • Tuz Gölü</div>
+    <h1>Twilight <em>Piano</em></h1>
+    <p class="lead" data-en="How this 24-second 21:9 sequence on Tuz Gölü was directed from scratch — locking character identity, sculptural piano design, 180-degree continuity, and a single unified dusk color grade using Nano Banana 3 and Meta Muse Video 2 on fal." data-tr="Tuz Gölü üzerindeki bu 24 saniyelik 21:9 sekansın baştan sona üretim sistemi — fal üzerinde Nano Banana 3 ve Meta Muse Video 2 ile karakter kilidi, nadir piyano tasarımı, 180° aks sürekliliği ve tek renk dengesi.">How this 24-second 21:9 sequence on Tuz Gölü was directed from scratch — locking character identity, sculptural piano design, 180-degree continuity, and a single unified dusk color grade using Nano Banana 3 and Meta Muse Video 2 on fal.</p>
+
+    <div class="player-shell">
+      <video controls playsinline preload="metadata" poster="media/poster.webp">
+        <source src="media/twilight-piano-web.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <dl class="specs">
+      <div class="spec">
+        <dt data-en="Platform" data-tr="Platform">Platform</dt>
+        <dd>fal.ai</dd>
+      </div>
+      <div class="spec">
+        <dt data-en="Keyframes" data-tr="Referans Kareler">Keyframes</dt>
+        <dd>Nano Banana 3 (21:9)</dd>
+      </div>
+      <div class="spec">
+        <dt data-en="Video + Audio" data-tr="Video + Ses">Video + Audio</dt>
+        <dd>Meta Muse Video 2 (24s)</dd>
+      </div>
+      <div class="spec">
+        <dt data-en="Delivery" data-tr="Çıktı">Delivery</dt>
+        <dd>21:9 1080p + 9:16 Reels</dd>
+      </div>
+    </dl>
+  </header>
+
+  <main>
+    <!-- SECTION 1: LOGIC & CINEMA RULES -->
+    <section id="logic">
+      <div class="sec-num" data-en="01 / The Directing Logic" data-tr="01 / Yönetmenlik Mantığı">01 / The Directing Logic</div>
+      <h2 data-en="Why Stills First, Not Text-to-Video" data-tr="Neden Direkt Text-to-Video Değil, Önce Kare?">Why Stills First, Not Text-to-Video</h2>
+      <p class="sec-intro" data-en="Going straight to text-to-video usually causes three visual failures: shifting faces, generic props, and broken screen direction between cuts. Here is the four-rule discipline that kept every cut feeling like one real camera package." data-tr="Doğrudan text-to-video ile başlandığında üç sorun ortaya çıkar: yüz kayması, sıradan objeler ve kesmeler arasında aks/renk kırılması. Her kesmenin tek kameradan çıkmış gibi durmasını sağlayan dört temel kural:">Going straight to text-to-video usually causes three visual failures: shifting faces, generic props, and broken screen direction between cuts. Here is the four-rule discipline that kept every cut feeling like one real camera package.</p>
+
+      <div class="rules-grid">
+        <div class="rule-card">
+          <h3 data-en="1. Character &amp; Prop Lock" data-tr="1. Karakter &amp; Piyano Kilidi">1. Character &amp; Prop Lock</h3>
+          <p data-en="Two clean crops of the same character (face + upper body) are passed into Nano Banana 3 Edit so blue eyes, dark kohl makeup, hair, and tailored wardrobe never drift. The bronze-ribbed obsidian grand piano is locked across an A/B/C lookbook before generating video." data-tr="Aynı karakterin iki net kırpımı (yüz + bel üstü) Nano Banana 3 Edit'e referans verilir. Mavi göz, sürmeli makyaj, koyu oje ve bronz şeritli piyano video üretilmeden önce A/B/C lookbook ile kilitlenir.">Two clean crops of the same character (face + upper body) are passed into Nano Banana 3 Edit so blue eyes, dark kohl makeup, hair, and tailored wardrobe never drift. The bronze-ribbed obsidian grand piano is locked across an A/B/C lookbook before generating video.</p>
+        </div>
+        <div class="rule-card">
+          <h3 data-en="2. 180-Degree Axis Rule" data-tr="2. 180 Derece Aks Kuralı">2. 180-Degree Axis Rule</h3>
+          <p data-en="In early video tests, the pianist flipped from right-side facing left to left-side facing right on cut 3. Explicitly locking screen direction in the Muse Video 2 prompt ('always right side of the piano facing screen-left') eliminated spatial confusion." data-tr="İlk video testlerinde piyanist 3. kesmede sağdan sola geçerek aks kırdı. Muse Video 2 prompt'una yön kilidi ('her zaman piyanonun sağında, ekran soluna dönük') yazılınca mekân sürekliliği oturdu.">In early video tests, the pianist flipped from right-side facing left to left-side facing right on cut 3. Explicitly locking screen direction in the Muse Video 2 prompt ('always right side of the piano facing screen-left') eliminated spatial confusion.</p>
+        </div>
+        <div class="rule-card">
+          <h3 data-en="3. Unified Film-Print DI Grade" data-tr="3. Tek Sinema Renk Dengesi">3. Unified Film-Print DI Grade</h3>
+          <p data-en="Instead of pushing oversaturated HDR words that cause white-balance jumps between cuts, the prompt specifies one Kodak 2383 theatrical film-print DI grade: lifted cobalt twilight blues, restrained burnt-amber horizon, true blacks, zero purple/pink tint." data-tr="Kesmeler arası beyaz dengesi zıplatan aşırı HDR ifadeleri yerine tek bir Kodak 2383 sinema film print DI paleti tanımlandı: açılmış kobalt maviler, kontrollü amber ufuk, gerçek siyahlar, sıfır mor/pembe ton.">Instead of pushing oversaturated HDR words that cause white-balance jumps between cuts, the prompt specifies one Kodak 2383 theatrical film-print DI grade: lifted cobalt twilight blues, restrained burnt-amber horizon, true blacks, zero purple/pink tint.</p>
+        </div>
+        <div class="rule-card">
+          <h3 data-en="4. 7 Cinematography Rules" data-tr="4. 7 Kompozisyon Kuralı">4. 7 Cinematography Rules</h3>
+          <p data-en="Each shot uses 1–2 intentional composition rules rather than all seven at once: Negative Space &amp; Balance (wide), Depth &amp; Focal Point (hands), Leading Lines (medium portrait), Frame Within a Frame (lid reflection), and Light &amp; Color (eyes ECU)." data-tr="Her sahneye rastgele değil, hikâyeye göre 1–2 kural atandı: Negatif Alan &amp; Denge (geniş), Derinlik &amp; Odak Noktası (eller), Çizgiler (orta plan), Çerçeve İçinde Çerçeve (kapak yansıması) ve Işık &amp; Renk (göz ECU).">Each shot uses 1–2 intentional composition rules rather than all seven at once: Negative Space &amp; Balance (wide), Depth &amp; Focal Point (hands), Leading Lines (medium portrait), Frame Within a Frame (lid reflection), and Light &amp; Color (eyes ECU).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: THE 8 LOCKED REFERENCE STILLS -->
+    <section id="stills">
+      <div class="sec-num" data-en="02 / The 8 Reference Stills" data-tr="02 / Kilitli 8 Referans Kare">02 / The 8 Reference Stills</div>
+      <h2 data-en="Exact Inputs Fed Into Meta Muse Video 2" data-tr="Meta Muse Video 2'ye Verilen Birebir Kareler">Exact Inputs Fed Into Meta Muse Video 2</h2>
+      <p class="sec-intro" data-en="Every image below was generated in 21:9 (2K) via Nano Banana 3 on fal and passed in this exact order as @Image1 through @Image8. Click any still to inspect full width." data-tr="Aşağıdaki 8 kare fal üzerinde Nano Banana 3 ile 21:9 (2K) üretildi ve tam bu sırayla @Image1'den @Image8'e kadar Muse Video 2'ye verildi. Büyütmek için kareye tıkla.">Every image below was generated in 21:9 (2K) via Nano Banana 3 on fal and passed in this exact order as @Image1 through @Image8. Click any still to inspect full width.</p>
+
+      <div class="stills-grid">
+        <figure class="still-card">
+          <img src="media/img1.webp" alt="@Image1 — Wide sculptural obsidian piano on Tuz Gölü" loading="lazy" width="1280" height="548" />
+          <figcaption class="still-meta">
+            <span class="still-id">@Image1</span>
+            <span class="still-desc" data-en="Wide Master • Negative Space + Balance" data-tr="Geniş Plan • Negatif Alan + Denge">Wide Master • Negative Space + Balance</span>
+          </figcaption>
+        </figure>
+        <figure class="still-card">
+          <img src="media/img2.webp" alt="@Image2 — Medium portrait at keyboard facing screen-left" loading="lazy" width="1280" height="548" />
+          <figcaption class="still-meta">
+            <span class="still-id">@Image2</span>
+            <span class="still-desc" data-en="Medium Portrait • 180° Axis + Lines" data-tr="Orta Portre • 180° Aksı + Çizgiler">Medium Portrait • 180° Axis + Lines</span>
+          </figcaption>
+        </figure>
+        <figure class="still-card">
+          <img src="media/img3.webp" alt="@Image3 — Macro hands with dark espresso nails on ivory keys" loading="lazy" width="1280" height="548" />
+          <figcaption class="still-meta">
+            <span class="still-id">@Image3</span>
+            <span class="still-desc" data-en="Hands Macro • Focal Point + Depth" data-tr="El Makro • Odak Noktası + Derinlik">Hands Macro • Focal Point + Depth</span>
+          </figcaption>
+        </figure>
+        <figure class="still-card">
+          <img src="media/img4.webp" alt="@Image4 — Portrait framed inside open glossy piano lid" loading="lazy" width="1280" height="548" />
+          <figcaption class="still-meta">
+            <span class="still-id">@Image4</span>
+            <span class="still-desc" data-en="Lid Reflection • Frame Within a Frame" data-tr="Kapak Yansıması • Çerçeve İçinde Çerçeve">Lid Reflection • Frame Within a Frame</span>
+          </figcaption>
+        </figure>
+        <figure class="still-card">
+          <img src="media/img5.webp" alt="@Image5 — Macro bronze strings and felt hammers in sunset light" loading="lazy" width="1280" height="548" />
+          <figcaption class="still-meta">
+            <span class="still-id">@Image5</span>
+            <span class="still-desc" data-en="Bronze Strings • Diagonal Lines" data-tr="Bronz Teller • Diyagonal Çizgiler">Bronze Strings • Diagonal Lines</span>
+          </figcaption>
+        </figure>
+        <figure class="still-card">
+          <img src="media/img6.webp" alt="@Image6 — Extreme close-up of luminous blue eyes and dark kohl" loading="lazy" width="1280" height="548" />
+          <figcaption class="still-meta">
+            <span class="still-id">@Image6</span>
+            <span class="still-desc" data-en="Blue Eyes ECU • Light &amp; Color" data-tr="Mavi Göz ECU • Işık &amp; Renk">Blue Eyes ECU • Light &amp; Color</span>
+          </figcaption>
+        </figure>
+        <figure class="still-card">
+          <img src="media/img7.webp" alt="@Image7 — Intimate close-up of face and manicured hand on piano rim" loading="lazy" width="1280" height="548" />
+          <figcaption class="still-meta">
+            <span class="still-id">@Image7</span>
+            <span class="still-desc" data-en="Intimate Portrait • Hand &amp; Face" data-tr="Yakın Portre • El &amp; Yüz">Intimate Portrait • Hand &amp; Face</span>
+          </figcaption>
+        </figure>
+        <figure class="still-card">
+          <img src="media/img8.webp" alt="@Image8 — Macro hand with dark espresso nails on obsidian rim" loading="lazy" width="1280" height="548" />
+          <figcaption class="still-meta">
+            <span class="still-id">@Image8</span>
+            <span class="still-desc" data-en="Obsidian Rim • Tactile Detail" data-tr="Obsidyen Kenar • Doku Detayı">Obsidian Rim • Tactile Detail</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SECTION 3: STEP-BY-STEP ON FAL -->
+    <section id="steps">
+      <div class="sec-num" data-en="03 / Step-by-Step Pipeline on fal" data-tr="03 / fal Üzerinde Adım Adım Akış">03 / Step-by-Step Pipeline on fal</div>
+      <h2 data-en="Exact Production Sequence" data-tr="Birebir Üretim Sırası">Exact Production Sequence</h2>
+      <p class="sec-intro" data-en="Every generation ran on fal.ai so keyframes, edits, and multi-reference video + audio stay inside one reproducible pipeline." data-tr="Tüm kareler, düzenlemeler ve çoklu-referans video + ses üretimi tek bir tekrarlanabilir akış olarak fal.ai üzerinde çalıştırıldı.">Every generation ran on fal.ai so keyframes, edits, and multi-reference video + audio stay inside one reproducible pipeline.</p>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-idx">01</div>
+          <div>
+            <h3 data-en="Generate an A/B/C Keyframe Lookbook (21:9, 2K)" data-tr="21:9 (2K) A/B/C Referans Lookbook Üret">Generate an A/B/C Keyframe Lookbook (21:9, 2K)</h3>
+            <p data-en="Use google/nano-banana-3/edit (for character shots with your face + upper-body reference images) and google/nano-banana-3 (for hands &amp; strings macros). Set aspect_ratio to 21:9 and generate 3 alternatives per scene so you pick the most cohesive sculptural piano, lighting, and skin texture." data-tr="Karakterli planlar için google/nano-banana-3/edit (yüz + bel üstü referanslarıyla), el ve tel makroları için google/nano-banana-3 kullan. aspect_ratio değerini 21:9 seç ve her sahne için 3 alternatif üretip en tutarlı piyano, ışık ve dokuyu seç.">Use <span class="code-inline">google/nano-banana-3/edit</span> (for character shots with your face + upper-body reference images) and <span class="code-inline">google/nano-banana-3</span> (for hands &amp; strings macros). Set <span class="code-inline">aspect_ratio: "21:9"</span> and generate 3 alternatives per scene so you pick the most cohesive sculptural piano, lighting, and skin texture.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-idx">02</div>
+          <div>
+            <h3 data-en="Eliminate Mismatched Shots Before Video" data-tr="Videoya Geçmeden Uyumsuz Kareleri Ele">Eliminate Mismatched Shots Before Video</h3>
+            <p data-en="Drop any still whose piano silhouette, water saturation, or screen direction conflicts with your hero master (@Image1). Replacing one mismatched wide shot with @Image4 (the piano lid reflection) immediately fixed both color continuity and prop identity." data-tr="Piyano formu, su doygunluğu veya yönü ana geniş planla (@Image1) çelişen kareleri ele. Uyumsuz bir yürüyüş karesini @Image4 (kapak içi portre) ile değiştirmek hem renk sürekliliğini hem piyano bütünlüğünü anında düzeltti.">Drop any still whose piano silhouette, water saturation, or screen direction conflicts with your hero master (<span class="code-inline">@Image1</span>). Replacing one mismatched wide shot with <span class="code-inline">@Image4</span> (the piano lid reflection) immediately fixed both color continuity and prop identity.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-idx">03</div>
+          <div>
+            <h3 data-en="Run Meta Muse Video 2 (reference-to-video, 24s)" data-tr="Meta Muse Video 2 (reference-to-video, 24 sn) Çalıştır">Run Meta Muse Video 2 (reference-to-video, 24s)</h3>
+            <p data-en="Open meta/muse-video-2/reference-to-video on fal. Pass all 8 locked stills in reference_image_urls, set aspect_ratio to 21:9, resolution to 720p, and duration to 24 seconds (24s proved far more reliable than 30s on multi-reference runs). Script every 4–6 second beat explicitly using @Image1..@Image8 plus native audio direction (minor-key acoustic piano, felt hammers, lake breeze, low cello)." data-tr="fal üzerinde meta/muse-video-2/reference-to-video uç noktasını aç. 8 kilitli kareyi reference_image_urls içine sırayla koy, aspect_ratio: 21:9, resolution: 720p ve duration: 24 seç (çoklu referansta 24 sn, 30 sn'ye göre çok daha stabil). Her 4–6 saniyelik kesmeyi @Image1..@Image8 referansları ve doğal müzik/foley yönlendirmesiyle yaz.">Open <span class="code-inline">meta/muse-video-2/reference-to-video</span> on fal. Pass all 8 locked stills in <span class="code-inline">reference_image_urls</span>, set <span class="code-inline">aspect_ratio: "21:9"</span>, <span class="code-inline">resolution: "720p"</span>, and <span class="code-inline">duration: 24</span> (24s proved far more reliable than 30s on multi-reference runs). Script every 4–6 second beat explicitly using <span class="code-inline">@Image1..@Image8</span> plus native audio direction (minor-key acoustic piano, felt hammers, lake breeze, low cello).</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-idx">04</div>
+          <div>
+            <h3 data-en="Final Master &amp; 9:16 Ambient-Blur Reels Export" data-tr="1080p Final Master &amp; 9:16 Ambient-Blur Reels Çıktısı">Final Master &amp; 9:16 Ambient-Blur Reels Export</h3>
+            <p data-en="Upscale the winning 21:9 clip locally to 2560×1080 with Lanczos + loudness normalization (-14 LUFS) for X and LinkedIn. For Instagram Reels, keep the widescreen uncropped at 110% frameless scale over a live Gaussian-blurred duplicate of the video so the twilight cobalt and amber glow reacts dynamically behind the frame." data-tr="Kazanan 21:9 klibi X ve LinkedIn için yerelde 2560×1080 + -14 LUFS ses normalizasyonuyla çıkar. Instagram Reels için geniş kadrajı kesmek yerine, videonun kendi canlı bulanık kopyası üzerine %110 ölçekte çerçevesiz yerleştirerek kobalt-amber ışıltıyı tam ekrana yay.">Upscale the winning 21:9 clip locally to <span class="code-inline">2560×1080</span> with Lanczos + loudness normalization (<span class="code-inline">-14 LUFS</span>) for X and LinkedIn. For Instagram Reels, keep the widescreen uncropped at 110% frameless scale over a live Gaussian-blurred duplicate of the video so the twilight cobalt and amber glow reacts dynamically behind the frame.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: COPY-PASTE PROMPTS -->
+    <section id="prompts">
+      <div class="sec-num" data-en="04 / Exact Copy-Paste Prompts" data-tr="04 / Kopyala-Yapıştır Promptlar">04 / Exact Copy-Paste Prompts</div>
+      <h2 data-en="Prompts You Can Reuse Directly" data-tr="Doğrudan Kullanabileceğin Birebir Promptlar">Prompts You Can Reuse Directly</h2>
+      <p class="sec-intro" data-en="Copy any prompt below directly into fal. Replace the location, wardrobe, or instrument while keeping the camera, continuity, and film-print DI color structure intact." data-tr="Aşağıdaki promptları tek tıkla kopyalayıp fal üzerinde kullanabilirsin. Mekânı veya enstrümanı değiştirsen bile kamera, 180° aks kilidi ve film-print DI renk yapısını koruman tutarlılığı sağlar.">Copy any prompt below directly into fal. Replace the location, wardrobe, or instrument while keeping the camera, continuity, and film-print DI color structure intact.</p>
+
+      <div class="prompt-stack">
+        <div class="prompt-box">
+          <div class="prompt-head">
+            <span class="prompt-title">01 — Meta Muse Video 2 (reference-to-video • 21:9 • 24s)</span>
+            <button class="copy-btn" type="button" data-copy="p-video">Copy Prompt</button>
+          </div>
+          <pre class="prompt-body" id="p-video">Theatrical 35mm anamorphic cinema film shot on ARRI Alexa 65 with Panavision C-Series lenses and a unified Kodak 2383 film-print DI color grade across every single cut. Consistent exposure and white balance throughout with zero color shifts between shots: clean, lifted, luminous twilight cobalt and rich cerulean blues opened up across the upper sky and glassy salt-lake reflection, balanced cleanly against a controlled warm amber-ochre sunset horizon, authentic natural skin tones, soft highlight roll-off, rich true blacks, subtle organic film grain, zero purple or pink tones, no text or dialogue. Strict 180-degree continuity rule: the young woman always sits on the right side of the same curved bronze-ribbed obsidian concert grand piano facing screen-left. Audio: haunting melancholic slow minor-key solo acoustic grand piano arpeggios inspired by minimalist dark cinema scores, crisp tactile felt hammer clicks, gentle lake breeze, and subtle low dark cello entering cleanly at 13s.
+
+0-6s: Classic establishing wide master matching @Image1 using Negative Space and symmetric Balance; slow controlled dolly-in across the luminous blue-and-amber mirror lake as she sits on the right in her tailored black coat playing deliberate opening minor chords, silky concentric ripples shimmering beneath the bronze-ribbed piano.
+6-11s: Motivated eyeline cut to @Image3 using Focal Point and Depth; close-up of her slender hands with short glossy espresso-brown manicured nails gliding fluidly over ivory keys, warm amber rim light skimming the ebony fallboard against luminous blue background blur.
+11-16s: Smooth 180-degree match cut to @Image2 using rule-of-thirds Focal Point and leading Lines of the piano lid; medium portrait on the right side of the keyboard facing screen-left, evening breeze brushing her dark fringe, her luminous blue eyes lined with smudged dark kohl catching the amber horizon glow.
+16-20s: Emotional peak cut to @Image6 using Light &amp; Color and intimate Focal Point; locked extreme close-up of her piercing luminous blue eyes and dark kohl makeup surrounded by opened luminous cobalt dusk sky and glowing amber bokeh, taking a quiet controlled breath.
+20-24s: Resolved narrative pull-back to @Image1; serene wide tableau holding steady as her hands settle on the final sustained minor chord, letting the vast luminous blue twilight lake absorb the lingering resonance.</pre>
+        </div>
+
+        <div class="prompt-box">
+          <div class="prompt-head">
+            <span class="prompt-title">02 — Keyframe @Image1 (Nano Banana 3 Edit • Wide Master • 21:9)</span>
+            <button class="copy-btn" type="button" data-copy="p-still1">Copy Prompt</button>
+          </div>
+          <pre class="prompt-body" id="p-still1">Ultra-wide 21:9 anamorphic 35mm cinema still at Tuz Gölü salt lake during late sunset bordering twilight blue hour. Saturated deep cobalt-blue upper sky meeting a warm burnt-orange horizon, razor-sharp mirror reflection across shallow glassy salt water, clean air, zero purple or pink tones. Centered in vast negative space stands a rare avant-garde sculptural concert grand piano crafted in glossy black obsidian lacquer with curved brushed-bronze architectural ribs. Seated barefoot on the right side facing screen-left is the same young woman from the reference images, wearing a fitted tailored black wool-silk high-fashion coat, slender smooth ankles resting near the bronze pedals, luminous blue eyes with subtle smudged dark kohl eyeliner. Shot on Kodak Vision3 35mm film, Panavision anamorphic lens, natural exposure, fine organic grain.</pre>
+        </div>
+
+        <div class="prompt-box">
+          <div class="prompt-head">
+            <span class="prompt-title">03 — Keyframe @Image3 (Nano Banana 3 • Macro Hands &amp; Keys • 21:9)</span>
+            <button class="copy-btn" type="button" data-copy="p-still3">Copy Prompt</button>
+          </div>
+          <pre class="prompt-body" id="p-still3">Intimate 21:9 anamorphic 35mm macro cinema close-up of slender female pianist hands playing ivory and ebony grand piano keys at late twilight sunset on Tuz Gölü salt lake. Clean short manicured fingernails with chic glossy dark espresso-brown nail polish, tailored black wool-silk sleeves. Warm burnt-amber sunset horizon light skimming the glossy obsidian wood fallboard and bronze trim against luminous twilight cobalt-blue background bokeh. Ultra-shallow depth of field, authentic skin texture, fine 35mm Kodak Vision3 film grain, zero plastic sheen.</pre>
+        </div>
+
+        <div class="prompt-box">
+          <div class="prompt-head">
+            <span class="prompt-title">04 — Keyframe @Image6 (Nano Banana 3 Edit • Blue Eyes ECU • 21:9)</span>
+            <button class="copy-btn" type="button" data-copy="p-still6">Copy Prompt</button>
+          </div>
+          <pre class="prompt-body" id="p-still6">21:9 anamorphic 35mm extreme close-up portrait of the same young woman from the reference images at Tuz Gölü salt lake during late twilight sunset. Piercing luminous blue eyes framed by subtle smudged dark kohl eyeliner and windswept dark bangs, real unretouched skin pores and subtle warm sunset rim light on her cheekbones. Deep cobalt-blue upper sky and glowing burnt-orange horizon bokeh softly out of focus behind her, zero purple or pink tones. Shot on 35mm Kodak Vision3 film with authentic anamorphic lens falloff.</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta-banner">
+      <div>
+        <h2 data-en="Building a commercial or brand film?" data-tr="Markan için hibrit film mi planlıyorsun?">Building a commercial or brand film?</h2>
+        <p data-en="I direct hybrid live-action, 3D, and AI films for brands across Europe, the US, and Türkiye at Citrine Studio." data-tr="Citrine Studio bünyesinde Türkiye, Avrupa ve ABD'deki markalar için hibrit gerçek çekim + 3D + AI filmler yönetiyorum.">I direct hybrid live-action, 3D, and AI films for brands across Europe, the US, and Türkiye at Citrine Studio.</p>
+      </div>
+      <a class="btn-primary" href="/#contact" data-en="View Portfolio &amp; Contact →" data-tr="Portfolyo &amp; İletişim →">View Portfolio &amp; Contact →</a>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 Eray Balat — Citrine Studio</span>
+    <div class="socials">
+      <a href="/prompts/">All Prompts</a>
+      <a href="https://www.instagram.com/documenteray/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://x.com/documenteray" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.linkedin.com/in/eraybalat/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </footer>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Full frame preview">
+  <img id="lightboxImg" src="" alt="" />
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('langToggle');
+  var lang = 'en';
+  try {
+    var saved = localStorage.getItem('promptsLang');
+    if (saved === 'tr' || saved === 'en') lang = saved;
+  } catch (e) {}
+
+  function apply(l) {
+    lang = l;
+    document.documentElement.lang = l;
+    btn.textContent = l === 'en' ? 'TR' : 'EN';
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      el.textContent = l === 'tr' ? el.getAttribute('data-tr') : el.getAttribute('data-en');
+    });
+    document.querySelectorAll('.copy-btn').forEach(function (b) {
+      if (!b.classList.contains('copied')) {
+        b.textContent = l === 'tr' ? 'Kopyala' : 'Copy Prompt';
+      }
+    });
+    try { localStorage.setItem('promptsLang', l); } catch (e) {}
+  }
+
+  btn.addEventListener('click', function () { apply(lang === 'en' ? 'tr' : 'en'); });
+  apply(lang);
+
+  // Copy buttons
+  document.querySelectorAll('.copy-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var target = document.getElementById(b.getAttribute('data-copy'));
+      if (!target) return;
+      var text = target.textContent;
+      function done() {
+        b.classList.add('copied');
+        b.textContent = lang === 'tr' ? 'Kopyalandı' : 'Copied';
+        setTimeout(function () {
+          b.classList.remove('copied');
+          b.textContent = lang === 'tr' ? 'Kopyala' : 'Copy Prompt';
+        }, 1800);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () {});
+      }
+    });
+  });
+
+  // Simple lightbox for 8 reference stills
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lightboxImg');
+  document.querySelectorAll('.still-card img').forEach(function (im) {
+    im.addEventListener('click', function () {
+      lbImg.src = im.src;
+      lbImg.alt = im.alt;
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', function () { lb.classList.remove('open'); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') lb.classList.remove('open');
+  });
+})();
+</script>
+</body>
+</html>

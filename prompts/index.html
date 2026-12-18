@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Prompts &amp; Workflows — Eray Balat</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4" />
+<meta name="description" content="Step-by-step AI cinema workflows, reference stills, and exact prompts by film director Eray Balat (Citrine Studio)." />
+<meta property="og:title" content="Prompts &amp; Workflows — Eray Balat" />
+<meta property="og:description" content="Exact keyframes, cinematography rules, and video prompts used in Eray Balat's AI cinema breakdowns." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://eraybalat.com/prompts/" />
+<meta property="og:image" content="https://eraybalat.com/prompts/twilight-piano/media/og-twilight-piano.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@documenteray" />
+<meta name="twitter:title" content="Prompts &amp; Workflows — Eray Balat" />
+<meta name="twitter:description" content="Exact keyframes, cinematography rules, and video prompts used in Eray Balat's AI cinema breakdowns." />
+<meta name="twitter:image" content="https://eraybalat.com/prompts/twilight-piano/media/og-twilight-piano.jpg" />
+<meta name="theme-color" content="#081a33" />
+<link rel="canonical" href="https://eraybalat.com/prompts/" />
+<link rel="stylesheet" href="/fonts/fonts.css" />
+<style>
+  :root {
+    --b0: #081a33;
+    --b1: #0c2344;
+    --b2: #12305b;
+    --ink: #f3f6fb;
+    --ink2: #b9c8de;
+    --line: rgba(140, 186, 245, 0.2);
+    --acc: #4cc2ff;
+    --amber: #f6b665;
+    --serif: 'Instrument Serif', Georgia, serif;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; background: var(--b0); }
+  body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #07152a 0%, #0b2142 52%, #081931 100%);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 22px; }
+
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink2);
+  }
+  .brand strong { color: var(--ink); font-weight: 500; }
+  .brand:hover strong { color: var(--acc); }
+  .nav-right { display: flex; align-items: center; gap: 12px; }
+  .nav-link {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink2);
+    padding: 6px 10px;
+    border-radius: 6px;
+  }
+  .nav-link:hover { color: var(--ink); background: rgba(76, 194, 255, 0.12); }
+  .lang-btn {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    color: var(--ink);
+    background: var(--b2);
+    border: 1px solid var(--line);
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .lang-btn:hover { border-color: var(--acc); color: var(--acc); }
+
+  header { padding: 64px 0 42px; }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 14px;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(46px, 7vw, 76px);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    margin-bottom: 16px;
+  }
+  h1 em { font-style: italic; color: #ffdfb0; }
+  .lead {
+    color: var(--ink2);
+    max-width: 58ch;
+    font-size: 17px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 12px 0 72px;
+  }
+  .card {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: 28px;
+    align-items: center;
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+  .card:hover {
+    border-color: var(--acc);
+    transform: translateY(-2px);
+  }
+  .thumb {
+    width: 100%;
+    aspect-ratio: 21 / 9;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    background: #061224;
+  }
+  .card-meta {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 10px;
+  }
+  .card h2 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 38px;
+    line-height: 1.08;
+    margin-bottom: 10px;
+  }
+  .card p {
+    color: var(--ink2);
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .tag {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--ink);
+    background: var(--b2);
+    border: 1px solid var(--line);
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #07152a;
+    background: var(--amber);
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+  .card:hover .cta { background: #ffc77d; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0 48px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--ink2);
+  }
+  .socials { display: flex; flex-wrap: wrap; gap: 16px; }
+  .socials a:hover { color: var(--acc); }
+
+  @media (max-width: 780px) {
+    .card { grid-template-columns: 1fr; gap: 18px; }
+    header { padding: 44px 0 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="topbar" aria-label="Primary">
+    <a class="brand" href="/"><strong>Eray Balat</strong><span>/ Prompts</span></a>
+    <div class="nav-right">
+      <a class="nav-link" href="/" data-en="Portfolio" data-tr="Portfolyo">Portfolio</a>
+      <button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">TR</button>
+    </div>
+  </nav>
+
+  <header>
+    <div class="eyebrow" data-en="Prompt &amp; Workflow Archive" data-tr="Prompt &amp; Üretim Arşivi">Prompt &amp; Workflow Archive</div>
+    <h1><span data-en="Behind the" data-tr="Karelerin">Behind the</span> <em data-en="Frames" data-tr="Arkasındaki Sistem">Frames</em></h1>
+    <p class="lead" data-en="Exact reference stills, cinematography rules, and step-by-step prompts behind each short film and breakdown." data-tr="Her kısa film ve paylaşımın arkasındaki referans kareler, sinematografi kuralları ve birebir prompt akışları.">Exact reference stills, cinematography rules, and step-by-step prompts behind each short film and breakdown.</p>
+  </header>
+
+  <main class="grid">
+    <a class="card" href="/prompts/twilight-piano/">
+      <img class="thumb" src="/prompts/twilight-piano/media/poster.webp" alt="Twilight Piano — Tuz Gölü 21:9 anamorphic short film" width="1280" height="548" />
+      <div>
+        <div class="card-meta" data-en="Workflow #01 • Dec 2026 • 21:9" data-tr="Workflow #01 • Aralık 2026 • 21:9">Workflow #01 • Dec 2026 • 21:9</div>
+        <h2>Twilight Piano</h2>
+        <p data-en="One sculptural grand piano on Tuz Gölü at twilight. 8 locked keyframes, 7 cinematography rules, 180-degree continuity, and a single unified 24s Meta Muse Video 2 generation on fal." data-tr="Alacakaranlıkta Tuz Gölü üzerinde tek bir piyano. 8 kilitli referans kare, 7 sinematografi kuralı, 180° aks sürekliliği ve fal üzerinde 24 sn Meta Muse Video 2 akışı.">One sculptural grand piano on Tuz Gölü at twilight. 8 locked keyframes, 7 cinematography rules, 180-degree continuity, and a single unified 24s Meta Muse Video 2 generation on fal.</p>
+        <div class="tags">
+          <span class="tag">Meta Muse Video 2</span>
+          <span class="tag">Nano Banana 3</span>
+          <span class="tag">fal</span>
+          <span class="tag">21:9</span>
+        </div>
+        <span class="cta" data-en="Open Workflow &amp; Prompts →" data-tr="Workflow &amp; Promptları Aç →">Open Workflow &amp; Prompts →</span>
+      </div>
+    </a>
+  </main>
+
+  <footer>
+    <span>© 2026 Eray Balat — Citrine Studio</span>
+    <div class="socials">
+      <a href="https://www.instagram.com/documenteray/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://x.com/documenteray" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.linkedin.com/in/eraybalat/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="/">eraybalat.com</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('langToggle');
+  var lang = 'en';
+  try {
+    var saved = localStorage.getItem('promptsLang');
+    if (saved === 'tr' || saved === 'en') lang = saved;
+  } catch (e) {}
+  function apply(l) {
+    lang = l;
+    document.documentElement.lang = l;
+    btn.textContent = l === 'en' ? 'TR' : 'EN';
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      el.textContent = l === 'tr' ? el.getAttribute('data-tr') : el.getAttribute('data-en');
+    });
+    try { localStorage.setItem('promptsLang', l); } catch (e) {}
+  }
+  btn.addEventListener('click', function () { apply(lang === 'en' ? 'tr' : 'en'); });
+  apply(lang);
+})();
+</script>
+</body>
+</html>
