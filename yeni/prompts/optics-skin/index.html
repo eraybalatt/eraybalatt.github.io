@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="robots" content="noindex, nofollow, noarchive" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Optics &amp; Skin — 9:16 Workflow &amp; Prompts | Eray Balat</title>
+<link rel="icon" type="image/svg+xml" href="/yeni/favicon.svg?v=4" />
+<link rel="apple-touch-icon" sizes="180x180" href="/yeni/apple-touch-icon.png?v=4" />
+<meta name="description" content="Three faces made from text on fal: the exact Meta Muse Video 2 and Nano Banana 3 prompts behind Optics &amp; Skin (Surface, Mercury, Projection), with the workflow." />
+<meta property="og:title" content="Optics &amp; Skin — 9:16 Workflow &amp; Prompts | Eray Balat" />
+<meta property="og:description" content="Three faces, and the exact Meta Muse Video 2 prompts on fal behind Optics &amp; Skin." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://eraybalat.com/yeni/prompts/optics-skin/" />
+<meta property="og:image" content="https://eraybalat.com/prompts/optics-skin/media/og-optics-skin.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@documenteray" />
+<meta name="twitter:creator" content="@documenteray" />
+<meta name="twitter:title" content="Optics &amp; Skin — 9:16 Workflow &amp; Prompts | Eray Balat" />
+<meta name="twitter:description" content="The exact Meta Muse Video 2 and Nano Banana 3 prompts behind Optics &amp; Skin." />
+<meta name="twitter:image" content="https://eraybalat.com/prompts/optics-skin/media/og-optics-skin.jpg" />
+<meta name="theme-color" content="#081a33" />
+<link rel="stylesheet" href="/fonts/fonts.css" />
+<style>
+  :root {
+    --b0: #081a33;
+    --b1: #0c2344;
+    --b2: #12305b;
+    --b3: #183d70;
+    --ink: #f4f7fc;
+    --ink2: #b9c9e0;
+    --line: rgba(145, 190, 248, 0.2);
+    --acc: #4cc2ff;
+    --amber: #f6b665;
+    --serif: 'Instrument Serif', Georgia, serif;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; background: var(--b0); }
+  body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #07152a 0%, #0b2142 42%, #081931 100%);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.68;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 22px; }
+
+  /* Language visibility helper (preserves inline <code> tags cleanly!) */
+  html[lang="en"] [data-lang="tr"] { display: none !important; }
+  html[lang="tr"] [data-lang="en"] { display: none !important; }
+
+  /* Top nav */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .crumb {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink2);
+  }
+  .crumb a:hover { color: var(--acc); }
+  .crumb strong { color: var(--ink); font-weight: 500; }
+  .nav-right { display: flex; align-items: center; gap: 10px; }
+
+  /* Segmented EN | TR switcher */
+  .lang-switch {
+    display: inline-flex;
+    align-items: center;
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px;
+    gap: 2px;
+  }
+  .lang-opt {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    color: var(--ink2);
+    background: transparent;
+    border: none;
+    padding: 5px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .lang-opt:hover { color: var(--ink); }
+  .lang-opt.active {
+    background: var(--amber);
+    color: #07152a;
+  }
+
+  /* Hero */
+  header { padding: 54px 0 36px; }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(48px, 7.5vw, 82px);
+    line-height: 1.0;
+    letter-spacing: -0.015em;
+    margin-bottom: 16px;
+  }
+  h1 em { font-style: italic; color: #ffdfb0; }
+  .lead {
+    color: var(--ink2);
+    font-size: 17px;
+    max-width: 62ch;
+    margin-bottom: 30px;
+  }
+
+  /* Video showcase */
+  .player-shell {
+    background: #040d1b;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 24px;
+  }
+  .player-shell video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 21 / 9;
+    display: block;
+    background: #040d1b;
+  }
+  .specs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .spec {
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .spec dt {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink2);
+    margin-bottom: 4px;
+  }
+  .spec dd {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  /* Sections */
+  section {
+    padding: 54px 0 0;
+    margin-top: 54px;
+    border-top: 1px solid var(--line);
+  }
+  .sec-num {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 8px;
+  }
+  h2 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(32px, 4.5vw, 44px);
+    line-height: 1.08;
+    margin-bottom: 14px;
+  }
+  .sec-intro {
+    color: var(--ink2);
+    max-width: 66ch;
+    margin-bottom: 26px;
+  }
+
+  /* Principles list */
+  .rules-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  .rule-card {
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px 20px;
+  }
+  .rule-card h3 {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--acc);
+    margin-bottom: 6px;
+  }
+  .rule-card p { font-size: 14px; color: var(--ink2); }
+
+  /* 8 Reference Stills Gallery */
+  .stills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .still-card {
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .still-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 21 / 9;
+    object-fit: cover;
+    display: block;
+    cursor: zoom-in;
+    background: #051123;
+  }
+  .still-meta {
+    padding: 12px 14px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .still-id {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--amber);
+    flex-shrink: 0;
+  }
+  .still-desc {
+    font-size: 13px;
+    color: var(--ink2);
+    text-align: right;
+  }
+
+  /* Step by step */
+  .steps { display: grid; gap: 16px; }
+  .step {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    gap: 18px;
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .step-idx {
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 500;
+    color: #07152a;
+    background: var(--amber);
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .step h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .step p { font-size: 15px; color: var(--ink2); }
+  .code-inline {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--acc);
+    background: var(--b2);
+    padding: 2px 6px;
+    border-radius: 5px;
+  }
+
+  /* Prompt blocks with Copy button */
+  .prompt-stack { display: grid; gap: 18px; }
+  .prompt-box {
+    background: #061326;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .prompt-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--b1);
+    border-bottom: 1px solid var(--line);
+  }
+  .prompt-title {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--amber);
+  }
+  .copy-btn {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink);
+    background: var(--b2);
+    border: 1px solid var(--line);
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .copy-btn:hover { border-color: var(--acc); color: var(--acc); }
+  .copy-btn.copied {
+    background: var(--amber);
+    color: #07152a;
+    border-color: var(--amber);
+  }
+  .prompt-body {
+    padding: 18px;
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 1.72;
+    color: #e6eefb;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  /* CTA Banner */
+  .cta-banner {
+    margin-top: 60px;
+    background: var(--b1);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .cta-banner h2 { font-size: 34px; margin-bottom: 6px; }
+  .cta-banner p { color: var(--ink2); max-width: 52ch; font-size: 15px; }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: var(--amber);
+    color: #07152a;
+    padding: 12px 20px;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+  .btn-primary:hover { background: #ffc77d; }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 10, 20, 0.94);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 100;
+    cursor: zoom-out;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img {
+    max-width: 96vw;
+    max-height: 88vh;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+  }
+
+  footer {
+    margin-top: 56px;
+    border-top: 1px solid var(--line);
+    padding: 26px 0 48px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--ink2);
+  }
+  .socials { display: flex; flex-wrap: wrap; gap: 16px; }
+  .socials a:hover { color: var(--acc); }
+
+  @media (max-width: 780px) {
+    .specs { grid-template-columns: repeat(2, 1fr); }
+    .rules-grid, .stills-grid { grid-template-columns: 1fr; }
+    .step { grid-template-columns: 1fr; gap: 12px; }
+    header { padding: 36px 0 24px; }
+  }
+</style>
+<style>
+  .player-shell.portrait{max-width:400px;margin-left:auto;margin-right:auto}
+  .player-shell.portrait video{aspect-ratio:9/16;width:100%;height:auto}
+  .stills-grid.portrait{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stills-grid.portrait img{aspect-ratio:9/16;object-fit:cover;width:100%;height:auto}
+  @media (max-width:640px){.stills-grid.portrait{grid-template-columns:1fr 1fr}}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 6px}
+  .hero-actions a{font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:11px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.28);color:inherit;text-decoration:none}
+  .hero-actions a.primary{background:#4ec4ec;color:#06142a;border-color:#4ec4ec;font-weight:700}
+  .legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin:18px 0 4px;font-size:13px}
+  .legend span{display:inline-flex;align-items:center;gap:8px}
+  .legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+  mark{color:inherit;border-radius:3px;padding:0 2px}
+  .k-p{background:rgba(233,200,150,.22);box-shadow:inset 0 -2px 0 #e9c896}
+  .k-t{background:rgba(78,196,236,.22);box-shadow:inset 0 -2px 0 #4ec4ec}
+  .k-l{background:rgba(110,150,255,.24);box-shadow:inset 0 -2px 0 #6e96ff}
+  .k-a{background:rgba(150,214,170,.20);box-shadow:inset 0 -2px 0 #96d6aa}
+  .i-p{background:#e9c896}.i-t{background:#4ec4ec}.i-l{background:#6e96ff}.i-a{background:#96d6aa}
+  .rule-card.c-p h3{color:#e9c896 !important}.rule-card.c-t h3{color:#4ec4ec !important}.rule-card.c-l h3{color:#8fb0ff !important}.rule-card.c-a h3{color:#96d6aa !important}
+  .face{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:start;padding:36px 0;border-top:1px solid rgba(255,255,255,.1)}
+  .face:first-of-type{border-top:0}
+  .face video{width:100%;aspect-ratio:9/16;border-radius:14px;display:block;background:#000}
+  .face-num{font-size:13px;letter-spacing:.18em;color:#4ec4ec;text-transform:uppercase;margin-bottom:6px}
+  .face h3{font-size:34px;margin:0 0 10px;font-weight:400}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+  .chips span{font-size:12px;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.08)}
+  .face .prompt-box{margin-top:14px}
+  @media (max-width:820px){.face{grid-template-columns:1fr}.face video{max-width:320px}}
+  #credits a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="topbar" aria-label="Breadcrumb">
+    <div class="crumb">
+      <a href="/yeni/">Eray Balat</a>
+      <span>/</span>
+      <a href="/yeni/prompts/" data-en="Prompts" data-tr="Promptlar">Prompts</a>
+      <span>/</span>
+      <strong>Optics &amp; Skin</strong>
+    </div>
+    <div class="nav-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-opt" type="button" data-set-lang="en">EN</button>
+        <button class="lang-opt" type="button" data-set-lang="tr">TR</button>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div class="eyebrow" data-en="Workflow #02 • 9:16 • Text to Video" data-tr="Workflow #02 • 9:16 • Yazıdan Videoya">Workflow #02 • 9:16 • Text to Video</div>
+    <h1>Optics <em>&amp; Skin</em></h1>
+    <p class="lead" data-en="Three faces. Two of them are pure text to video with zero input image; the third started from a single Nano Banana 3 frame. Every prompt below is the exact text sent to Meta Muse Video 2 on fal, colour-coded so you can see which part does what." data-tr="Üç yüz. İkisi hiç girdi görseli olmadan doğrudan yazıdan video, üçüncüsü tek bir Nano Banana 3 karesinden başladı. Aşağıdaki her prompt fal üzerinde Meta Muse Video 2'ye gönderilen birebir metin; hangi parçanın ne işe yaradığı renkle işaretli.">Three faces. Two of them are pure text to video with zero input image; the third started from a single Nano Banana 3 frame. Every prompt below is the exact text sent to Meta Muse Video 2 on fal, colour-coded so you can see which part does what.</p>
+    <div class="hero-actions">
+      <a class="primary" href="#faces" data-en="Get the prompts ↓" data-tr="Promptlara git ↓">Get the prompts ↓</a>
+      <a href="#logic" data-en="How it works" data-tr="Nasıl çalışıyor">How it works</a>
+    </div>
+    <div class="player-shell portrait">
+      <video controls playsinline preload="metadata" poster="/prompts/optics-skin/media/poster.webp">
+        <source src="/prompts/optics-skin/media/optics-skin-web.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <dl class="specs">
+      <div class="spec"><dt data-en="Platform" data-tr="Platform">Platform</dt><dd>fal.ai</dd></div>
+      <div class="spec"><dt>I &amp; III</dt><dd>Muse Video 2 text-to-video</dd></div>
+      <div class="spec"><dt>II</dt><dd>Nano Banana 3 → Muse Video 2</dd></div>
+      <div class="spec"><dt data-en="Generation" data-tr="Üretim">Generation</dt><dd data-en="9:16 • 720p • 24s" data-tr="9:16 • 720p • 24 sn">9:16 • 720p • 24s</dd></div>
+    </dl>
+  </header>
+
+  <main>
+    <section id="logic">
+      <div class="sec-num" data-en="01 / The Prompt Anatomy" data-tr="01 / Promptun Anatomisi">01 / The Prompt Anatomy</div>
+      <h2 data-en="Four Parts, Always in This Order" data-tr="Dört Parça, Hep Bu Sırayla">Four Parts, Always in This Order</h2>
+      <p class="sec-intro" data-en="Text to video usually breaks on faces: plastic skin, drifting identity, effects that float on top of the image. All three prompts are built from the same four parts. The colours match the highlights inside every prompt." data-tr="Yazıdan video genelde yüzde kırılır: plastik ten, kayan kimlik, görüntünün üstünde yüzen efektler. Üç prompt da aynı dört parçadan kurulu. Renkler her promptun içindeki işaretlerle aynı.">Text to video usually breaks on faces: plastic skin, drifting identity, effects that float on top of the image. All three prompts are built from the same four parts. The colours match the highlights inside every prompt.</p>
+      <div class="rules-grid">
+        <div class="rule-card c-p"><h3 data-en="1. The Person, Before Anything Else" data-tr="1. Önce Kişi">1. The Person, Before Anything Else</h3><p data-en="Age, skin, freckles, pores, eye colour and hair are fixed before any light or graphic appears. The effect is added to someone who already exists in the text." data-tr="Yaş, ten, çil, gözenek, göz rengi ve saç; ışık ya da grafik gelmeden önce sabitlenir. Efekt, metinde zaten var olan birine eklenir.">Age, skin, freckles, pores, eye colour and hair are fixed before any light or graphic appears. The effect is added to someone who already exists in the text.</p></div>
+        <div class="rule-card c-t"><h3 data-en="2. Three Timed Shots in 24 Seconds" data-tr="2. 24 Saniyede Üç Zamanlı Plan">2. Three Timed Shots in 24 Seconds</h3><p data-en="Shot 1 / Shot 2 / Shot 3 with exact seconds gives a beginning, a change and a settle. The change always lives in the middle shot." data-tr="Saniyesi yazılmış Shot 1 / Shot 2 / Shot 3 bir başlangıç, bir değişim ve bir duruş verir. Değişim hep ortadaki planda olur.">Shot 1 / Shot 2 / Shot 3 with exact seconds gives a beginning, a change and a settle. The change always lives in the middle shot.</p></div>
+        <div class="rule-card c-l"><h3 data-en="3. The Light Does the Effect" data-tr="3. Efekti Işık Yapar">3. The Light Does the Effect</h3><p data-en="The scan line, the projector and the mercury drop are physical: they touch skin, wrap around hair fibres and cast shadows, while the real pores stay visible underneath." data-tr="Tarama çizgisi, projektör ve cıva damlası fiziksel: tene değer, saç tellerine sarılır, gölge düşürür; alttaki gerçek gözenekler görünür kalır.">The scan line, the projector and the mercury drop are physical: they touch skin, wrap around hair fibres and cast shadows, while the real pores stay visible underneath.</p></div>
+        <div class="rule-card c-a"><h3 data-en="4. Sound Is Written, Speech Is Off" data-tr="4. Ses Yazılır, Konuşma Kapalı">4. Sound Is Written, Speech Is Off</h3><p data-en="Every video prompt ends with an audio line: a hum, a lens click, hair on skin, room tone, zero speech. Muse Video 2 generates the sound with the picture." data-tr="Her video promptu bir ses satırıyla biter: uğultu, lens tıkı, tende saç, oda sesi, sıfır konuşma. Muse Video 2 sesi görüntüyle birlikte üretir.">Every video prompt ends with an audio line: a hum, a lens click, hair on skin, room tone, zero speech. Muse Video 2 generates the sound with the picture.</p></div>
+      </div>
+    </section>
+
+    <section id="faces">
+      <div class="sec-num" data-en="02 / The Three Faces" data-tr="02 / Üç Yüz">02 / The Three Faces</div>
+      <h2 data-en="Each Face, Its Exact Prompt" data-tr="Her Yüz, Birebir Promptu">Each Face, Its Exact Prompt</h2>
+      <p class="sec-intro" data-en="Copy any prompt straight into fal. The highlights are only on this page; the copied text is clean." data-tr="Her promptu doğrudan fal'a kopyalayabilirsin. Renkler sadece bu sayfada; kopyalanan metin temiz.">Copy any prompt straight into fal. The highlights are only on this page; the copied text is clean.</p>
+      <div class="legend"><span><i class="i-p"></i><b data-en="Person" data-tr="Kişi">Person</b></span><span><i class="i-t"></i><b data-en="Shot timing" data-tr="Plan zamanlaması">Shot timing</b></span><span><i class="i-l"></i><b data-en="Light / effect" data-tr="Işık / efekt">Light / effect</b></span><span><i class="i-a"></i><b data-en="Sound" data-tr="Ses">Sound</b></span></div>
+
+      <article class="face" id="face-i">
+        <video src="/prompts/optics-skin/media/loop1.mp4" autoplay muted loop playsinline preload="metadata" poster="/prompts/optics-skin/media/img1.webp"></video>
+        <div><div class="face-num">I</div><h3>Surface</h3><p data-en="A shader mesh becomes real skin under one scan line. Pure text, no input image." data-tr="Tek bir tarama çizgisiyle shader ağı gerçek tene dönüşüyor. Sadece yazı, girdi görseli yok.">A shader mesh becomes real skin under one scan line. Pure text, no input image.</p><div class="chips"><span>meta/muse-video-2/text-to-video</span><span>9:16</span><span>720p</span><span>24s</span></div><div class="prompt-box"><div class="prompt-head"><span class="prompt-title" data-en="Prompt — I Surface" data-tr="Prompt — I Surface">Prompt — I Surface</span><button class="copy-btn" type="button" data-copy="p-1">Copy Prompt</button></div><pre class="prompt-body" id="p-1"><mark class="k-t">Shot 1 (0-8s):</mark> Extreme 100mm macro portrait against a pitch-black void beginning purely as a procedural GLSL tangent-normal shader visualization—glowing electric cyan, amber, and magenta mathematical hair-strand curves and fine skin-pore contour lines pulsing over a matte dark-grey sculpted female head in slow breathing motion. <mark class="k-t">Shot 2 (8-16s):</mark> <mark class="k-l">A razor-thin horizontal glowing cyan optical scan line sweeps smoothly downward from her forehead to her collarbone</mark>; above the scan line the glowing shader mesh transforms seamlessly in real time into <mark class="k-p">an unretouched 21-year-old Dutch woman's real pale freckled skin with visible micro-pores, delicate blonde peach-fuzz along her jaw, pale ice-blue irises catching studio light</mark>, and sleek platinum-white hair hand-painted with crisp cobalt-blue geometric porcelain motifs. <mark class="k-t">Shot 3 (16-24s):</mark> Once the scan line clears the bottom of frame, the 100mm macro lens holds intimately on her completely real, living face and painted glossy hair under cool northern raking light as she blinks slowly once, exhales softly, and holds quiet eye contact. <mark class="k-a">Audio: opens with crisp minimal digital synthesizer hum and subtle resonant scan-line tone that dissolves seamlessly at 14 seconds into pure intimate studio silence, soft breath, and delicate hair rustle, zero speech.</mark></pre></div></div>
+      </article>
+      <article class="face" id="face-ii">
+        <video src="/prompts/optics-skin/media/loop2.mp4" autoplay muted loop playsinline preload="metadata" poster="/prompts/optics-skin/media/img2.webp"></video>
+        <div><div class="face-num">II</div><h3>Mercury</h3><p data-en="Wet black hair with chrome beads is hard to hold in pure text, so the face was locked as a still first, then animated." data-tr="Krom boncuklu ıslak siyah saçı sadece yazıyla tutmak zor; yüz önce kare olarak kilitlendi, sonra hareketlendi.">Wet black hair with chrome beads is hard to hold in pure text, so the face was locked as a still first, then animated.</p><div class="chips"><span>google/nano-banana-3 • 9:16 • 2K</span><span>meta/muse-video-2/reference-to-video</span><span>720p</span><span>24s</span></div><div class="prompt-box"><div class="prompt-head"><span class="prompt-title" data-en="Step 1 — Frame (Nano Banana 3)" data-tr="Adım 1 — Kare (Nano Banana 3)">Step 1 — Frame (Nano Banana 3)</span><button class="copy-btn" type="button" data-copy="p-2f">Copy Prompt</button></div><pre class="prompt-body" id="p-2f">Extreme 100mm macro editorial beauty portrait of <mark class="k-p">a 23-year-old Dutch woman with damp unretouched pale porcelain skin, microscopic water droplets clinging to her cheekbone pores and individual lower eyelashes, soft natural amber freckles across her nose, and cool grey-blue eyes looking steadily into the lens</mark>. Her sculptural wet jet-black hair is combed in glossy liquid finger-waves across her temple and cheekbone, laced with suspended metallic liquid-mercury chrome micro-beads and thin iridescent oil-slick cyan-violet reflections painted along the wet hair clusters. <mark class="k-l">Hard raking cool-cyan side light balanced with a warm subtle amber specular rim</mark> illuminating natural skin subsurface scattering and metallic liquid highlights, deep obsidian matte studio background, authentic raw macro photography.</pre></div><div class="prompt-box"><div class="prompt-head"><span class="prompt-title" data-en="Step 2 — Video (reference-to-video)" data-tr="Adım 2 — Video (reference-to-video)">Step 2 — Video (reference-to-video)</span><button class="copy-btn" type="button" data-copy="p-2v">Copy Prompt</button></div><pre class="prompt-body" id="p-2v">Hypnotic 100mm macro cinema art study of the 23-year-old Dutch woman from the reference image against a deep obsidian matte studio backdrop, <mark class="k-p">preserving completely unretouched damp translucent pale skin, microscopic pores, soft nose freckles</mark>, and wet glossy jet-black finger-wave hair laced with suspended metallic liquid-mercury chrome micro-beads and iridescent cyan-violet sheen. <mark class="k-t">Shot 1 (0-10s):</mark> Locked ultra-tight macro close-up on her left eye, cheekbone pores, and wet sculptural hair waves; <mark class="k-l">hard raking cool-cyan side light slowly sweeps across her face while a single microscopic water droplet gathers near her upper cheekbone and rolls slowly downward over real skin pores</mark>, catching crisp specular highlights alongside the shimmering chrome micro-beads embedded in her wet hair curls. <mark class="k-t">Shot 2 (10-17s):</mark> Slow macro focus pull from the glossy wet hair waves studded with silver mercury droplets over her temple directly into the wet lower eyelashes and pale grey-blue iris as she tilts her chin slightly by a few degrees, igniting iridescent oil-slick cyan and warm amber glints across the damp locks. <mark class="k-t">Shot 3 (17-24s):</mark> Gradual macro drift back by a few centimeters as she breathes softly, her damp lips part slightly with natural moisture gloss, and her calm hypnotic gaze locks onto the camera. <mark class="k-a">Audio: intimate minimal tactile cinema soundscape—subtly resonant low sub-bass hum, ultra-delicate crystalline water-droplet micro-foley, soft damp studio hush, zero speech.</mark></pre></div></div>
+      </article>
+      <article class="face" id="face-iii">
+        <video src="/prompts/optics-skin/media/loop3.mp4" autoplay muted loop playsinline preload="metadata" poster="/prompts/optics-skin/media/img3.webp"></video>
+        <div><div class="face-num">III</div><h3>Projection</h3><p data-en="A projector writes code across every hair fibre, then the code turns into Delft-blue flowers. Pure text, no input image." data-tr="Projektör her saç teline kod yazıyor, sonra kod Delft mavisi çiçeklere dönüşüyor. Sadece yazı, girdi görseli yok.">A projector writes code across every hair fibre, then the code turns into Delft-blue flowers. Pure text, no input image.</p><div class="chips"><span>meta/muse-video-2/text-to-video</span><span>9:16</span><span>720p</span><span>24s</span></div><div class="prompt-box"><div class="prompt-head"><span class="prompt-title" data-en="Prompt — III Projection" data-tr="Prompt — III Projection">Prompt — III Projection</span><button class="copy-btn" type="button" data-copy="p-3">Copy Prompt</button></div><pre class="prompt-body" id="p-3"><mark class="k-t">Shot 1 (0-9s):</mark> Intimate 100mm macro editorial shot in a darkened art studio of <mark class="k-p">a motionless 22-year-old Dutch woman with natural unretouched fair skin, scattered warm freckles across her nose bridge, visible pores</mark>, and ultra-sleek glass-straight platinum-blonde hair falling beside her cheek. From off-camera left, an optical studio projector beams a razor-sharp animated procedural GLSL graphic—luminous cobalt-blue geometric lattice lines, rippling Voronoi caustics, and crisp magenta-white barcode bands—directly onto her straight platinum hair strands and part of her temple. <mark class="k-t">Shot 2 (9-17s):</mark> She slowly turns her head fifteen degrees toward the projector beam; as her glossy hair curtain shifts and individual strands part over her bare shoulder, <mark class="k-l">the projected cobalt-and-magenta geometric code fractures physically across every individual hair fiber, wrapping around curves and casting crisp real shadows onto her neck and collarbone</mark> while her real skin pores remain sharply illuminated in the beam. <mark class="k-t">Shot 3 (17-24s):</mark> She settles back into serene stillness as the projected procedural graphic morphs smoothly into delicate Delft-blue botanical filigree aligned seamlessly across her motionless hair. <mark class="k-a">Audio: faint authentic overhead projector fan hum, soft mechanical lens click, intimate dry rustle of sleek hair brushing bare skin, quiet darkened room tone, zero speech.</mark></pre></div></div>
+      </article>
+    </section>
+
+    <section id="steps">
+      <div class="sec-num" data-en="03 / From 72 Seconds to a 15-Second Reel" data-tr="03 / 72 Saniyeden 15 Saniyelik Reel'e">03 / From 72 Seconds to a 15-Second Reel</div>
+      <h2 data-en="The Edit Is Where It Becomes a Film" data-tr="Film Kurguda Oluyor">The Edit Is Where It Becomes a Film</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-idx">01</div>
+          <div>
+            <h3 data-en="Treat Every 24s as Raw Footage" data-tr="Her 24 Saniyeyi Ham Çekim Say">Treat Every 24s as Raw Footage</h3>
+            <p data-lang="en">Three generations give 72 seconds. Only the strongest four or five seconds of each survive. Look for the moment the effect touches skin; that is the shot.</p>
+            <p data-lang="tr">Üç üretim 72 saniye eder. Her birinden sadece en güçlü dört beş saniye kalır. Efektin tene değdiği anı ara; plan o.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-idx">02</div>
+          <div>
+            <h3 data-en="Open on the Strongest Frame" data-tr="En Güçlü Kareyle Aç">Open on the Strongest Frame</h3>
+            <p data-lang="en">The reel opens on the Delft flowers, not on the first second of any generation. The first frame decides whether people stop scrolling.</p>
+            <p data-lang="tr">Reel, herhangi bir üretimin ilk saniyesiyle değil, Delft çiçekleriyle açılıyor. İnsanın kaydırmayı bırakıp bırakmayacağına ilk kare karar veriyor.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-idx">03</div>
+          <div>
+            <h3 data-en="Keep the Native Sound, Add Little" data-tr="Doğal Sesi Koru, Az Ekle">Keep the Native Sound, Add Little</h3>
+            <p data-lang="en">Each shot keeps the audio Muse Video 2 generated with it. Only a soft swell, a whoosh, a drop and a low hit are added on the cuts, then the mix is mastered to -14 LUFS.</p>
+            <p data-lang="tr">Her plan Muse Video 2'nin onunla ürettiği sesi korur. Kesmelere sadece yumuşak bir yükselme, bir whoosh, bir damla ve alçak bir vuruş eklenir; miks -14 LUFS'a getirilir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="credits">
+      <div class="sec-num" data-en="04 / Inspiration &amp; Thanks" data-tr="04 / İlham &amp; Teşekkür">04 / Inspiration &amp; Thanks</div>
+      <h2 data-en="People Behind the Idea" data-tr="Fikrin Arkasındakiler">People Behind the Idea</h2>
+      <div class="rules-grid">
+        <div class="rule-card">
+          <h3>Gökay Aydoğan</h3>
+          <p data-lang="en">His shader studies started this series. Head of Creative Engineering at fal. <a href="https://x.com/gokayfem" target="_blank" rel="noopener noreferrer">X @gokayfem</a> · <a href="https://github.com/gokayfem" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.generativemedia.blog/about" target="_blank" rel="noopener noreferrer">generativemedia.blog</a></p>
+          <p data-lang="tr">Bu serinin çıkış noktası onun shader çalışmaları. fal'da Head of Creative Engineering. <a href="https://x.com/gokayfem" target="_blank" rel="noopener noreferrer">X @gokayfem</a> · <a href="https://github.com/gokayfem" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.generativemedia.blog/about" target="_blank" rel="noopener noreferrer">generativemedia.blog</a></p>
+        </div>
+        <div class="rule-card">
+          <h3>Deniz Akkabak</h3>
+          <p data-lang="en">AI artist whose comment-to-workflow reels shaped how this breakdown is shared. <a href="https://www.instagram.com/deniz.akkabak/" target="_blank" rel="noopener noreferrer">Instagram @deniz.akkabak</a> · <a href="https://lootprompt.com/" target="_blank" rel="noopener noreferrer">lootprompt.com</a></p>
+          <p data-lang="tr">Yorumla workflow paylaşma kalıbı bu sayfanın paylaşılma biçimine yön veren AI sanatçısı. <a href="https://www.instagram.com/deniz.akkabak/" target="_blank" rel="noopener noreferrer">Instagram @deniz.akkabak</a> · <a href="https://lootprompt.com/" target="_blank" rel="noopener noreferrer">lootprompt.com</a></p>
+        </div>
+      </div>
+      <p style="margin-top:28px"><span data-lang="en">Also on X: </span><span data-lang="tr">X'te de: </span><a href="https://x.com/documenteray/status/2134381910767865943" target="_blank" rel="noopener noreferrer">x.com/documenteray — none of them have a name</a></p>
+    </section>
+
+    <div class="cta-banner">
+      <div>
+        <h2 data-en="Building a commercial or brand film?" data-tr="Markan için hibrit film mi planlıyorsun?">Building a commercial or brand film?</h2>
+        <p data-en="I direct hybrid live-action, 3D, and AI films for brands across Europe, the US, and Türkiye at Citrine Studio." data-tr="Citrine Studio bünyesinde Türkiye, Avrupa ve ABD'deki markalar için hibrit gerçek çekim + 3D + AI filmler yönetiyorum.">I direct hybrid live-action, 3D, and AI films for brands across Europe, the US, and Türkiye at Citrine Studio.</p>
+      </div>
+      <a class="btn-primary" href="/yeni/#contact" data-en="View Portfolio &amp; Contact →" data-tr="Portfolyo &amp; İletişim →">View Portfolio &amp; Contact →</a>
+    </div>
+  </main>
+
+  <footer>
+    <span>© 2026 Eray Balat — Citrine Studio</span>
+    <div class="socials">
+      <a href="/yeni/prompts/" data-en="All Prompts" data-tr="Tüm Promptlar">All Prompts</a>
+      <a href="https://www.instagram.com/documenteray/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://x.com/documenteray" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.linkedin.com/in/eraybalat/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </footer>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Full frame preview">
+  <img id="lightboxImg" src="" alt="" />
+</div>
+
+<script>
+(function () {
+  var btns = document.querySelectorAll('[data-set-lang]');
+  var lang = 'en';
+  try {
+    var qp = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
+    var saved = localStorage.getItem('promptsLang');
+    if (qp === 'tr' || qp === 'en') lang = qp;
+    else if (saved === 'tr' || saved === 'en') lang = saved;
+  } catch (e) {}
+
+  function apply(l) {
+    lang = l;
+    document.documentElement.lang = l;
+    document.title = l === 'tr'
+      ? 'Optics & Skin — 9:16 Workflow & Promptlar | Eray Balat'
+      : 'Optics & Skin — 9:16 Workflow & Prompts | Eray Balat';
+    btns.forEach(function (b) {
+      var active = b.getAttribute('data-set-lang') === l;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      el.textContent = l === 'tr' ? el.getAttribute('data-tr') : el.getAttribute('data-en');
+    });
+    document.querySelectorAll('.copy-btn').forEach(function (b) {
+      if (!b.classList.contains('copied')) {
+        b.textContent = l === 'tr' ? 'Kopyala' : 'Copy Prompt';
+      }
+    });
+    try { localStorage.setItem('promptsLang', l); } catch (e) {}
+  }
+
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-set-lang')); });
+  });
+  apply(lang);
+
+  // Copy buttons
+  document.querySelectorAll('.copy-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var target = document.getElementById(b.getAttribute('data-copy'));
+      if (!target) return;
+      var text = target.textContent;
+      function done() {
+        b.classList.add('copied');
+        b.textContent = lang === 'tr' ? 'Kopyalandı' : 'Copied';
+        setTimeout(function () {
+          b.classList.remove('copied');
+          b.textContent = lang === 'tr' ? 'Kopyala' : 'Copy Prompt';
+        }, 1800);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () {});
+      }
+    });
+  });
+
+  // Simple lightbox for 8 reference stills
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lightboxImg');
+  document.querySelectorAll('.still-card img').forEach(function (im) {
+    im.addEventListener('click', function () {
+      lbImg.src = im.src;
+      lbImg.alt = im.alt;
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', function () { lb.classList.remove('open'); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') lb.classList.remove('open');
+  });
+})();
+</script>
+</body>
+</html>

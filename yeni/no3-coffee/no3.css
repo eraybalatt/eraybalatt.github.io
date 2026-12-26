@@ -1,0 +1,96 @@
+/* No.3 Coffee: cekilen oda, ustune kurulan dunya. case.css'ten sonra yuklenir */
+.n3 figure{margin:0}.n3 img{display:block;width:100%;height:auto}
+.n3 .cift{position:relative;--p:0}
+.n3 .s{position:relative;overflow:hidden;background:#0b0a08}
+.n3 .s figure{position:absolute;inset:0}.n3 .s img{width:100%;height:100%;object-fit:cover}
+.n3 .s figcaption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.n3 .s .k{opacity:var(--p)}
+.n3 .s canvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .5s}.n3 .gl .s canvas{opacity:1}
+.n3 h2{margin:0}.n3 .not{margin:0;color:var(--tx2);max-width:24em;text-wrap:pretty}
+
+/* cekilen ... kurulan: iki kelime, arada bir cizgi, ustunde lamba isigi */
+.n3 .an{display:grid;grid-template-columns:auto minmax(60px,1fr) auto;align-items:center;gap:14px;font-size:16px;line-height:1;color:var(--ink)}
+.n3 .an span{cursor:pointer;padding:15px 0;transition:opacity .3s}.n3 .an span:first-child{opacity:calc(1 - .34*var(--p))}.n3 .an span:last-child{opacity:calc(.66 + .34*var(--p))}
+.n3 .an input{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:linear-gradient(var(--ink),var(--ink)) 50%/100% 1px no-repeat;cursor:ew-resize;touch-action:pan-y;border-radius:3px}
+.n3 .an input::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:var(--gold);border:0}
+.n3 .an input::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--gold);border:0}
+.n3 .an input::-moz-range-track{background:none}
+
+/* oda: tum ekran, kaydirdikca ayi cama gelir */
+.n3 .oda{padding-top:0;margin:0 calc(50% - 50vw)}
+.n3 .oda .cift{height:250vh;height:250svh}
+.n3 .oda .sah{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate}
+.n3 .oda .s{position:absolute;inset:0;touch-action:pan-y}
+.n3 .oda .s img{object-position:33% 42%;border-radius:0!important}
+.n3 .oda .sah::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#0b0a08,rgba(11,10,8,.42) 10%,transparent 24%),linear-gradient(to top,#0b0a08,transparent 15%),radial-gradient(78% 92% at 100% 100%,rgba(12,9,7,.95) 24%,rgba(20,9,5,.8) 52%,rgba(30,10,4,0))}
+/* pencere solda acik kalir, yazi sagdaki duvarda */
+.n3 .oda .yaz{position:absolute;z-index:1;inset:auto var(--side) 0 auto;width:min(40vw,556px);padding-bottom:clamp(28px,5.4vh,60px)}
+.n3 .oda h2{font-size:clamp(28px,3.3vw,52px);line-height:1.08}.n3 .oda .not{margin-top:12px}
+.n3 .oda .an{margin-top:clamp(10px,2.4vh,24px)}
+
+/* iki resim yan yana, biri asagida */
+.n3 .gen{margin-left:calc(50% - 50vw + var(--side));margin-right:calc(50% - 50vw + var(--side))}
+.n3 .ikili{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4.4vw,84px);align-items:start}
+.n3 .ikili>*{width:100%;max-width:calc((100vh - 200px)*.8);max-width:calc((100svh - 200px)*.8)}
+.n3 .ikili>:nth-child(2){justify-self:end;margin-top:clamp(40px,17vh,190px)}
+.n3 .ikili .s{aspect-ratio:4/5;border-radius:3px;cursor:ew-resize;touch-action:pan-y}
+.n3 .ikili .alt{display:grid;gap:2px;margin-top:14px}.n3 .ikili .not{max-width:none;text-wrap:balance}
+.n3 .tek .c{overflow:hidden;border-radius:3px;aspect-ratio:4/5}.n3 .tek figcaption,.n3 .rain figcaption{margin-top:14px;color:var(--tx2);max-width:24em}
+.n3 .ters>:nth-child(1){margin-top:clamp(40px,14vh,160px)}.n3 .ters>:nth-child(2){margin-top:0}
+
+/* yagmurda dukkan: tabeladan bardaga kadar, su kipirdar */
+.n3 .rain{margin:0 calc(50% - 50vw)}.n3 .rain .c{position:relative;aspect-ratio:4/5;overflow:hidden;background:#0b0a08}
+.n3 .rain img{height:100%;object-fit:cover;border-radius:0!important}
+.n3 .rain canvas{position:absolute;left:0;bottom:0;width:100%;height:40%}
+.n3 .rain .c::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b0a08,transparent 11%),linear-gradient(to top,#0b0a08,transparent 9%)}
+.n3 .rain figcaption{padding:0 var(--side);margin-top:0;max-width:none;text-wrap:balance}
+/* genis ekranda resmin tamami tek bakista: tabela, su, bardak. Kareler gece karanligina erir, yazi yanindaki siyahta durur */
+@media (min-width:700px) and (min-height:501px) and (min-aspect-ratio:1/1){
+ .n3 .rain{height:150vh;height:150svh}
+ .n3 .rain .sah{position:sticky;top:0;height:100vh;height:100svh;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:clamp(24px,4.4vw,84px);padding:0 calc(var(--side) + clamp(0px,14vw - 90px,200px)) 0 var(--side);box-sizing:border-box}
+ .n3 .rain .c{grid-area:1/2;height:calc(98.5vh - 76px);height:calc(98.5svh - 76px);margin-bottom:1.5vh;-webkit-mask-image:linear-gradient(to right,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(to right,transparent,#000 9%,#000 91%,transparent)}
+ .n3 .rain .c::after{background:linear-gradient(#0b0a08,transparent 4%),linear-gradient(to top,#0b0a08,transparent 9%)}
+ .n3 .rain figcaption{grid-area:1/1;padding:0 0 clamp(34px,8vh,90px);max-width:15em;font-size:clamp(20px,1.9vw,28px);line-height:1.42;letter-spacing:-.012em;color:var(--ink)}
+}
+
+.n3 .son h2{font-size:clamp(28px,4vw,64px);line-height:1.1;letter-spacing:-.026em;max-width:14em}
+.n3 .son{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(30px,5vh,52px) clamp(24px,4.4vw,84px);align-items:start}.n3 .son .b{margin-top:clamp(14px,2.4vh,26px)}
+.n3 .son .made{margin-top:.5em}.n3 .son .ig{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:var(--tx2);text-decoration-thickness:1px;text-underline-offset:.24em}
+
+@media (max-width:760px),(max-aspect-ratio:1/1){
+ .n3 .oda .cift{height:230vh;height:230svh}
+ .n3 .oda .yaz{inset:auto 0 0;width:auto;padding:0 var(--side) clamp(18px,3.6vh,34px)}.n3 .oda .an{margin-top:4px}.n3 .oda .sah::after{background:linear-gradient(#0b0a08,rgba(11,10,8,.5) 11%,transparent 26%),linear-gradient(to top,#0b0a08 3%,rgba(11,10,8,.88) 20%,rgba(11,10,8,.66) 30%,transparent 48%)}
+}
+@media (max-width:860px){.n3 .son{grid-template-columns:minmax(0,1fr)}.n3 .son .made{margin-top:0}}
+@media (max-width:699px){
+ .n3 .ikili{grid-template-columns:minmax(0,1fr);gap:clamp(48px,9vh,76px)}.n3 .ikili>*,.n3 .ikili>:nth-child(2){max-width:none;margin-top:0;justify-self:stretch}.n3 .ters>:nth-child(1){margin-top:0}
+}
+@media (max-height:500px) and (min-aspect-ratio:1/1){
+ .n3 .oda h2{font-size:24px}.n3 .oda .not{margin-top:4px}.n3 .ikili>*{max-width:none}.n3 .ikili>:nth-child(2){margin-top:32px}.n3 .ters>:nth-child(1){margin-top:32px}
+}
+/* resim cercevesinin icinde agir agir kayar */
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+ .n3 .tek .c{view-timeline:--tk block}.n3 .tek img{animation:n3-kay linear both;animation-timeline:--tk}.n3 .tek+.tek img{animation-name:n3-kay2}
+}}
+/* yagmur: sahne durur, resim cok hafif geri cekilir */
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-width:700px) and (min-height:501px) and (min-aspect-ratio:1/1){
+ .n3 .rain{view-timeline:--yg block}.n3 .rain .c{transform-origin:50% 62%;animation:n3-yag linear both;animation-timeline:--yg;animation-range:entry 30% exit 0%}
+}}
+@keyframes n3-yag{from{transform:scale(1.07)}to{transform:none}}
+@keyframes n3-kay{from{transform:scale(1.14) translateY(-4.6%)}to{transform:scale(1.14) translateY(4.6%)}}
+@keyframes n3-kay2{from{transform:scale(1.07) translateY(2.6%)}to{transform:scale(1.07) translateY(-2.6%)}}
+
+/* betik yoksa ya da hareket istenmiyorsa: iki kare yan yana, adlariyla */
+@media (scripting:none){.n3 .an,.n3 .s canvas,.n3 .rain canvas{display:none}}
+@media (prefers-reduced-motion:reduce){.n3 .an,.n3 .s canvas,.n3 .rain canvas{display:none}}
+@media (scripting:none),(prefers-reduced-motion:reduce){
+ .n3 .oda{margin:0 calc(50% - 50vw + var(--side));padding-top:clamp(72px,12vh,130px)}.n3 .ikili:not(.ters){grid-template-columns:minmax(0,1fr)}.n3 .ikili:not(.ters)>*,.n3 .ikili:not(.ters)>:nth-child(2){max-width:min(100%,1100px);margin-top:0;justify-self:start}.n3 .oda .s{max-width:1100px}.n3 .oda .cift,.n3 .oda .sah{height:auto;position:relative;top:auto;overflow:visible}.n3 .oda .sah{display:flex;flex-direction:column-reverse;gap:26px}.n3 .oda .sah::after{display:none}
+ .n3 .oda .yaz{position:static;padding:0;width:auto}
+ .n3 .s,.n3 .oda .s,.n3 .ikili .s{position:relative;inset:auto;aspect-ratio:auto;overflow:visible;cursor:auto;background:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.2vw,18px)}
+ .n3 .s figure{position:static}.n3 .s img{height:auto;aspect-ratio:4/5}.n3 .oda .s img{border-radius:3px!important}.n3 .s .k{opacity:1}
+ .n3 .s figcaption{position:static;width:auto;height:auto;clip-path:none;margin-top:8px;font-size:15px;color:var(--tx2)}
+}
+/* yatik telefonda yazi duvarda daha yukari cikar: golge de onunla */
+@media (max-height:500px) and (min-width:700px){.n3 .oda .sah::after{background:linear-gradient(#0b0a08,rgba(11,10,8,.42) 14%,transparent 30%),linear-gradient(to top,#0b0a08,transparent 15%),radial-gradient(74% 120% at 100% 100%,rgba(12,9,7,.95) 34%,rgba(20,9,5,.84) 62%,rgba(30,10,4,0))}}
+/* yatik telefonda acilis yazisi bardagin ustune binmesin */
+@media (max-height:500px) and (min-width:700px){.arch .t{max-width:17em}}

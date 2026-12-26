@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="robots" content="noindex, nofollow, noarchive" />
+<script>(function(){try{var ok=['en','tr'],l;var p=(new URLSearchParams(location.search).get('lang')||'');if(ok.includes(p)){l=p}else{try{l=localStorage.getItem('lang')}catch(e){}}if(!ok.includes(l)){var n=(navigator.language||'en').slice(0,2).toLowerCase();l=n==='tr'?'tr':'en';}document.documentElement.lang=l;}catch(e){}})();</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; frame-src 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI Anime Music Video — A 4-Era Reconstruction · Eray Balat</title>
+<meta name="description" content="AI anime music video — a four-era reconstruction revisualizing seven years of an artist's career through a custom AI pipeline, directed by Eray Balat (ÆRAY)." />
+<meta name="theme-color" content="#355474" />
+<meta property="og:type" content="video.other" />
+<meta property="og:title" content="AI Anime Music Video — A 4-Era Reconstruction" />
+<meta property="og:description" content="AI anime music video — a four-era reconstruction revisualizing seven years of an artist's career through a custom AI pipeline, directed by Eray Balat (ÆRAY)." />
+<meta property="og:url" content="https://eraybalat.com/yeni/anime/" />
+<meta property="og:image" content="https://eraybalat.com/anime/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="AI Anime Music Video — A 4-Era Reconstruction, directed by Eray Balat (ÆRAY)" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Eray Balat" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@documenteray" />
+<meta name="twitter:creator" content="@documenteray" />
+<meta name="twitter:description" content="AI anime music video — a four-era reconstruction revisualizing seven years of an artist's career through a custom AI pipeline, directed by Eray Balat (ÆRAY)." />
+<meta name="twitter:image" content="https://eraybalat.com/anime/og.jpg" />
+<meta name="twitter:image:alt" content="AI Anime Music Video — A 4-Era Reconstruction, directed by Eray Balat (ÆRAY)" />
+<link rel="icon" type="image/svg+xml" href="/yeni/favicon.svg?v=3" />
+<link rel="apple-touch-icon" href="/yeni/apple-touch-icon.png?v=3" />
+<link rel="preload" href="/fonts/instrument-serif-latin-c008db.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/instrument-sans-latin-e190a6.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/fonts/fonts.css" />
+<link rel="preload" as="image" href="/anime-mv-poster.webp" fetchpriority="high" />
+<noscript><style>.reveal{opacity:1!important;transform:none!important}  html{scroll-padding-top:60px}
+</style></noscript>
+<style>
+  /* /anime/ — site look, Sep 2026 refresh: Instrument Serif display, Instrument Sans UI, Inter body,
+     IBM Plex Mono labels; steel-blue ground #355474, one sky accent #9ad1ff. Calm: no blur, no glow, no loops. */
+  :root{
+    --bg:#355474; --card:#3d5e80; --panel:#2d4968; --well:#28425d; --line:rgba(236,242,248,.12);
+    --accent:#9ad1ff; --accent-hi:#b3ddff; --ink:#10233a;
+    --txt:#e3eaf1; --muted:#d3dde7; --blue:#b4dbff; --white:#ffffff;
+    --c1:#9ad1ff; --dim:#d3dde7;
+    --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+    --ui:'Instrument Sans','Inter',system-ui,-apple-system,sans-serif;
+    --body:'Inter',system-ui,-apple-system,sans-serif;
+    --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    --maxw:1040px; --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;background:var(--bg)}
+  body{background:var(--bg);color:var(--txt);font-family:var(--body);font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:var(--accent);text-decoration:none}
+  img,video{max-width:100%;height:auto;display:block}
+  h1,h2,h3,p,li,a{overflow-wrap:break-word}
+  ::selection{background:var(--accent);color:var(--ink)}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .fx{display:none}
+
+  /* type */
+  h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.05;color:var(--white);text-wrap:balance}
+  h1 b,h2 b{font-weight:400}
+  h3{font-family:var(--ui);font-weight:600;color:var(--white)}
+  .kick,.eyebrow,.sheet-eye,.sheet-idx,.clap,.chapters,.np,.stat,.era span,.concert-vid .live,.row dt,.meta b,.nav-mark,.lang button{font-family:var(--mono);font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+
+  /* header */
+  header.nav{position:sticky;top:0;z-index:50;background:var(--panel);border-bottom:1px solid var(--line)}
+  .nav-in{max-width:1180px;margin:0 auto;padding:11px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .nav-back{display:inline-flex;align-items:center;gap:9px;color:var(--white);font-family:var(--ui);font-weight:600;font-size:.92rem;letter-spacing:.01em;transition:color .2s}
+  .nav-back .mk{width:24px;height:24px;flex:0 0 auto;color:var(--accent)}
+  .nav-back .mk svg{display:block;width:100%;height:100%}
+  .nav-back:hover{color:var(--accent-hi)}
+  .nav-right{display:flex;align-items:center;gap:16px}
+  .nav-mark{font-size:.7rem;color:var(--accent)}
+  .nav-mark span{color:var(--muted)}
+  .lang{display:flex;gap:2px;background:var(--well);border:1px solid var(--line);border-radius:999px;padding:3px}
+  .lang button{background:none;border:none;color:var(--muted);font-size:.68rem;padding:5px 12px;border-radius:999px;cursor:pointer;transition:background-color .2s,color .2s}
+  .lang button.on{background:var(--accent);color:var(--ink)}
+  .lang button:hover:not(.on){color:var(--white)}
+
+  /* hero — a framed media card, like the homepage hero */
+  .hero{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;width:calc(100% - 32px);max-width:1180px;min-height:min(80svh,740px);margin:16px auto 0;padding:120px 0 48px;border-radius:var(--radius);border:1px solid var(--line);background:var(--ink);overflow:hidden}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg video,.hero-bg img{width:100%;height:100%;object-fit:cover;opacity:1}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,35,58,.72) 0%,rgba(16,35,58,.5) 40%,rgba(16,35,58,.18) 62%,rgba(16,35,58,0) 80%),linear-gradient(0deg,rgba(16,35,58,.95) 0,rgba(16,35,58,.9) 220px,rgba(16,35,58,.74) 420px,rgba(16,35,58,.45) 560px,rgba(16,35,58,.2) 720px,rgba(16,35,58,.14) 100%)}
+  .hero .wrap{position:relative;z-index:1;width:100%}
+  .kick{color:var(--accent);font-size:.7rem;display:flex;align-items:center;gap:10px}
+  .kick::before,.eyebrow::before,.sheet-eye::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;flex:0 0 auto}
+  h1{font-size:clamp(2.8rem,6vw,5rem);margin:18px 0 10px}
+  h1 b{font-style:italic;color:var(--accent)}
+  .subt{font-family:var(--ui);font-weight:500;font-size:clamp(1.08rem,2.2vw,1.35rem);color:var(--blue);letter-spacing:.005em}
+  .tag{color:var(--txt);font-size:clamp(.98rem,1.9vw,1.1rem);margin-top:16px;max-width:620px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:24px;font-size:.86rem;color:var(--txt)}
+  .meta b{color:var(--accent);font-size:.68rem;margin-right:4px}
+  .hero-cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--ui);font-weight:600;letter-spacing:.01em;font-size:.94rem;line-height:1.2;padding:14px 26px;border-radius:999px;border:1px solid transparent;transition:background-color .2s,border-color .2s,color .2s;cursor:pointer}
+  .btn-grad{background:var(--accent);color:var(--ink)}
+  .btn-grad:hover{background:var(--accent-hi)}
+  .btn-ghost{border-color:rgba(236,242,248,.34);color:var(--white)}
+  .btn-ghost:hover{background:rgba(236,242,248,.08);border-color:rgba(236,242,248,.5)}
+
+  /* sections */
+  section{padding:64px 0}
+  .eyebrow{color:var(--accent);font-size:.7rem;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+  h2{font-size:clamp(2.1rem,4.6vw,3.3rem);margin-bottom:16px}
+  p.lead{font-size:clamp(1.05rem,2.4vw,1.24rem);color:var(--txt)}
+  section p{color:var(--muted);margin-bottom:14px;max-width:68ch}
+  section p b{color:var(--white);font-weight:600}
+
+  /* ===== Director's Slate ===== */
+  .slate{display:grid;grid-template-columns:1fr;gap:22px;margin-top:6px}
+  .stage{display:flex;flex-direction:column;gap:12px;min-width:0}
+  .clap{display:flex;align-items:center;gap:12px;font-size:.66rem;color:var(--muted)}
+  .clap-stripes{flex:0 0 52px;height:10px;border-radius:3px;background:repeating-linear-gradient(45deg,var(--accent) 0 6px,var(--well) 6px 12px);opacity:.9}
+  .clap-meta{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+  .clap-rec{display:inline-flex;align-items:center;gap:7px;color:var(--white)}
+  .clap-rec i,.np i,.concert-vid .live i{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+  .frame{position:relative;display:block;aspect-ratio:2.37/1;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--ink);cursor:pointer;transition:border-color .25s}
+  .frame:hover{border-color:rgba(154,209,255,.55)}
+  .frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+  .bar{position:absolute;left:0;right:0;height:9%;min-height:10px;z-index:1;pointer-events:none;background:var(--ink)}
+  .bar-t{top:0}.bar-b{bottom:0}
+  .crop{position:absolute;width:14px;height:14px;z-index:2;pointer-events:none;border:1.5px solid rgba(236,242,248,.55)}
+  .c-tl{top:10px;left:10px;border-right:0;border-bottom:0}.c-tr{top:10px;right:10px;border-left:0;border-bottom:0}
+  .c-bl{bottom:10px;left:10px;border-right:0;border-top:0}.c-br{bottom:10px;right:10px;border-left:0;border-top:0}
+  .np{position:absolute;top:16px;left:16px;z-index:3;display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(16,35,58,.84);border:1px solid rgba(236,242,248,.2);font-size:.62rem;color:var(--white)}
+  .stat{position:absolute;bottom:16px;right:16px;z-index:3;font-size:.68rem;letter-spacing:.04em;color:var(--white);background:rgba(16,35,58,.84);padding:6px 12px;border-radius:999px;border:1px solid rgba(236,242,248,.2)}
+  .pbtn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:4;width:68px;height:68px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;transition:transform .25s,background-color .25s}
+  .frame:hover .pbtn{transform:translate(-50%,-50%) scale(1.06);background:var(--accent-hi)}
+  .pbtn::after{content:"";border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent var(--ink);margin-left:4px}
+  .chapters{display:flex;align-items:center;gap:14px;font-size:.64rem;color:var(--muted)}
+  .ch-rail{flex:1 1 auto;display:flex;align-items:center;position:relative;height:14px}
+  .ch-rail::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line)}
+  .tick{position:relative;flex:1 1 0;height:14px}
+  .tick::after{content:"";position:absolute;left:0;top:2px;width:2px;height:10px;border-radius:2px;background:rgba(236,242,248,.4)}
+  .tick.on::after{background:var(--accent);height:14px;top:0}
+  .ch-count{color:var(--white)}
+
+  /* credits sheet — a card */
+  .sheet{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 32px 32px}
+  .sheet-head{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .sheet-eye{display:inline-flex;align-items:center;gap:10px;font-size:.68rem;color:var(--blue);white-space:nowrap}
+  .sheet-rule{flex:1;height:1px;background:var(--line)}
+  .sheet-idx{font-size:.66rem;color:var(--muted);white-space:nowrap}
+  .sheet .role{color:var(--muted);font-size:.9rem;margin-bottom:6px}
+  .sheet h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;font-size:clamp(2rem,3.8vw,2.7rem);line-height:1.05;margin-bottom:14px;color:var(--white)}
+  .sheet p{color:var(--txt);max-width:48ch;margin-bottom:22px;font-size:.98rem}
+  .sheet .btn{justify-self:start;align-self:start}
+  dl.credits{display:grid;gap:0;margin:0 0 24px;border-top:1px solid var(--line)}
+  .row{display:grid;grid-template-columns:38% 1fr;align-items:baseline;gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
+  .row dt{font-size:.66rem;color:var(--blue);margin:0}
+  .row dd{margin:0;font-size:.95rem;font-weight:500;color:var(--white)}
+
+  /* eras gallery */
+  .eras{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:10px}
+  .era{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--well);transition:border-color .25s}
+  .era:hover{border-color:rgba(154,209,255,.55)}
+  .era img{width:100%;aspect-ratio:2.37/1;object-fit:cover;transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+  .era:hover img{transform:scale(1.03)}
+  .era span{position:absolute;left:12px;bottom:12px;font-size:.66rem;color:var(--white);background:rgba(16,35,58,.84);padding:5px 12px;border-radius:999px;border:1px solid rgba(236,242,248,.2)}
+
+  /* how it was made — three cards */
+  ul.how{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:6px;counter-reset:how}
+  ul.how li{counter-increment:how;position:relative;padding:22px 24px 24px;font-size:.96rem;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
+  ul.how li::before{content:"0" counter(how);display:block;margin-bottom:12px;font-family:var(--mono);font-weight:500;font-size:.7rem;letter-spacing:.08em;color:var(--blue)}
+  ul.how li b{display:block;margin-bottom:4px;color:var(--white);font-family:var(--ui);font-weight:600;font-size:1.06rem}
+
+  /* cta */
+  .cta{position:relative;overflow:hidden;text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(38px,5vw,58px) 26px}
+  .cta .eyebrow{margin-bottom:14px}
+  .cta h2{font-size:clamp(2.1rem,4.6vw,3.1rem);margin-bottom:12px}
+  .cta p{color:var(--muted);max-width:540px;margin:0 auto 26px}
+  .cta .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .sep{height:1px;background:var(--line);margin:0}
+
+  footer{border-top:1px solid var(--line);padding:34px 0 44px;margin-top:28px;color:var(--muted);font-size:.88rem}
+  .foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;align-items:center}
+  .foot-in a{color:var(--blue)}
+  .foot-in a:hover{text-decoration:underline}
+
+  /* live at the concert */
+  .concert{display:grid;grid-template-columns:.6fr 1fr;gap:44px;align-items:center;margin-top:6px}
+  .concert-vid{position:relative;aspect-ratio:9/16;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);max-width:330px;width:100%;justify-self:center;background:var(--ink)}
+  .concert-vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .concert-vid .live{position:absolute;top:14px;left:14px;z-index:2;font-size:.6rem;color:var(--white);background:rgba(16,35,58,.84);padding:5px 11px;border-radius:999px;border:1px solid rgba(236,242,248,.2);display:inline-flex;align-items:center;gap:7px}
+  .concert .st{display:flex;gap:26px;flex-wrap:wrap;margin-top:8px}
+  .concert .st b{display:block;font-family:var(--serif);font-size:1.8rem;font-weight:400;color:var(--accent);line-height:1;margin-bottom:3px}
+  .concert .st span{font-size:.8rem;color:var(--muted)}
+  .concert p{color:var(--txt)}
+
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.22,.61,.36,1),transform .6s cubic-bezier(.22,.61,.36,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(min-width:901px){
+    .sheet{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);column-gap:48px;align-items:start}
+    .sheet>*{grid-column:1}
+    .sheet-head{grid-column:1/-1;grid-row:1}
+    .sheet .role{grid-row:2}.sheet h3{grid-row:3}.sheet p{grid-row:4}.sheet .btn{grid-row:5}
+    .sheet dl.credits{grid-column:2;grid-row:2/6;margin:4px 0 0}
+  }
+  @media(max-width:900px){
+    .frame{aspect-ratio:2.2/1}
+    .sheet p{max-width:none}
+    ul.how{grid-template-columns:1fr;gap:12px}
+  }
+  @media(max-width:680px){
+    .wrap{padding:0 20px}
+    .nav-in{padding:10px 16px}
+    .hero{width:calc(100% - 24px);margin-top:12px;min-height:0;padding:200px 0 28px;border-radius:16px}
+    .hero-bg{bottom:auto;height:310px}
+    .hero-bg::after{background:linear-gradient(180deg,rgba(16,35,58,.08) 0%,rgba(16,35,58,.2) 30%,rgba(16,35,58,.84) 62%,rgba(16,35,58,.95) 80%,#10233a 100%)}
+    .hero .wrap{padding:0 18px}
+    h1{font-size:clamp(2.8rem,12.4vw,3.4rem)}
+    .meta{gap:6px 20px}
+    .hero-cta .btn{flex:1 1 auto;justify-content:center}
+    .frame{aspect-ratio:16/9;border-radius:14px}
+    .np{top:12px;left:12px}.stat{bottom:12px;right:12px}
+    .pbtn{width:56px;height:56px}
+    .eras{grid-template-columns:1fr;gap:12px}
+    section{padding:48px 0}
+    .nav-mark{display:none}
+    .sheet{padding:24px 20px 24px}
+    .sheet-rule{display:none}
+    .sheet-head{flex-wrap:wrap;gap:6px 14px}
+    .row{grid-template-columns:1fr;gap:2px;padding:9px 0}
+    .concert{grid-template-columns:1fr;gap:26px}
+    .cta{padding:38px 20px}
+    .cta .btns .btn{flex:1 1 auto;justify-content:center}
+  }
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.001ms!important}.reveal{opacity:1!important;transform:none!important}html{scroll-behavior:auto}}
+</style>
+
+<style id="konser">
+/* The old "concert night" layer (light beams, haze, vignette, 3D mouse tilt) is retired in the calm look.
+   The script that injects those layers still runs; these rules keep them invisible and flat. */
+.beams,.haze,.vig{display:none!important}
+.frame,.era{transform:none!important;will-change:auto}
+</style>
+
+</head>
+<body>
+<div class="fx" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="nav-back" href="/yeni/"><span class="mk" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="butt" stroke-linejoin="miter"><path d="M51.971 18.029L60 10L88.749 38.749"/><path d="M101.971 51.971L110 60L81.251 88.749"/><path d="M68.029 101.971L60 110L31.251 81.251"/><path d="M18.029 68.029L10 60L38.749 31.251"/><path d="M24.64 36.01L24.64 24.64L65.29 24.64"/><path d="M83.99 24.64L95.36 24.64L95.36 65.29"/><path d="M95.36 83.99L95.36 95.36L54.71 95.36"/><path d="M36.01 95.36L24.64 95.36L24.64 54.71"/></g></svg></span>← eraybalat.com</a>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button class="on" data-lang="en" aria-pressed="true">EN</button>
+        <button data-lang="tr" aria-pressed="false">TR</button>
+      </div>
+      <span class="nav-mark" lang="en">ÆRAY <span>· Music Video</span></span>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" data-loop><img src="/anime-mv-poster.webp" alt="AI anime music video — a still" fetchpriority="high" decoding="async" width="1280" height="540" /></div>
+  <div class="wrap">
+    <div class="kick" data-en="Music Video · AI Animation" data-tr="Müzik Videosu · AI Animasyon">Music Video · AI Animation</div>
+    <h1 data-en="AI Anime <b>Music Video</b>" data-tr="AI Anime <b>Müzik Videosu</b>">AI Anime <b>Music Video</b></h1>
+    <div class="subt" data-en="A 4-Era Reconstruction" data-tr="4 Dönemlik Bir Rekonstrüksiyon">A 4-Era Reconstruction</div>
+    <p class="tag" data-en="Concert visuals revisualizing seven years of an artist's career — every frame AI-animated in a signature light-blue look, directed and finished by ÆRAY, from concept to final cut." data-tr="Bir sanatçının yedi yıllık kariyerini yeniden görselleştiren konser görselleri — her kare, imza niteliğindeki açık mavi görünümde AI ile animasyonlandı; fikirden son kurguya ÆRAY imzasıyla yönetildi ve tamamlandı.">Concert visuals revisualizing seven years of an artist's career — every frame AI-animated in a signature light-blue look, directed and finished by ÆRAY, from concept to final cut.</p>
+    <div class="meta">
+      <span><b data-en="Role" data-tr="Rol">Role</b>&nbsp; <span data-en="AI Music Video Director" data-tr="AI Müzik Videosu Yönetmeni">AI Music Video Director</span></span>
+      <span><b data-en="Format" data-tr="Format">Format</b>&nbsp; <span data-en="AI Animation · 4 Eras" data-tr="AI Animasyon · 4 Dönem">AI Animation · 4 Eras</span></span>
+      <span><b data-en="Plays" data-tr="İzlenme">Plays</b>&nbsp; ≈ 32K</span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-grad" href="https://www.instagram.com/reel/DU6mb6XCTpQ/" target="_blank" rel="noopener"><span data-en="▶ Watch on Instagram" data-tr="▶ Instagram'da izle">▶ Watch on Instagram</span></a>
+      <a class="btn btn-ghost" href="#eras"><span data-en="See the four eras" data-tr="Dört dönemi gör">See the four eras</span></a>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <!-- THE SLATE -->
+  <section>
+    <div class="eyebrow reveal" data-en="The Film" data-tr="Film">The Film</div>
+    <div class="slate reveal">
+      <div class="stage">
+        <div class="clap" aria-hidden="true">
+          <span class="clap-stripes"></span>
+          <span class="clap-meta">ROLL A · SCENE 04 · TAKE 01</span>
+          <span class="clap-rec"><i></i>REC</span>
+        </div>
+        <a class="frame" id="film" href="https://www.instagram.com/reel/DU6mb6XCTpQ/" target="_blank" rel="noopener" aria-label="Watch the AI anime music video on Instagram">
+          <video id="mvVid" data-src="/anime-mv.mp4?v=3" poster="/anime-mv-poster.webp" muted loop playsinline preload="none"></video>
+          <span class="bar bar-t" aria-hidden="true"></span>
+          <span class="bar bar-b" aria-hidden="true"></span>
+          <span class="crop c-tl" aria-hidden="true"></span><span class="crop c-tr" aria-hidden="true"></span>
+          <span class="crop c-bl" aria-hidden="true"></span><span class="crop c-br" aria-hidden="true"></span>
+          <span class="np"><i aria-hidden="true"></i><span data-en="Now Playing" data-tr="Şimdi Oynuyor">Now Playing</span></span>
+          <span class="pbtn" aria-hidden="true"></span>
+          <span class="stat">▶ 32K · ♥ 2K · 💬 44</span>
+        </a>
+        <div class="chapters" aria-hidden="true">
+          <span data-en="ERAS" data-tr="DÖNEM">ERAS</span>
+          <span class="ch-rail"><i class="tick"></i><i class="tick"></i><i class="tick on"></i><i class="tick"></i></span>
+          <span class="ch-count">04</span>
+        </div>
+      </div>
+      <div class="sheet">
+        <div class="sheet-head">
+          <span class="sheet-eye" data-en="Directed by ÆRAY" data-tr="Yönetmen: ÆRAY">Directed by ÆRAY</span>
+          <span class="sheet-rule" aria-hidden="true"></span>
+          <span class="sheet-idx" data-en="Music Video" data-tr="Müzik Videosu">Music Video</span>
+        </div>
+        <div class="role" data-en="Concert Visuals · AI Animation" data-tr="Konser Görselleri · AI Animasyon">Concert Visuals · AI Animation</div>
+        <h3 role="heading" aria-level="2" data-en="A 4-Era Reconstruction" data-tr="4 Dönemlik Rekonstrüksiyon">A 4-Era Reconstruction</h3>
+        <p data-en="A four-era reconstruction that revisualizes seven years of an artist's career through a custom AI pipeline — my signature cinematic, light-blue look across every single frame." data-tr="Bir sanatçının yedi yıllık kariyerini, özel bir AI prodüksiyon hattıyla yeniden görselleştiren dört dönemlik bir rekonstrüksiyon — her karede sinematik, açık mavi imzam.">A four-era reconstruction that revisualizes seven years of an artist's career through a custom AI pipeline — my signature cinematic, light-blue look across every single frame.</p>
+        <dl class="credits">
+          <div class="row"><dt data-en="Role" data-tr="Rol">Role</dt><dd data-en="AI Music Video Director" data-tr="AI Müzik Videosu Yönetmeni">AI Music Video Director</dd></div>
+          <div class="row"><dt data-en="Eras" data-tr="Dönem">Eras</dt><dd data-en="4 · across 7 years" data-tr="4 · 7 yıla yayılan">4 · across 7 years</dd></div>
+          <div class="row"><dt data-en="Pipeline" data-tr="Prodüksiyon Hattı">Pipeline</dt><dd data-en="Custom AI" data-tr="Özel AI">Custom AI</dd></div>
+          <div class="row"><dt data-en="Look" data-tr="Görünüm">Look</dt><dd data-en="Signature light-blue" data-tr="İmza açık mavi">Signature light-blue</dd></div>
+          <div class="row"><dt data-en="Plays" data-tr="İzlenme">Plays</dt><dd>≈ 32K · ♥ 2K · 💬 44</dd></div>
+        </dl>
+        <a href="https://www.instagram.com/reel/DU6mb6XCTpQ/" target="_blank" rel="noopener" class="btn btn-grad" data-en="▶ Watch full on Instagram" data-tr="▶ Tamamını Instagram'da izle">▶ Watch full on Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="sep reveal"></div>
+
+  <!-- FOUR ERAS -->
+  <section id="eras">
+    <div class="eyebrow reveal" data-en="The Four Eras" data-tr="Dört Dönem">The Four Eras</div>
+    <h2 class="reveal" data-en="Seven years, four looks" data-tr="Yedi yıl, dört farklı görünüm">Seven years, four looks</h2>
+    <p class="reveal" data-en="Each era gets its own palette and energy — the same artist reimagined across the arc of a career, all held together by one consistent, AI-animated visual language." data-tr="Her dönemin kendi paleti ve enerjisi var — aynı sanatçı, bir kariyerin yayı boyunca yeniden hayal edildi; hepsi tek ve tutarlı, AI ile animasyonlanmış bir görsel dille bir arada.">Each era gets its own palette and energy — the same artist reimagined across the arc of a career, all held together by one consistent, AI-animated visual language.</p>
+    <div class="eras reveal">
+      <figure class="era"><img src="/anime/assets/era-1c.webp" alt="Era I — the black-and-white opening on the rooftop" loading="lazy" decoding="async" width="760" height="320" /><span data-en="Era I" data-tr="I. Dönem">Era I</span></figure>
+      <figure class="era"><img src="/anime/assets/era-2.webp" alt="Era II — a frame from the AI anime music video" loading="lazy" decoding="async" width="760" height="320" /><span data-en="Era II" data-tr="II. Dönem">Era II</span></figure>
+      <figure class="era"><img src="/anime/assets/era-1b.webp" alt="Era III — the artist, full look" loading="lazy" decoding="async" width="760" height="320" /><span data-en="Era III" data-tr="III. Dönem">Era III</span></figure>
+      <figure class="era"><img src="/anime/assets/era-3b.webp" alt="Era IV — a frame from the AI anime music video" loading="lazy" decoding="async" width="760" height="320" /><span data-en="Era IV" data-tr="IV. Dönem">Era IV</span></figure>
+    </div>
+  </section>
+
+  <div class="sep reveal"></div>
+
+  <!-- LIVE AT THE CONCERT -->
+  <section>
+    <div class="eyebrow reveal" data-en="Seen Live" data-tr="Canlı Gösterildi">Seen Live</div>
+    <div class="concert reveal">
+      <div class="concert-vid">
+        <span class="live" lang="en"><i aria-hidden="true"></i>Live</span>
+        <video src="/anime/assets/concert.mp4?v=2" poster="/anime/assets/concert-poster.webp" muted loop playsinline preload="none" aria-label="Concert footage — the work on the venue's LED screen"></video>
+      </div>
+      <div>
+        <h2 data-en="On the big screen — live at the concert" data-tr="Dev ekranda — canlı konserde">On the big screen — live at the concert</h2>
+        <p data-en="The work didn't just live online. It played across the venue's giant LED wall at a live show — era by era, in front of a packed crowd filming every second. From a screen to the stage." data-tr="İş sadece internette kalmadı. Canlı bir konserde mekânın dev LED ekranında oynadı — dönem dönem, her saniyesini çeken tıklım tıklım bir kalabalığın önünde. Ekrandan sahneye.">The work didn't just live online. It played across the venue's giant LED wall at a live show — era by era, in front of a packed crowd filming every second. From a screen to the stage.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="sep reveal"></div>
+
+  <!-- HOW -->
+  <section>
+    <div class="eyebrow reveal" data-en="How It Was Made" data-tr="Nasıl Yapıldı">How It Was Made</div>
+    <ul class="how reveal">
+      <li data-en="<b>Concept.</b> A single music video split into four visual eras — one for each chapter of a seven-year career, each with its own mood, palette and wardrobe." data-tr="<b>Konsept.</b> Tek bir müzik videosu dört görsel döneme bölündü — yedi yıllık kariyerin her bölümü için bir tane; her biri kendi atmosferi, paleti ve tarzıyla."><b>Concept.</b> A single music video split into four visual eras — one for each chapter of a seven-year career.</li>
+      <li data-en="<b>Custom AI pipeline.</b> A consistent, locked character and a signature light-blue grade held across hundreds of AI-animated frames — no era looking like a different show." data-tr="<b>Özel AI hattı.</b> Sabitlenmiş tutarlı bir karakter ve imza açık mavi renk, yüzlerce AI-animasyon karesi boyunca korundu — hiçbir dönem başka bir yapım gibi durmuyor."><b>Custom AI pipeline.</b> A consistent, locked character and a signature light-blue grade across hundreds of AI-animated frames.</li>
+      <li data-en="<b>Directed &amp; finished.</b> Concept, direction, editing and grade, all by ÆRAY. My most-watched project to date at ≈ 32K plays." data-tr="<b>Yönetildi &amp; tamamlandı.</b> Konsept, yönetim, kurgu ve renk; hepsi ÆRAY imzasıyla. Bugüne kadarki en çok izlenen işim, ≈ 32K izlenme."><b>Directed &amp; finished.</b> Concept, direction, editing and grade, all by ÆRAY. My most-watched project to date.</li>
+    </ul>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="cta reveal">
+      <div class="eyebrow" style="justify-content:center" data-en="Work With Me" data-tr="Birlikte Çalışalım">Work With Me</div>
+      <h2 data-en="Want a music video like this?" data-tr="Böyle bir müzik videosu ister misin?">Want a music video like this?</h2>
+      <p data-en="AI music videos, brand films and cinematic animation — written, directed and finished, from concept to final cut." data-tr="AI müzik videoları, marka filmleri ve sinematik animasyon — fikirden son kurguya yazılır, yönetilir, tamamlanır.">AI music videos, brand films and cinematic animation — written, directed and finished, from concept to final cut.</p>
+      <div class="btns">
+        <a class="btn btn-grad" href="mailto:eray@eraybalat.com"><span data-en="Get in touch" data-tr="İletişime geç">Get in touch</span></a>
+        <a class="btn btn-ghost" href="/yeni/archive/"><span data-en="More music videos →" data-tr="Daha fazla müzik videosu →">More music videos →</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>AI Anime Music Video · <b style="color:var(--c1);font-family:'Instrument Sans',sans-serif">ÆRAY</b> · © 2026 Eray Balat</span>
+    <span><a href="https://www.instagram.com/reel/DU6mb6XCTpQ/" target="_blank" rel="noopener" data-en="▶ Watch on Instagram" data-tr="▶ Instagram'da izle">▶ Watch on Instagram</a> &nbsp;·&nbsp; <a href="/yeni/flawless/" data-en="Next case: FLAWLESS →" data-tr="Sonraki vaka: FLAWLESS →">Next case: FLAWLESS →</a> &nbsp;·&nbsp; <a href="/yeni/" data-en="← Portfolio" data-tr="← Portfolyo">← Portfolio</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // i18n — shares the 'lang' key with eraybalat.com
+  function setLang(lang){
+    document.documentElement.lang=lang;
+    document.querySelectorAll('[data-en]').forEach(function(el){ if(el.dataset[lang]!==undefined) el.innerHTML=el.dataset[lang]; });
+    document.querySelectorAll('.lang button').forEach(function(b){ var on=b.dataset.lang===lang; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on?'true':'false'); });
+    try{localStorage.setItem('lang',lang)}catch(e){}
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){ b.addEventListener('click',function(){ setLang(b.dataset.lang); }); });
+  (function(){ var ok=['en','tr'],l; var p=(new URLSearchParams(location.search).get('lang'))||''; if(ok.indexOf(p)>-1){l=p} else { try{l=localStorage.getItem('lang')}catch(e){} } if(ok.indexOf(l)<0){ var n=(navigator.language||'en').slice(0,2).toLowerCase(); l=n==='tr'?'tr':'en'; } setLang(l); })();
+
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // reveal on scroll
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  document.querySelectorAll('.era').forEach(function(el,i){ el.classList.add('reveal'); el.style.transitionDelay=((i%2)*0.08)+'s'; io.observe(el); });
+
+  // play the slate + hero videos when in view (muted loop); the hero also probes a drop-in loop
+  function mountVideo(host,src){ var v=document.createElement('video'); v.src=src; v.autoplay=true; v.muted=true; v.loop=true; v.setAttribute('playsinline',''); v.setAttribute('aria-hidden','true'); v.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease'; host.appendChild(v); v.addEventListener('playing',function(){ v.style.opacity='1'; }); var p=v.play(); if(p&&p.catch)p.catch(function(){}); }
+  if(!reduce){
+    var hb=document.querySelector('.hero-bg[data-loop]');
+    // hero fonu: kart videosuyla AYNI URL (?v=2) -> tek indirme;
+    // ve sayfa yuklendikten sonra -> ilk boyamayla yarismasin
+    // perf (25 Eki): phones get the 720 px rendition (same URL as the card below, so still one download)
+    var MV=matchMedia('(max-width:760px)').matches?'/anime-mv-m.mp4?v=1':'/anime-mv.mp4?v=3';
+    if(hb){ var mountHero=function(){ mountVideo(hb,MV); };
+      if(document.readyState==='complete') setTimeout(mountHero,250);
+      else window.addEventListener('load',function(){setTimeout(mountHero,250);},{once:true}); }
+    document.querySelectorAll('.frame video, .concert-vid video').forEach(function(fv){ var vo=new IntersectionObserver(function(es){es.forEach(function(e){ if(e.isIntersecting){ fv.preload='auto'; var p=fv.play(); if(p&&p.catch)p.catch(function(){}); } else { fv.pause(); } });},{threshold:.25}); vo.observe(fv); });
+  }
+})();
+</script>
+
+<script>
+(function(){
+  // atmosfer katmanlarını ekle
+  ['beams','haze','vig'].forEach(function(c){
+    var d=document.createElement('div'); d.className=c; d.setAttribute('aria-hidden','true');
+    if(c==='beams') d.innerHTML='<i></i><i></i><i></i>';
+    document.body.appendChild(d);
+  });
+  // fare takipli 3D eğim — sadece masaüstü + hareket izinliyse
+  if(matchMedia('(min-width:761px)').matches && !matchMedia('(prefers-reduced-motion:reduce)').matches){
+    document.querySelectorAll('.frame,.era').forEach(function(f){
+      var raf=null;
+      f.addEventListener('mousemove',function(e){
+        if(raf)return;
+        raf=requestAnimationFrame(function(){
+          raf=null;
+          var r=f.getBoundingClientRect();
+          var px=(e.clientX-r.left)/r.width-0.5, py=(e.clientY-r.top)/r.height-0.5;
+          f.style.transform='translateY(-8px) rotateX('+(3.2-py*4.5).toFixed(2)+'deg) rotateY('+(px*5).toFixed(2)+'deg) scale(1.014)';
+        });
+      });
+      f.addEventListener('mouseleave',function(){ f.style.transform=''; });
+    });
+  }
+})();
+</script>
+
+<script>
+(function(){
+  var v=document.getElementById('mvVid'); if(!v||!v.dataset.src)return;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return; // a11y: no autoplaying loop under reduced motion; poster stays
+  var phone=matchMedia('(max-width:760px)').matches; if(phone) v.dataset.src='/anime-mv-m.mp4?v=1';
+  function start(){ if(v.src)return; v.src=v.dataset.src; v.load();
+    var p=v.play(); if(p&&p.catch)p.catch(function(){}); }
+  function arm(){ if(phone&&'IntersectionObserver' in window){ var io=new IntersectionObserver(function(e){ if(e[0].isIntersecting){ io.disconnect(); start(); } },{rootMargin:'300px 0px'}); io.observe(v); } else setTimeout(start,200); }
+  if(document.readyState==='complete') arm();
+  else window.addEventListener('load',arm,{once:true});
+})();
+</script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4e23e795ac2a4578be43001c45acbf74", "spa": false}'></script>
+<p style="max-width:1040px;margin:0 auto;padding:0 22px 34px;font-size:.85rem"><a href="/yeni/faq/" style="color:#b4dbff;text-decoration:none">AI film FAQ — process, timelines, rights →</a></p>
+</body>
+</html>

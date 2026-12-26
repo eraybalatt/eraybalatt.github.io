@@ -1,0 +1,42 @@
+/* Tek kemer: "Butun filmler" sayfasinin penceresi. Tas gercek render (beyaz isikla), filmin rengiyle carpilir; motor yok. */
+.win{position:fixed;inset:0;height:100vh;height:100lvh;overflow:hidden;background:var(--night)}
+.pic{position:absolute;top:50%;right:0;width:max(100vw,160vh);width:max(100vw,160lvh);aspect-ratio:2000/1250;transform:translateY(-50%)}
+.pic .stone,.pic .glass{position:absolute;inset:0}
+.pic .stone{background:var(--c,#ffcf9a) url(/yeni/avlu/win/fd.webp) center/100% 100%;background-blend-mode:multiply;transition:background-color .9s linear}
+.pic .glass{-webkit-mask:url(/yeni/avlu/win/fd-m.webp) center/100% 100%;mask:url(/yeni/avlu/win/fd-m.webp) center/100% 100%}
+.glass div{position:absolute;left:52.4%;width:46.8%;height:67%;transition:opacity .7s linear;opacity:0}.glass div.on{opacity:1}
+.glass div img,.glass div video,.glass div canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--f,50% 50%)}
+.win .glass div video{opacity:0}.win .glass div video.up{opacity:1}.win .glass div canvas.sg{object-fit:contain;transform:scale(1.7);transform-origin:50% 80%}
+.glass .a{top:9.4%}.glass .r{top:76.8%;transform:scaleY(-1);filter:blur(1.5px)}
+.go{position:absolute;left:58.6%;width:34.4%;top:16%;height:60%;border:0;background:none;padding:0;cursor:pointer;color:var(--ink);display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
+.go svg{width:34px;height:40px;margin-left:8px;fill:currentColor;opacity:0;transform:scale(.86);transition:opacity .25s,transform .25s var(--ease);filter:drop-shadow(0 0 22px rgba(0,0,0,.75)) drop-shadow(0 0 3px rgba(0,0,0,.5))}.go:hover svg{opacity:1;transform:none}
+.win{transition:opacity .5s}.playing .win{opacity:.2}.playing .films{opacity:0}
+.films{position:relative;z-index:2;pointer-events:none;padding:clamp(92px,12.4vh,150px) var(--side) 14px;min-height:100vh;display:flex;flex-direction:column;transition:opacity .3s}.films a,.films h1{pointer-events:auto}
+.films::before{content:"";position:fixed;z-index:-1;inset:0 42% 0 0;background:linear-gradient(to right,rgba(6,6,7,.62),rgba(6,6,7,.36) 58%,transparent);pointer-events:none}
+.films h1{font-size:clamp(19px,1.5vw,23px);letter-spacing:-.012em;line-height:1.25;margin-bottom:clamp(8px,1.5vh,18px)}
+.films ul{width:min(100%,46vw);border-bottom:1px solid rgba(244,239,230,.16)}
+.films li a{display:grid;grid-template-columns:1fr auto;gap:clamp(1px,.3vh,4px) 24px;align-items:baseline;padding:clamp(7px,1.06vh,14px) 0;border-top:1px solid rgba(244,239,230,.16);text-decoration:none;color:rgba(244,239,230,.86);transition:color .3s}
+[dir=rtl] .films{direction:ltr}[dir=rtl] .films>*{direction:rtl}[dir=rtl] .films .ok{transform:scaleX(-1)}[dir=rtl] .films h1{width:min(100%,46vw)}
+.films li b{font-weight:500;font-size:clamp(23px,min(2.3vw,3.3vh),38px);letter-spacing:-.022em;line-height:1.12}
+.films li span{grid-column:1;font-size:clamp(15px,1.9vh,16px);line-height:1.35;color:rgba(244,239,230,.86)}
+.films li i{grid-area:1/2/3/3;align-self:center;font-style:normal;font-size:15px;font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;gap:10px;color:rgba(244,239,230,.86)}
+.films li i svg{width:10px;height:12px;fill:currentColor;transition:fill .3s}.films li i svg.ok{width:18px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5}
+.films li a:hover,.films li a:focus-visible,.films li a.on{color:var(--ink)}.films li a.on i svg{fill:var(--gold)}.films li a.on i svg.ok{fill:none;stroke:var(--gold)}
+.films .ft{margin-top:auto;padding-top:12px;color:var(--dim);max-width:min(100%,46vw);gap:0 22px}.films .ft .sp{flex:1 0 100%;height:0}
+.links a[aria-current]{text-decoration:underline!important}
+/* hareketi durdur: filmler sayfasinda pencerenin, proje sayfasinda kemerin kosesi (ana sayfadaki yer) */
+.pz{position:fixed;z-index:9;right:calc(var(--side) - 12px);bottom:clamp(18px,4.2vh,48px);appearance:none;border:0;background:none;color:var(--ink);width:44px;height:44px;padding:0;display:grid;place-items:center;cursor:pointer;opacity:.78;border-radius:50%;transition:opacity .4s}.pz:hover{opacity:1}.arch .pz{position:absolute}.playing .pz{opacity:0;pointer-events:none;visibility:hidden}
+.pz svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px rgba(0,0,0,.7))}.pz .p2,.pz.on .p1{display:none}.pz.on .p2{display:block}
+@media (max-width:760px),(max-aspect-ratio:1/1){.pz{right:8px;bottom:auto;top:calc(66px + env(safe-area-inset-top))}}
+.bar:not(:has(.arches)){grid-template-columns:1fr auto}
+@media (max-height:520px) and (orientation:landscape){.bar:not(:has(.arches))::before{background:linear-gradient(rgba(11,10,8,.97) 70%,rgba(11,10,8,.86) 88%,transparent)}} /* yan telefonda liste ust cubugun altindan gecer */
+@media (max-width:760px),(max-aspect-ratio:1/1){
+ .win{position:sticky;inset:0 auto auto;height:auto;width:100%;aspect-ratio:900/860;z-index:1}
+ .pic{top:0;width:100%;aspect-ratio:900/1000;transform:none}.pic .stone{background-image:url(/yeni/avlu/win/m.webp)}.pic .glass{-webkit-mask-image:url(/yeni/avlu/win/m-m.webp);mask-image:url(/yeni/avlu/win/m-m.webp)}
+ .glass div{left:8%;width:84%;height:64%}.glass .a{top:14%}.glass .r{top:78.4%}
+ .go{left:16%;width:68%;top:16%;height:60%}.go svg{opacity:.92;transform:none;width:26px;height:31px}
+ .win::after{content:"";position:absolute;inset:auto 0 -1px;height:22%;background:linear-gradient(to top,var(--night),transparent);pointer-events:none}
+ .films{padding:6px 20px 20px;min-height:0;z-index:0;display:block}.films::before{display:none}.films ul,[dir=rtl] .films h1{width:100%}.films li a{padding:14px 0}.films li b{font-size:clamp(20px,5.7vw,40px);text-wrap:balance}.films li span{font-size:16px}.films h1{margin:0 0 12px}
+ .films .ft{margin-top:30px;max-width:none}
+ .films li:last-child{padding-bottom:max(0px,calc(100svh - 95.6vw - 330px))}
+}

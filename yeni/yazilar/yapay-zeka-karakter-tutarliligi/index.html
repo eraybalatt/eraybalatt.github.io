@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="robots" content="noindex, nofollow, noarchive" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Yapay Zekâda Karakter Tutarlılığı: Önce Karakter Sayfası</title>
+<meta name="description" content="Yapay zekâ sahnelerinde karakter neden her seferinde değişiyor, nasıl sabitlenir: karakter sayfası yöntemi, kilitli referans kare ve kıyafet varyantları." />
+<meta name="theme-color" content="#0e1c22" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Eray Balat" />
+<meta property="og:title" content="Yapay zekâda karakter tutarlılığı: önce karakter sayfası" />
+<meta property="og:description" content="Yapay zekâ sahnelerinde karakter neden her seferinde değişiyor, nasıl sabitlenir: karakter sayfası yöntemi, kilitli referans kare ve kıyafet varyantları." />
+<meta property="og:url" content="https://eraybalat.com/yeni/yazilar/yapay-zeka-karakter-tutarliligi/" />
+<meta property="og:image" content="https://eraybalat.com/yeni/avlu/og/home-1.jpg" />
+<meta property="og:locale" content="tr_TR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:creator" content="@documenteray" />
+<link rel="icon" type="image/svg+xml" href="/yeni/favicon.svg?v=5" />
+<link rel="apple-touch-icon" href="/yeni/apple-touch-icon.png?v=5" />
+
+<link rel="preload" href="/yeni/fonts/archivo-wide-500-latin-tr.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/yeni/fonts/archivo-400-latin-tr.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/yeni/assets/look-sub-cini.css?v=388d74" />
+</head>
+<body>
+<a href="#main" class="skip-link">İçeriğe geç</a>
+<!--bar--><header class="bar"><a class="brand" href="/yeni/tr/"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M0 0H32V22H27V16.62A14.08 14.08 0 0 0 16 2.88A14.08 14.08 0 0 0 5 16.62V22H0Z"/><path fill-opacity=".3" d="M0 24H32V28H0ZM0 30H32V32H0Z"/><path class="lt" d="M5 24H27V28H5ZM5 30H27V32H5Z"/></svg><span><b>Eray Balat</b> <small>Citrine Studio</small></span></a><nav class="links" aria-label="Ana menü"><a class="fl" href="/yeni/tr/films/">Filmler</a><a class="st" href="/yeni/tr/#studio">Stüdyo</a><details class="lang"><summary aria-label="Dil"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.5 2.5 3.8 5.6 3.8 9.2s-1.3 6.7-3.8 9.2c-2.5-2.5-3.8-5.6-3.8-9.2s1.3-6.7 3.8-9.2"/></svg></summary><div><a href="/yeni/" hreflang="en" lang="en">English</a><a href="/yeni/yazilar/yapay-zeka-karakter-tutarliligi/" aria-current="true" lang="tr">Türkçe</a></div></details><a class="b" href="/yeni/tr/#contact"><span class="l">Projenizi anlatın</span><span class="s">Bize yazın</span></a></nav></header><script type="module" src="/yeni/avlu/bar.js"></script><!--/bar-->
+<main id="main" tabindex="-1" class="wrap">
+  <article>
+  <p class="eyebrow">Yazılar</p>
+  <h1>Karakter tutarlılığı: kahraman kareden önce karakter sayfası</h1>
+  <p class="lede">Bir yapay zekâ kadrosunun sahneler arasında dağılıp dağılmayacağı, ilk etkileyici kare üretilmeden önce belli olur.</p>
+  <p class="meta">Eray Balat · 3 Eylül 2026 · 6 dakika</p>
+  <hr />
+<p>Bir yapay zekâ kadrosunun sahneler arasında dağılıp dağılmayacağı, ilk etkileyici kare üretilmeden önce belli olur. Aşağıdakiler ilk yaptığım şeyler, ve atladığımda ne bozulduğu.</p>
+<p>Örnekler üç günde kurduğum bir kapsül kampanyadan: iki sentetik oyuncu, altı ürün, üç film. İş tek bir board üzerinde, klasör olarak değil <strong>graf</strong> olarak durdu. Üstte altı ürün paneli, ortada iki karakter paneli ve kıyafet varyantları, altta üç image-to-video zinciri. Karakter panellerinin altındaki her şey onlardan türedi. Hiçbiri bir insanı tarif ederek yapılmadı.</p>
+<h2>Önce ne bozuluyor</h2>
+<p>Bir kampanyayı kurmanın sezgisel yolu kare kare ilerlemektir. Bir sahne düşün, prompt yaz, üret, sonrakine geç. Tek görselde çalışır. On ikide çöker.</p>
+<p>Sebep basit: her üretim bağımsız bir örnektir ve modelin bir öncekine dair hafızası yoktur. Elinizde tarifinize belli belirsiz uyan on iki çekici yabancı olur.</p>
+<h2>Uzun prompt işi kötüleştirir</h2>
+<p>İlk refleks promptu uzatmaktır. Yüz hakkında daha çok şey, saç, çene hattı, göz rengi. Bu işi düzeltmez, bozar.</p>
+<p>Metin bir yüzün <strong>kayıplı</strong> tarifidir. Size aynı okunan iki prompt, model için iki ayrı insandır. Yeniden tarif ettiğiniz her özellik, modele yeniden yorumlama izni verdiğiniz bir özelliktir.</p>
+<p>Yani karakteri tarif etmeyi bırakın. Bir karaktere <strong>işaret edin</strong>.</p>
+<h2>Karakter sayfası</h2>
+<p>O board'da üretilen ilk şey bir sahne değildi. Bir karakter sayfasıydı: aynı kişi, birkaç açı, nötr duruş, düz ışık, sade zemin. Her oyuncu için bir tane.</p>
+<p>Bu sayfalar bilerek sıkıcıdır ve <strong>sıkıcılık işin yükünü taşıyan kısımdır</strong>. Dramatik ışıkta üretilmiş bir sayfa, o ışığı altındaki her kareye gömer; sonra projenin geri kalanını, daha ortada sahne yokken verdiğiniz bir ışık kararıyla boğuşarak geçirirsiniz.</p>
+<p>Bir sayfadan istediğiniz şey şudur: kişi hakkında maksimum bilgi, herhangi bir duruma dair minimum bilgi.</p>
+<p>Atlarsanız sonradan işaret edecek bir şeyiniz olmaz. Bunun yerine en sık görülen çözüm, iyi bir kahraman kareyi referansa terfi ettirmektir. Ama o karenin içinde zaten bir ruh hali, bir anahtar ışık ve bir kostüm vardır, ve sonraki her varyant sahne istese de istemese de üçünü birden miras alır.</p>
+<h2>Sonra tek bir kareyi kilitleyin</h2>
+<p>Sayfa kimliği verir, kareyi vermez. İkinci adım, o sayfadan üretilen kareler arasından <strong>bir tanesini</strong> seçip kilitlemektir: bundan sonra her şey buna referans verecek.</p>
+<p>Buradaki disiplin seçimdedir. İyi görünen kareyi değil, en çok bilgi taşıyan kareyi seçin. Yüz net, ışık okunabilir, poz nötr. O kare artık projenin sözleşmesidir.</p>
+<h2>Kıyafet ve varyantlar</h2>
+<p>Kıyafet değişimi karakteri yeniden üretmek değildir. Kilitli kareden türetilen ayrı bir daldır. Her varyant aynı referansa bağlanır, birbirine değil.</p>
+<p>Varyantı varyanttan türetirseniz hata birikir. Üç adım sonra elinizde ilk karakterin uzak bir akrabası olur. Ağaç hep aynı kökten dallanmalı.</p>
+<h2>Tutarlılık ne değildir</h2>
+<p>İki şeyi ayırmak lazım.</p>
+<p><strong>Tutarlılık çeşitlilik değildir.</strong> Üç filmden galeri için on sekiz kare çıktı, sekizi yayımlandı. Elenen on kare kötü değildi; birbirini tekrar ediyordu. Kilitli bir kimlik, aynı ifadeyi on kez üretmeyi de kolaylaştırır.</p>
+<p><strong>Tutarlılık oyunculuk da değildir.</strong> Kare kare taradığım bir AI tenis çekimi setinde topun rakete değdiği tek bir kare yoktu. Model vuruş öncesini ve sonrasını üretiyor, temas anını sessizce atlıyordu. Yüz mükemmel sabit kalabilir ve sahne yine de oynamayabilir. Orada çözüm modelde değil kurgudadır: kes, yaklaş, modelin yapamadığı anın etrafından dolaş.</p>
+<div class="callout"><p>Bir yüzü sabitlemek zor kısım değil. Zor kısım, sabitlediğiniz yüzün bir şey anlatması.</p></div>
+  </article>
+  <div class="tail">
+    <p><strong>Eray Balat</strong>, Kayseri’deki Citrine Studio’nun yönetmeni. Stüdyo; kamera, 3D ve yapay zekâyla mekân, üniversite ve marka filmleri yapıyor.</p>
+    <p><a href="/yeni/yazilar/">Diğer yazılar</a> · <a href="/yeni/yapay-zeka-reklam-filmi/">Yapay zekâ ile reklam filmi</a> · <a href="/yeni/tr/flawless/">FLAWLESS belgeseli</a> · <a href="/yeni/sss/">Bize yazmadan önce</a></p>
+    <p>Bize yazın: <a href="mailto:eray@eraybalat.com">eray@eraybalat.com</a></p>
+  </div>
+</main>
+<!--foot--><footer class="ft"><a href="/yeni/tr/films/">Tüm filmler</a><a href="/yeni/yapay-zeka-reklam-filmi/">Hizmetler</a><a href="/yeni/sss/">Sorular</a><a href="https://www.instagram.com/documenteray/" target="_blank" rel="me noopener">Instagram</a><a href="https://www.linkedin.com/in/eraybalat/" target="_blank" rel="me noopener">LinkedIn</a><span class="sp"></span><a href="/yeni/gizlilik/">Gizlilik</a><span>© 2026 Citrine Studio, Kayseri</span></footer><!--/foot-->
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4e23e795ac2a4578be43001c45acbf74", "spa": false}'></script>
+</body>
+</html>

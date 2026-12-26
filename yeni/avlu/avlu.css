@@ -1,0 +1,88 @@
+/* Avlu: ana sayfa (once base.css). Iki hal: gece = filmler, safak = yazilar; ikisi de ayni binanin uzerinde. */
+/* sahne */
+#stage{position:fixed;inset:0;height:100vh;height:100lvh;background:var(--night);overflow:hidden;transition:opacity .26s linear}
+#stage canvas,#stage .still,#stage .still img{position:absolute;inset:0;width:100%;height:100%;display:block}
+#stage .still img{object-fit:cover}
+#stage .still{opacity:0;transition:opacity .9s linear}#stage .still.show{opacity:1}
+#stage canvas{opacity:0;transition:opacity .7s linear}.gl #stage canvas{opacity:1}
+main{position:relative;z-index:2}
+.cut #stage,.cut .cap,.cut .paper{opacity:0!important}.paper{transition:opacity .26s linear}
+
+/* duraklar */
+.stop{position:relative;height:124vh;height:124svh}#moon{height:146vh;height:146svh}#iletisim{height:204vh;height:204svh}.stop.last{height:760vh;height:760svh}
+.cap{position:sticky;top:0;height:100vh;height:100svh;width:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:0 var(--side) calc(clamp(28px,5.4vh,60px) + var(--kb,0px));pointer-events:none}
+.js .cap{position:fixed;left:0}
+.cap::before{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:64%;background:linear-gradient(to top,rgba(5,5,6,.76),rgba(5,5,6,.44) 40%,transparent);-webkit-mask-image:linear-gradient(to right,#000 24%,transparent 70%);mask-image:linear-gradient(to right,#000 24%,transparent 70%)}
+.cap>*{pointer-events:auto}.cap.off,.cap.off>*{pointer-events:none}/* gorunmeyen duragin yazisi gizlenmez, yalniz saydamdir: klavye ve ekran okuyucu butun filmlere ulasir */.js .cap.off::before{display:none}
+h2{letter-spacing:-.022em;line-height:1.08}
+h1{font-size:clamp(38px,4vw,64px);letter-spacing:-.024em;line-height:1.07}h1 span{display:block}
+.cap h2{font-size:clamp(31px,3.3vw,52px)}.cap h2:focus{outline:0}
+.cap .for{margin-top:12px;color:var(--ink);text-wrap:pretty}
+.cap p.t{margin-top:12px;color:var(--dim);max-width:31em;text-wrap:pretty}
+.cap p.for+.t{margin-top:2px}#top p.t{max-width:46em;text-wrap:balance}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}
+.hint{font-size:15px;color:var(--dim);margin-inline-start:12px}.hint .ht{display:none}
+.cap .soon{font-weight:500;color:var(--gold)}.cap a.lk{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.24em;text-decoration-color:rgba(244,239,230,.5);white-space:nowrap}.cap a.lk:hover{text-decoration-color:currentColor}
+#here .cap::before{height:76%;background:linear-gradient(to top,rgba(5,7,9,.90),rgba(5,7,9,.74) 34%,rgba(5,7,9,.30) 66%,transparent);-webkit-mask-image:linear-gradient(to right,#000 40%,transparent 88%);mask-image:linear-gradient(to right,#000 40%,transparent 88%)}
+/* sagdan sola yazida sahne ayni kalir: yazi solda, kendi icinde sagdan baslar */
+[dir=rtl] .cap,[dir=rtl] .tools{direction:ltr}[dir=rtl] .cap>*{direction:rtl;text-align:right;width:min(max(46vw,420px),640px,100%)}[dir=rtl] .cap p.t{max-width:none}
+html{scroll-padding-top:0}.stop,.stop>.at{scroll-margin-top:-12vh;scroll-margin-top:-12svh}
+.stop:focus{outline:0}.sn{display:none}
+/* karanlik kemere yazilan ad */
+#yours h2{max-width:min(16em,49vw)}
+#nform input{width:min(21em,74vw);min-height:46px;padding:0 17px;border:0;border-radius:14px;background:rgba(12,11,9,.62);box-shadow:inset 0 0 0 1px rgba(244,239,230,.42);font-size:17px}#nform input::placeholder{color:rgba(244,239,230,.72);opacity:1}#nform input:focus{outline:2px solid var(--gold);outline-offset:0}
+
+/* ses ve hareket */
+.tools{position:fixed;z-index:9;right:calc(var(--side) - 12px);bottom:clamp(18px,4.2vh,48px);display:flex;gap:2px;transition:opacity .4s}.dawn .tools,.playing .tools{opacity:0;pointer-events:none;visibility:hidden}
+.tools button{appearance:none;border:0;background:none;width:44px;height:44px;display:grid;place-items:center;cursor:pointer;opacity:.78;border-radius:50%}.tools button:hover{opacity:1}.tools button{position:relative}.tools button span{white-space:nowrap;position:absolute;right:42px;top:50%;transform:translateY(-50%);font-size:15px;line-height:1;opacity:0;transition:opacity .4s;pointer-events:none;text-shadow:0 0 8px rgba(0,0,0,.8)}[data-at="0"] .tools button span,.tools button:hover span,.tools button:focus-visible span{opacity:1}
+.pv{display:flex;align-items:center;gap:14px;height:44px;margin:0 12px 0 0;font-size:14px;color:rgba(244,239,230,.8);font-variant-numeric:tabular-nums;white-space:nowrap;opacity:0;pointer-events:none;text-shadow:0 0 6px rgba(0,0,0,.8)}.pv b{font-weight:500;color:var(--ink)}.pv span:empty{display:none}.pv.on~#sound span{visibility:hidden}.no-gl .pv{display:none}
+.tools svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px rgba(0,0,0,.7))}
+.tools .p2,.tools .on .p1,.tools .w,.tools .on .x{display:none}.tools .on .p2,.tools .on .w{display:block}
+
+/* safak: yazilar binanin duvarinda. Altligi olmayan cihazda (JS ya da kare yoksa) zemin duz mavi saat rengi */
+.paper{position:relative;z-index:3;color:var(--ink);background:var(--dusk);scroll-margin-top:max(96px,15vh);margin-top:-14vh;margin-top:-14svh}
+.js .paper{background:none}
+html:not(.js) .paper{margin-top:0;padding-top:12vh}
+.in{padding:0 var(--side) 0;max-width:1500px;margin:0 auto;min-height:100vh}
+.paper h2{font-size:clamp(44px,6.4vw,104px);letter-spacing:-.034em;line-height:1}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,7vw,120px);margin-top:clamp(32px,6vh,64px);align-items:start}
+.lead{font-size:clamp(19px,1.55vw,24px);line-height:1.42;letter-spacing:-.01em;max-width:25em;text-wrap:pretty}
+.steps{margin-top:clamp(32px,6vh,60px);border-bottom:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:minmax(8.6em,.62fr) 1fr;gap:4px 24px;padding:17px 0;border-top:1px solid var(--line);align-items:baseline}
+.steps h3,.rows h3{font-size:clamp(18px,1.35vw,21px);letter-spacing:-.012em;line-height:1.3}.steps p,.rows p{color:rgba(244,239,230,.88);text-wrap:pretty}
+form#cform{display:grid;gap:16px}#cform input,#cform textarea,#cform .say{scroll-margin:110px 0 60px}#cform label{display:grid;gap:7px;font-size:15px}
+#cform input,#cform textarea{width:100%;border:0;border-radius:14px;background:rgba(7,15,19,.58);box-shadow:inset 0 0 0 1px rgba(244,239,230,.34);padding:14px 16px;font-size:17px;min-height:52px}#cform textarea{min-height:128px;resize:vertical;line-height:1.45}
+#cform input:focus,#cform textarea:focus{outline:2px solid var(--gold);outline-offset:0;background:rgba(7,15,19,.78)}#cform .b{justify-self:start;min-height:52px;padding:0 26px;font-size:17px}
+.promise{line-height:1.45;max-width:33em;text-wrap:pretty}
+.note{font-size:15px;color:rgba(244,239,230,.92);line-height:1.5}#cform i{font-style:normal;font-weight:400;opacity:.86}
+#cform .err{font-weight:400;font-size:15px;line-height:1.35;color:#ffc36b}#cform [aria-invalid=true]{box-shadow:inset 0 0 0 2px #ffc36b}
+#cform .say{line-height:1.45}#cform .say:empty{display:none}#cform .say:focus{outline:0}#cform button[aria-disabled=true]{opacity:.55;cursor:default}
+#cform.done>:not(.say){display:none}#cform.done .say{font-size:clamp(20px,1.7vw,26px);letter-spacing:-.01em;overflow-wrap:anywhere}
+#sent{display:none}#sent:target{display:block;margin-top:20px;font-size:clamp(20px,1.7vw,26px)}#sent:focus{outline:0}
+.rows{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px clamp(32px,7vw,120px);padding:clamp(24px,4vh,38px) 0;border-top:1px solid var(--line);scroll-margin-top:120px;align-items:baseline}
+.two+.rows{margin-top:clamp(90px,16vh,170px)}.rows:focus,.paper:focus{outline:0}.rows .go2{display:flex;flex-wrap:wrap;gap:4px 26px}
+.rows p{font-size:clamp(17px,1.25vw,19px);line-height:1.5;max-width:34em}.rows p+p{margin-top:12px}.rows b{font-weight:500;color:var(--ink)}.rows blockquote{margin:0;max-width:34em}.rows blockquote+blockquote{margin-top:22px}.rows blockquote footer{margin-top:5px;font-size:clamp(15px,1.05vw,16px);line-height:1.45;color:rgba(244,239,230,.88)}
+.paper .ft{margin-top:clamp(70px,13vh,140px);padding:0 0 clamp(18px,3.4vh,34px)}
+
+@media (max-width:960px){.bar{grid-template-columns:1fr auto}.arches{display:none}}
+@media (max-width:760px),(max-aspect-ratio:85/100){
+ h1{font-size:clamp(28px,8.7vw,60px);line-height:1.08}.cap h2{font-size:clamp(27px,8vw,52px);line-height:1.1}.cap .b .l,.paper .b .l{display:inline}.cap .b .s,.paper .b .s{display:none}
+ .cap{padding-bottom:calc(max(26px,env(safe-area-inset-bottom)) + var(--kb,0px))}.cap::before{height:58%;-webkit-mask-image:none;mask-image:none;background:linear-gradient(to top,rgba(5,5,6,.88),rgba(5,5,6,.6) 46%,transparent)}
+ #yours .cap::before{height:52%;background:linear-gradient(to top,rgba(5,5,6,.94),rgba(5,5,6,.84) 72%,transparent)}
+ .paper .ft .sp{flex:1 0 100%;height:0;margin:-14px 0}.hint{margin-inline-start:0}.row{gap:9px;margin-top:16px}.row .b{padding:0 18px}
+ .two,.rows{grid-template-columns:minmax(0,1fr)}.steps li{grid-template-columns:1fr}.paper{scroll-margin-top:104px}
+ .tools{right:8px;bottom:auto;top:calc(66px + env(safe-area-inset-top));flex-direction:column}.pv{position:fixed;left:var(--side);top:calc(66px + env(safe-area-inset-top));margin:0;font-size:13px;gap:12px}
+ #nform input{width:100%}#yours h2{max-width:none}
+}
+@media (max-aspect-ratio:85/100){
+ .stop{height:110vh;height:110svh}#moon{height:128vh;height:128svh}#iletisim{height:150vh;height:150svh}.stop.last{height:520vh;height:520svh}
+ html.gl:not(.dawn){scroll-snap-type:y proximity}.stop{scroll-snap-align:start;scroll-snap-stop:always}.stop,.stop>.at{scroll-margin-top:-5svh}
+ .stop.last{scroll-snap-align:none}html.gl:not(.dawn) .sn{display:block;position:absolute;left:0;width:1px;height:1px;top:calc(var(--p)*420svh);scroll-snap-align:start;scroll-snap-stop:always}
+}
+@media (hover:none){.hint .hm{display:none}.hint .ht{display:inline}}
+/* 3D yoksa ucus da yok: son bolum kisa */
+.no-gl .stop.last{height:330vh;height:330svh}.no-gl #moon,.no-gl #iletisim{height:124vh;height:124svh}
+@media (max-aspect-ratio:85/100){.no-gl .stop.last{height:270vh;height:270svh}.no-gl #moon,.no-gl #iletisim{height:110vh;height:110svh}}
+/* cok buyutulmus sayfa (%400): yazi sabit durmaz, sayfayla akar; hicbir cumle kesilmez */
+@media (max-width:560px) and (max-height:300px){.stop,#moon,#iletisim,.no-gl #moon,.no-gl #iletisim{height:auto}.js .cap{position:relative;height:auto;min-height:100svh;padding:84px 58px 26px var(--side)}.js:not(.playing) .cap{opacity:1!important;transform:none!important}.cap::before,.js .cap.off::before,#yours .cap::before{display:block;height:100%;background:rgba(5,5,6,.74);-webkit-mask-image:none;mask-image:none}.cap.off>*{pointer-events:auto}.hint,.tools button span{display:none}}
+@media (max-height:520px) and (orientation:landscape){.cap h2{font-size:26px}h1{font-size:30px}.cap p.t{font-size:15px;margin-top:6px}.row{margin-top:10px}.cap .for{margin-top:6px;font-size:15px}}
