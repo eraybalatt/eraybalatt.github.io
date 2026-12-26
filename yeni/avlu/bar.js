@@ -18,6 +18,6 @@ export const say = SAY[document.documentElement.lang.slice(0, 2)] || SAY.en;
 document.querySelectorAll('a[target=_blank]').forEach(a => { const s = document.createElement('span'); s.className = 'sr'; s.textContent = ' (' + say[2] + ')'; a.append(s); });
 // Dil menusu: disari tiklayinca ya da Escape ile kapanir. Menu bu dosya olmadan da acilir.
 const l = document.querySelector('.bar .lang');
-if (l) { document.addEventListener('click', e => { if (l.open && !l.contains(e.target)) l.open = false; }); l.addEventListener('keydown', e => { if (e.key === 'Escape' && l.open) { l.open = false; l.querySelector('summary').focus(); } }); }
+if (l) { document.addEventListener('click', e => { if (l.open && !l.contains(e.target)) { l.open = false; e.stopPropagation(); /* menuyu kapatan tiklama arkadaki filmi acmasin */ } }); l.addEventListener('keydown', e => { if (e.key === 'Escape' && l.open) { l.open = false; l.querySelector('summary').focus(); } }); }
 // Sayfa oturdu: renk ve opaklik gecisleri bundan sonra calisir (base.css, html:not(.on)).
 const r = document.documentElement, on = () => r.classList.add('on'); getComputedStyle(document.body).color; requestAnimationFrame(() => requestAnimationFrame(on)); setTimeout(on, 400);

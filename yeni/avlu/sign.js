@@ -6,9 +6,12 @@ const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), FONT = s => `500 ${
 // Arapca, Ibranice, Hint yazilari, Tay, birlesen isaretler, resim harfler: harf harf cizilirse bozulur
 const whole = s => /[\u0590-\u08ff\u0900-\u0eff\ufb1d-\ufdff\ufe70-\ufefc\u200d]|\p{M}|\p{Extended_Pictographic}/u.test(s), rtl = s => /[\u0590-\u08ff\ufb1d-\ufdff\ufe70-\ufefc]/.test(s);
 document.fonts?.load?.('500 80px Archivo').then(() => { layout(); }, () => { });
-function layout() { // bir satira sigmiyorsa iki satir; harfler kemerin genisligini asmaz
-  const fit = L => { let s = 96; for (; s > 26; s -= 2) { g.font = FONT(s); if (L.every(x => g.measureText(x).width <= 372)) break; } return s; };
-  const w = text.split(' ').filter(Boolean); let best = [text], bs = fit(best); if (w.length > 1 && bs < 74) for (let i = 1; i < w.length; i++) { const L = [w.slice(0, i).join(' '), w.slice(i).join(' ')], s = fit(L); if (s > bs + 6) { best = L; bs = s; } } lines = best; size = bs; dirty = true; }
+function layout() { // bir satira sigmiyorsa iki, cok uzunsa uc satir; harfler kemerin genisligini hicbir zaman asmaz
+  const fit = L => { g.font = FONT(96); return Math.max(12, Math.min(96, 2 * Math.floor(48 * 372 / Math.max(1, ...L.map(x => g.measureText(x).width))))); };
+  const w = text.split(' ').filter(Boolean), n = w.length, bit = (a, b) => w.slice(a, b).join(' '); let best = [text], bs = fit(best);
+  const pick = A => { let b, t = 0; for (const L of A) { const s = fit(L); if (s > t) { b = L; t = s; } } if (t > bs + 6 || (bs < 26 && t > bs)) { best = b; bs = t; } };
+  if (n > 1 && bs < 74) pick(w.slice(1).map((_, i) => [bit(0, i + 1), bit(i + 1)])); if (n > 2 && bs < 44) pick(w.slice(1, -1).flatMap((_, i) => w.slice(i + 2).map((_, k) => [bit(0, i + 1), bit(i + 1, i + 2 + k), bit(i + 2 + k)])));
+  lines = best; size = bs; dirty = true; }
 // tek harfin yanisi: once titrer, sonra oturur
 const glow = (age, k) => age < 0 ? 0 : age > .7 ? 1 : cl(age / .7) * (.45 + .55 * Math.abs(Math.sin(age * 38 + k * 1.7)));
 function flame(x, y, t) { // kucuk alev: yalniz mesaj gittikten sonra

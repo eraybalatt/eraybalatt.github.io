@@ -1,7 +1,7 @@
 // Proje sayfasi: kemerde once duran kare, sonra filmin sessiz dongusu; yansimasi suya ayni videodan cizilir. Izle dugmesi ortak oynaticiyi acar. Eski #s-... baglantilari ilgili adimi acar.
 import { play, player, frozen, pauser } from './player.js';
 const $ = q => document.querySelector(q), v = $('.arch .a video'), r = $('.arch .r'), calm = matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData; let seen = false, still = frozen();
-const go = () => { if (v?.src && seen && !still && !document.documentElement.classList.contains('playing')) v.play().catch(() => { }); };
+const go = () => { if (v?.src && seen && !still && !document.documentElement.classList.contains('playing')) v.play().catch(e => { if (e.name === 'NotAllowedError') addEventListener('touchend', go, { once: true }); }); }; // dusuk guc modunda film ilk dokunusla baslar
 document.querySelectorAll('[data-film],[data-yt]').forEach(b => b.addEventListener('click', ev => { if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return; ev.preventDefault(); player.classList.toggle('subs', b.dataset.subs != null); play(b, () => v?.pause(), go); }));
 const name = h => { try { return decodeURIComponent(h); } catch { return h; } }, open = () => { const d = location.hash.length > 1 && document.getElementById(name(location.hash.slice(1))), L = []; for (let s = d && d.closest('.step'); s; s = s.parentElement.closest('.step')) L.push(s); if (L.some(s => !s.open)) { L.forEach(s => { s.open = true; }); d.scrollIntoView(); } }; addEventListener('hashchange', open); open();
 // telefonda kemer ve yazi ilk ekrana sigar (case.css). Yazi cok buyutulmusse sinir kalkar, metin alttaki bolume binmez

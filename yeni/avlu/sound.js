@@ -5,7 +5,7 @@
 
 const FILM = { // len: dongunun boyu (sn). Dosyada dongunun basinda ve sonunda PAD kadar tekrar var: AAC boslugu dikise hic denk gelmez.
   moon: { x: 25.5, y: 25, z: 3, len: 711112 / 44100, vol: .78 },
-  a175: { x: 16.1, y: 21.8, z: 2, len: 588000 / 44100, vol: .8 },
+  a175: { x: 16.1, y: 21.8, z: 2, len: 388080 / 44100, vol: .8 },
   iletisim: { x: 16.1, y: 16.55, z: 2, len: 429975 / 44100, vol: 1.12 },
   gevher: { x: 35.6, y: 22.4, z: 2, len: 510825 / 44100, vol: .7 }
 };
@@ -59,6 +59,14 @@ function court(ctx) {
   return b;
 }
 
+// film makinesi: saniyede 24 tirnak vurusu, aralarda perde, motorun ugultusu ve seridin hisirtisi. Iki saniyelik dongu, dikissiz.
+function machine(ctx) {
+  const r = ctx.sampleRate, n = 2 * r, b = ctx.createBuffer(1, n, r), o = b.getChannelData(0), g = dice(24); let l = 0, h = 0;
+  for (let i = 0; i < n; i++) { const t = i / r; l += .42 * (g() * 2 - 1 - l); h += .12 * (l - h); o[i] = (l - h) * .035 * (.8 + .2 * Math.sin(TAU * 2 * t)) + .030 * Math.sin(TAU * 100 * t) + .016 * Math.sin(TAU * 200 * t + .7) + .007 * Math.sin(TAU * 300 * t + 2); }
+  for (let j = 0; j < 96; j++) { const at = Math.round(j / 48 * r + (g() - .5) * .0012 * r), a = (j & 1 ? .34 : 1) * (.82 + .36 * g()), f = j & 1 ? 2600 : 1750; for (let i = 0; i < .022 * r; i++) { const t = i / r; o[(at + i + n) % n] += a * (.10 * Math.sin(TAU * f * t) * Math.exp(-t / .0022) + .085 * (g() * 2 - 1) * Math.exp(-t / .0016) + .11 * Math.sin(TAU * 235 * t) * Math.exp(-t / .007)); } }
+  return b;
+}
+
 // damla: suya degen kisa tik, hemen ardindan suyun altinda kalan hava kabarcigi. Kabarcik kuculurken perdesi yukselir.
 function drops(ctx) { // [ilk perde, ikinci kabarcigin gecikmesi (0: yok)] buyukten kucuge
   const r = ctx.sampleRate, rnd = dice(7), kinds = [[455, .036], [520, .029], [590, 0], [640, .041], [720, .024], [815, .033]], RISE = .524, k1 = 1 - Math.exp(-TAU * 5200 / r), k2 = 1 - Math.exp(-TAU * 700 / r);
@@ -105,8 +113,8 @@ export function sound(base = './', opt = {}) { // opt.ctx: yalniz cevrimdisi olc
     const soft = ctx.createWaveShaper(), curve = new Float32Array(2049); for (let i = 0; i < 2049; i++) { const x = (i - 1024) / 1024, a = Math.abs(x), k = .42, top = .66; curve[i] = Math.sign(x) * (a < k ? a : k + (top - k) * Math.tanh((a - k) / (top - k))); } soft.curve = curve; soft.oversample = '2x'; soft.connect(ctx.destination); // emniyet: -3,6 dBFS ustune cikamaz, normalde hic degmez
     const sw = gain(0, soft), duck = gain(1, sw), hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 38; hp.Q.value = .6; hp.connect(duck);
     const lid = low(19000, hp), room = ctx.createConvolver(); room.normalize = false; room.buffer = court(ctx); const back = gain(1, lid); room.connect(back);
-    const film = gain(1, lid), wetFilm = gain(1, room), drop = gain(1, lid), wetDrop = gain(1, room), airG = gain(0, lid), windG = gain(0, hp), birdG = gain(0, hp), birdWet = gain(0, room);
-    return { sw, duck, lid, film, wetFilm, drop, wetDrop, airG, windG, birdG, birdWet, gain, low, drops: drops(ctx) };
+    const film = gain(1, lid), wetFilm = gain(1, room), drop = gain(1, lid), wetDrop = gain(1, room), airG = gain(0, lid), windG = gain(0, hp), birdG = gain(0, hp), birdWet = gain(0, room), reel = gain(0, lid), reelWet = gain(.35, room); reel.connect(reelWet);
+    return { sw, duck, lid, film, wetFilm, drop, wetDrop, airG, windG, birdG, birdWet, reel, gain, low, drops: drops(ctx) };
   }
   const loop = (buf, out, at = 0) => { const s = ctx.createBufferSource(); s.buffer = buf; s.loop = true; s.connect(out); s.start(0, at); return s; };
   function pan(out) { if (ctx.createStereoPanner) { const p = ctx.createStereoPanner(); p.connect(out); return { in: p, set: (v, tc) => to(p.pan, v, tc) }; } const m = ctx.createChannelMerger(2), i = ctx.createGain(), l = ctx.createGain(), r = ctx.createGain(); i.connect(l); i.connect(r); l.connect(m, 0, 0); r.connect(m, 0, 1); m.connect(out); return { in: i, set: (v, tc) => { to(l.gain, Math.cos((v + 1) * Math.PI / 4), tc); to(r.gain, Math.sin((v + 1) * Math.PI / 4), tc); } }; }
@@ -177,6 +185,11 @@ export function sound(base = './', opt = {}) { // opt.ctx: yalniz cevrimdisi olc
       let out = G.drop; if (ctx.createStereoPanner) { out = ctx.createStereoPanner(); out.pan.value = q.side * .8; out.connect(G.drop); } p.connect(out); s.start(now); s.onended = () => { [s, far, p, w].forEach(n => n.disconnect()); if (out !== G.drop) out.disconnect(); };
     },
     scene(name) { if (!SCENE[name] || name === where) return; where = name; if (G) { mood(); extra(name); } },
+    room(v) { if (!G) return; v = cl(+v || 0); if (v > 0 && !G.runs) { G.runs = true; loop(machine(ctx), G.low(4600, G.reel)); } if (G.runs) to(G.reel.gain, .42 * v, .22); }, // salonda film makinesinin yakinligi
+    cut(key, a, b) { // salonda kaydirmayla ilerleyen film: sesi de olaylariyla, parca parca calinir (saniye a..b)
+      const f = films[key], n = f && f.node; if (!active || !G || !n || ctx.state !== 'running') return; const now = ctx.currentTime, d = b - a, s = ctx.createBufferSource(), g = ctx.createGain(), w = ctx.createGain(), v = f.vol * .56;
+      s.buffer = n.buf; w.gain.value = .28; g.gain.setValueAtTime(0, now); g.gain.linearRampToValueAtTime(v, now + .008); g.gain.setValueAtTime(v, now + d * .6); g.gain.linearRampToValueAtTime(0, now + d); s.connect(g); g.connect(G.film); g.connect(w); w.connect(G.wetFilm); s.start(now, PAD + a, d + .02); s.onended = () => { [s, g, w].forEach(x => x.disconnect()); };
+    },
     duck(amount) { low = cl(+amount || 0); if (G) mood(); }
   };
   return api;
