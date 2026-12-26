@@ -77,7 +77,7 @@ window.EB = {
     "fd.world": "Her planda tek bir dünya: hilal altında dağlar, beyaz bir at ve <b>derinin üstüne işlenmiş aynı manzara</b>.",
     "ab.bio": "Erciyes Üniversitesi'nde sinema okuyorum. Filmlerimin çoğu üretilmiş görüntüden kuruluyor; asıl iş onu tek bir film gibi bir arada tutmak. Kurgu, ses, renk ve müzik evde bitiyor.",
     "ab.tools": "Nano Banana · Kling · Seedance · Flora · Firefly · Topaz · ElevenLabs · Suno · Premiere Pro · After Effects · Photoshop",
-    "ab.suno": "Suno'da <b>5.500'den fazla şarkı</b>. Suno Ambassador, 2025.",
+    "ab.suno": "Suno'da <b>5.500'den fazla şarkı</b>.",
     "ab.clients": "TennisCut · Novora · Konfuse",
 
     "mk.what": "Sekiz köşeli bir Selçuklu yıldızı: sekiz kez birbirinin üstünden ve altından geçen bir kare ve bir eşkenar dörtgen. Kayseri'deki Selçuklu taş işçiliğinde bu yıldızlar her yerde.",

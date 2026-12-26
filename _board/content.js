@@ -77,7 +77,7 @@ window.EB = {
     "fd.world": "One world in every shot: mountains under a crescent moon, a white horse, and <b>the same landscape embroidered on the leather</b>.",
     "ab.bio": "Cinema at Erciyes University. Most of my films are built from generated footage; the work is making it hold together as one film. Edit, sound, colour and score are finished in house.",
     "ab.tools": "Nano Banana · Kling · Seedance · Flora · Firefly · Topaz · ElevenLabs · Suno · Premiere Pro · After Effects · Photoshop",
-    "ab.suno": "<b>5,500+ songs</b> made on Suno. Suno Ambassador, 2025.",
+    "ab.suno": "<b>5,500+ songs</b> made on Suno.",
     "ab.clients": "TennisCut · Novora · Konfuse",
 
     "mk.what": "An eight-point Seljuk star, drawn as a square and a diamond that pass over and under each other, eight times. Stars like it run through the Seljuk stonework of Kayseri.",

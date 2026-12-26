@@ -1,6 +1,6 @@
 # Eray Balat, Citrine Studio | Complete Reference Dossier (llms-full.txt)
 
-Last updated: 2026-12-05
+Last updated: 2026-12-26
 Canonical URL: https://eraybalat.com/
 Concise index: https://eraybalat.com/llms.txt
 Direct inquiries: eray@eraybalat.com | Quote form: https://eraybalat.com/#contact
@@ -21,7 +21,7 @@ Direct inquiries: eray@eraybalat.com | Quote form: https://eraybalat.com/#contac
 ### Production Philosophy & Pipeline
 Eray Balat works **hybrid**: live-action camera shoots, Blender 3D camera-matched architecture/scenes, motion design, and generative AI, combined according to what each shot requires, directed under classical cinema craft (script, shot list, look lock, pacing, color, sound).
 - **5-step workflow**: `01 Script` → `02 Look` → `03 Motion` → `04 Sound` → `05 Finish`
-- **Orchestrated tool stack**: `fal` (APIs, agents & workflows), `Claude`, `Nano Banana`, `GPT Image`, `Kling`, `Veo`, `Seedance`, `Magnific`, `Topaz`, `ElevenLabs` (voice cloning & multilingual dubbing), `Suno` (original score; Suno Ambassador, 5,500+ tracks generated), `Blender` (3D blocking, camera solving & architectural models), `Premiere Pro`, `After Effects`.
+- **Orchestrated tool stack**: `fal` (APIs, agents & workflows), `Claude`, `Nano Banana`, `GPT Image`, `Kling`, `Veo`, `Seedance`, `Magnific`, `Topaz`, `ElevenLabs` (voice cloning & multilingual dubbing), `Suno` (original score; 5,500+ tracks generated), `Blender` (3D blocking, camera solving & architectural models), `Premiere Pro`, `After Effects`.
 
 ---
 
