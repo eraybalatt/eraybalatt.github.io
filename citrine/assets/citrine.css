@@ -149,7 +149,7 @@ figcaption{margin-top:20px;color:var(--soluk);line-height:1.45}
 .yt>div{--k:14px;background:var(--kagit);margin:20px;padding:20px 24px;max-width:27em;display:grid;gap:12px;justify-items:start;font-size:16px;line-height:1.45}
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .perde.dik{display:flex;justify-content:center;gap:14px}
-.perde.dik video{min-width:0;flex:0 1 auto;max-height:calc(100dvh - 190px);background:#000}
+.perde.dik video{flex:none;aspect-ratio:9/16;width:min((100% - (var(--n) - 1)*14px)/var(--n),(100dvh - 190px)*9/16);background:#0b0b0c}
 .acik-pencere{overflow:hidden}
 
 /* düz hâl: hareket azaltılmışsa ya da taş açılamıyorsa */
@@ -190,7 +190,7 @@ body{font-size:17px}
 .hizmet li{grid-template-columns:minmax(0,1fr) auto;gap:8px 18px;align-items:start}
 .hizmet li p{grid-column:1/-1}.hizmet li h3{align-self:center}.hizmet .buyuk{grid-area:1/2;height:62px;--k:10px}
 .duz .etiket{display:flex;flex-direction:column}
-.perde.dik{overflow-x:auto;justify-content:flex-start;scroll-snap-type:x mandatory}.perde.dik video{flex:0 0 78%;scroll-snap-align:center}
+.perde.dik{overflow-x:auto;justify-content:flex-start;scroll-snap-type:x mandatory}.perde.dik video{width:min(78%,(100dvh - 190px)*9/16);scroll-snap-align:center}
 .yt{aspect-ratio:auto;min-height:56vw}.yt>div{margin:12px}
 #pencere{padding:16px 18px 20px}
 }

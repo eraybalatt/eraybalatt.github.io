@@ -14,17 +14,20 @@
   const pen = $('#pencere'), perde = $('.perde', pen);
   const kapat = () => { perde.replaceChildren(); kok.classList.remove('acik-pencere'); hareket(); };
   pen.addEventListener('close', kapat); pen.addEventListener('click', e => { if (e.target === pen) pen.close(); });
-  for (const b of $$('[data-yt],[data-film]')) b.addEventListener('click', () => {
+  for (const b of $$('button[data-yt],button[data-film]')) b.addEventListener('click', () => {
     $('h2', pen).textContent = b.dataset.ad; $('.pen-not', pen).textContent = b.dataset.not || ''; perde.className = 'perde';
     if (b.dataset.yt) {
       const k = document.createElement('div'); k.className = 'yt'; if (b.dataset.resim) k.style.backgroundImage = `url("${b.dataset.resim}")`;
       const i = document.createElement('div'), p = document.createElement('p'), d = document.createElement('button'), a = document.createElement('a'); p.textContent = pen.dataset.yt; d.className = 'dugme'; d.textContent = pen.dataset.oynat; a.href = 'https://www.youtube.com/watch?v=' + b.dataset.yt; a.target = '_blank'; a.rel = 'noopener'; a.textContent = pen.dataset.yeni; i.append(p, d, a); k.append(i); perde.append(k);
       d.addEventListener('click', () => { const f = document.createElement('iframe'); f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0'; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = b.dataset.ad; f.referrerPolicy = 'strict-origin-when-cross-origin'; k.replaceChildren(f); f.focus(); });
     } else {
-      perde.classList.add('dik'); for (const [i, s] of b.dataset.film.split(' ').entries()) { const v = document.createElement('video'); v.controls = v.playsInline = true; v.preload = 'metadata'; const kp = (b.dataset.kapak || '').split(' ')[i]; if (kp) v.poster = kp; v.src = (yerel && s[0] === '/' ? 'https://eraybalat.com' : '') + s; v.setAttribute('aria-label', b.dataset.ad + ' ' + (i + 1)); v.addEventListener('play', () => $$('video', perde).forEach(o => o !== v && o.pause())); perde.append(v); }
+      perde.classList.add('dik'); perde.style.setProperty('--n', b.dataset.film.split(' ').length); for (const [i, s] of b.dataset.film.split(' ').entries()) { const v = document.createElement('video'); v.controls = v.playsInline = true; v.preload = 'metadata'; const kp = (b.dataset.kapak || '').split(' ')[i]; if (kp) v.poster = kp; v.src = (yerel && s[0] === '/' ? 'https://eraybalat.com' : '') + s; v.setAttribute('aria-label', b.dataset.ad + ' ' + (i + 1)); v.addEventListener('play', () => $$('video', perde).forEach(o => o !== v && o.pause())); perde.append(v); }
     }
     kok.classList.add('acik-pencere'); pen.showModal(); hareket();
   });
+
+  /* pencerelerin kapak kareleri ilk kaydırmada önceden iner, yavaş internette pencere boş açılmasın */
+  addEventListener('scroll', () => { for (const b of $$('[data-resim],[data-kapak]')) for (const s of (b.dataset.resim || b.dataset.kapak).split(' ')) { const i = new Image(); i.fetchPriority = 'low'; i.src = s; } }, { once: true, passive: true });
 
   /* ---- hareketi durdurma düğmesi: bütün döngüler tek yerden ---- */
   let dur = az; const dd = $('#dur');
