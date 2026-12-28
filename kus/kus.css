@@ -1,0 +1,96 @@
+/* Yukaridan: tek ekran. --S = levhada bir metrenin ekrandaki boyu; resim, filmler ve yazilar hep bundan olculur (levhanin olculeri: yer.css, uret.py yazar).
+   Oda, oynatici, ust cubuk ve dugme kapi.css'ten gelir; burada yalniz ilk ekran var.
+   Genis ekran: solda koyu bahce ve sozler, sagda 1206 sifahanesi. --sol: binanin bati duvari. Cok genis ekranda sagda medrese ve kumbet de gorunur. */
+#top{--ust:112px;--dip:118px;--sol:31.5vw;--sagbos:2vw;
+ --S:max(calc((100vw - var(--sol))/(var(--en) - var(--ox) + var(--bati))),min(calc((100vw - var(--sol) - var(--sagbos))/(var(--bati) + var(--kx))),calc((100svh - var(--ust) - var(--dip))/(var(--ky) + var(--ka)))));
+ --L:min(0px,calc(var(--sol) - (var(--ox) - var(--bati))*var(--S)));
+ --orta-y:calc(var(--ust) + var(--ky)*var(--S) + .5*(100svh - var(--ust) - var(--dip) - (var(--ky) + var(--ka))*var(--S)));
+ --U:max(calc(100svh - var(--boy)*var(--S)),min(0px,calc(var(--orta-y) - var(--oy)*var(--S))));
+ --b1:clamp(30px,min(3.34vw,6.4svh),66px);--b2:clamp(14px,calc(1.02*var(--S)),24px);--b3:clamp(15px,1.18vw,20px);--b4:clamp(13px,calc(.80*var(--S)),18px);}
+#kus{position:relative;height:100svh;min-height:340px;overflow:hidden;background:#051d28;isolation:isolate}
+#kus .levha{position:absolute;bottom:auto;left:var(--L);top:var(--U);width:calc(var(--en)*var(--S));height:calc(var(--boy)*var(--S))}
+#kus .arka img{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:1;pointer-events:none}
+#kus canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;opacity:0;transition:opacity .4s linear;pointer-events:none}.gl #kus canvas{opacity:1}
+/* hazir resmin vinyeti: su.js'teki egri (yanlar ve ust 1 - .38 r^2); alt kenar kararmaz, resim asagida surer. Tuval ustune gelince ortulur */
+#kus::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.095),rgba(0,0,0,.053) 12.5%,rgba(0,0,0,.024) 25%,rgba(0,0,0,.006) 37.5%,transparent 50%,rgba(0,0,0,.006) 62.5%,rgba(0,0,0,.024) 75%,rgba(0,0,0,.053) 87.5%,rgba(0,0,0,.095)),linear-gradient(rgba(0,0,0,.095),rgba(0,0,0,.053) 12.5%,rgba(0,0,0,.024) 25%,rgba(0,0,0,.006) 37.5%,transparent 50%)}
+:is(html.js:not(.duz),html.js.duz:not(.hazir)) #kus::after{background:linear-gradient(transparent 80%,rgba(5,29,40,.10) 84%,rgba(5,29,40,.35) 88%,rgba(5,29,40,.65) 92%,rgba(5,29,40,.90) 96%,#051d28),linear-gradient(90deg,rgba(0,0,0,.095),rgba(0,0,0,.053) 12.5%,rgba(0,0,0,.024) 25%,rgba(0,0,0,.006) 37.5%,transparent 50%,rgba(0,0,0,.006) 62.5%,rgba(0,0,0,.024) 75%,rgba(0,0,0,.053) 87.5%,rgba(0,0,0,.095)),linear-gradient(rgba(0,0,0,.095),rgba(0,0,0,.053) 12.5%,rgba(0,0,0,.024) 25%,rgba(0,0,0,.006) 37.5%,transparent 50%)}
+.esik{position:absolute;left:0;top:0;width:1px;height:56px;pointer-events:none}
+
+/* salon = baglanti. Tiklanan yer cercevenin kendi bicimi (svg), kutusu degil */
+#kus .k{pointer-events:none}#kus .k:focus-visible{box-shadow:none;outline:none}
+#kus .k video{left:0;top:0;width:calc(var(--hw)*var(--S));height:calc(var(--hd)*var(--S));object-fit:fill;background:none;opacity:0}
+.duz #kus::after{z-index:2}.duz #kus .k video{z-index:2}.duz #kus .k video.canli{opacity:1;transition:opacity .4s linear}
+.alan{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:3}.alan .tel{display:none}
+.alan path{fill:transparent;stroke:none;vector-effect:non-scaling-stroke;pointer-events:all;stroke-linejoin:round}.alan .h1{pointer-events:none}
+/* gelip giderken yazilar ve odak cizgisi yok: kamera hareketliyken yerleri tutmaz */
+.iner :is(.soz,.harf,.kapi-label,.yapi,#dur,.bar),:is(.icerde,.donus,.iner) .liste>:is(h1,h2,ul,.ft){opacity:0!important;pointer-events:none}:is(.icerde,.donus) .yapi{opacity:0;transition:opacity .16s linear}
+.alan path{transition:stroke-opacity .2s linear}:is(.icerde,.donus,.iner) .alan path{stroke-opacity:0;transition:none}
+.k:focus-visible .h1{stroke:var(--gece);stroke-width:8px}.k:focus-visible .h2{stroke:var(--yazi);stroke-width:2.5px}
+
+/* No.3: ortadaki film oynar, iki yanindaki perde henuz karanlik. Soz perdenin ortasinda; yerini yer-tek.css verir */
+.tek .k1[data-yakinda]::before,.tek .k1[data-yakinda]::after{content:attr(data-yakinda);position:absolute;z-index:4;top:var(--ym);left:var(--y1);transform:translate(-50%,-50%);width:min-content;text-align:center;font-weight:500;font-size:var(--b2);line-height:1.2;letter-spacing:-.01em;color:var(--yazi);pointer-events:none;transition:opacity .28s linear}.tek .k1[data-yakinda]::after{left:var(--y2)}
+:is(.icerde,.donus,.iner) .tek .k1::before,:is(.icerde,.donus,.iner) .tek .k1::after{opacity:0;transition:opacity .12s linear}
+/* etiket: filmin altinda, damin ustunde, filmin sol kenarina yasli. Altindaki koyuluk yalniz yazinin oldugu yerde */
+#kus .kapi-label{left:var(--fl);top:calc(100% + .34*var(--S));bottom:auto;transform:none;gap:.12em;pointer-events:auto;white-space:nowrap;width:max-content;text-align:left;justify-items:start}
+#kus .kapi-label::before{content:"";position:absolute;z-index:-1;inset:-16px -64px -20px -34px;background:radial-gradient(closest-side,rgba(2,13,19,.68),rgba(2,13,19,.58) 60%,transparent);pointer-events:none}
+#kus .kapi-label b{justify-self:start;font-size:var(--b2)}#kus .kapi-label small{font-size:var(--b4)}.kapi-label i{font-style:normal;margin-inline-start:.7em;opacity:.86;font-variant-numeric:tabular-nums}
+/* "Durdur" sozcugu olmayan dillerde simge */
+#dur .pz svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5}#dur .pz .p2,#dur .pz.on .p1{display:none}#dur .pz.on .p2{display:inline;fill:currentColor;stroke:none}#dur .pz{display:inline-flex;align-items:center;justify-content:center}@media (max-aspect-ratio:19/20){:not(.git)>#dur .pz{justify-content:flex-end}:not(.git)>#dur .pz:not(:has(span)) svg{margin-inline-end:-6px}}#dur .pz:has(span){gap:5px}#dur .pz:has(span) svg{width:16px;height:16px;margin-inline:-3px 0;stroke-width:2.2}
+/* salonun adi ikinci satirda, filmin adinin onunde */
+#kus .kapi-label u{text-decoration:none;margin-inline-end:.8em}.kapi-label .kisa{display:none}
+.bar::before{inset:0 0 -26px;background:linear-gradient(rgba(3,16,23,.86),rgba(3,16,23,.64) 56%,transparent)}
+
+/* sozler: binanin batisindaki koyu bahcede, avluyla ayni hizada */
+#kus .soz{left:var(--side);top:calc(var(--orta-y));transform:translateY(-50%);width:calc(var(--sol) - var(--side) - clamp(16px,2vw,36px));max-width:none}
+#kus .soz::before{display:none}
+#kus .baslik{font-size:var(--b1);text-wrap:balance}#kus .alt{font-size:var(--b3);max-width:23em;margin-top:1.05em;text-wrap:pretty}
+#kus .yapi{position:absolute;z-index:4;left:var(--side);bottom:26px;margin:0;width:calc(var(--sol) - var(--side) - clamp(16px,2vw,36px));max-width:25em;font-size:13px;line-height:1.45;color:var(--yazi2);text-wrap:pretty;transition:opacity .28s linear}
+#kus .jssiz{right:auto;left:var(--side);top:auto;bottom:82px;max-width:18em}
+@media (prefers-reduced-motion:reduce){#kus canvas{transition:none}}
+@media (min-aspect-ratio:19/20) and (max-width:899px){#kus #dur{left:var(--side);right:auto;top:64px;bottom:auto}#kus #dur .pz{font-size:13px;text-align:left}}
+/* basik pencereler */
+@media (min-aspect-ratio:19/20) and (max-height:700px){#top{--ust:88px;--dip:92px}#kus .yapi{bottom:18px}}
+@media (min-aspect-ratio:19/20) and (max-height:600px){#kus .yapi{display:none}}
+@media (min-aspect-ratio:19/20) and (max-height:480px){#top{--ust:58px;--dip:40px;--b1:clamp(22px,3.1vw,30px);--b2:14px;--b3:14px}#kus .kapi-label{gap:0}#kus .kapi-label b{font-size:13px}#kus .kapi-label small{display:none}#kus .kapi-label .uzun{display:none}#kus .kapi-label .kisa{display:inline}#kus .kapi-label::before{inset:-6px -24px -8px -14px}#kus .alt{display:block;margin-top:.6em;line-height:1.36}}
+/* kareye yakin pencere: bina pencereyi doldurur, sozler kuzeydeki damin ustune cikar */
+@media (min-aspect-ratio:19/20) and (max-aspect-ratio:5/4){#top{--ust:236px;--dip:96px;--sol:2.5vw;--S:max(calc(100svh/(var(--boy) - 1.6)),min(calc((100vw - 5vw)/(2*var(--kx))),calc((100svh - var(--ust) - var(--dip))/(var(--ky) + var(--ka)))));--L:calc(97.5vw - (var(--kx) + var(--ox))*var(--S));--orta-y:calc(var(--ust) + var(--ky)*var(--S));--b1:clamp(28px,4.1vw,46px)}
+ #kus .soz{top:78px;transform:none;width:auto;right:var(--side)}#kus .baslik span{display:inline}#kus .alt{max-width:none;margin-top:.5em}#kus .soz::before{display:block;left:calc(-1*var(--side));top:-78px;width:100vw;height:270px;background:rgba(3,16,23,.74);-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}#kus .yapi{display:none}}
+
+/* dik ekran: bina enine degil boyuna durur; sozler ustteki koyu bahcede, etiketler filmlerin altindaki damda */
+@media (max-aspect-ratio:19/20){
+ #top{--ust:max(clamp(178px,27svh,226px),calc(66px + 2.14*var(--b1) + 8px + 4.08*var(--b3) + 14px));--dip:50px;--S:max(calc(100vw/var(--en)),calc(100svh/(var(--boy) - 2.6)),min(calc((100vw + 8px)/(2*var(--kx) + .4)),calc((100svh - var(--ust) - var(--dip))/(var(--ky) + var(--ka)))));--L:calc(50vw - var(--ox)*var(--S));--orta-y:calc(var(--ust) + var(--ky)*var(--S));
+  --b1:clamp(25px,min(7.2vw,4.4svh),52px);--b2:clamp(14px,3.75vw,22px);--b3:clamp(14px,min(3.85vw,2.4svh),21px);--b4:clamp(12.5px,3.25vw,18px)}
+ #kus{min-height:560px}.alan .pc{display:none}.alan .tel{display:block}.bar::before{bottom:0}#kus .k3 .kapi-label{margin-left:7px}
+ #kus .soz{left:20px;right:20px;top:66px;width:auto;transform:none}#kus .baslik span{display:block}#kus .alt{max-width:30em;margin-top:8px;line-height:1.36}
+ #kus .kapi-label{top:calc(100% + .30*var(--S));bottom:auto;gap:1px;padding:0;background:none;clip-path:none;display:grid;justify-content:start;align-items:start}#kus .kapi-label u,#kus .kapi-label .uzun{display:none}#kus .kapi-label .kisa{display:inline}#kus .kapi-label b{line-height:1.16;padding:0;background:none}#kus .kapi-label small{line-height:1.2}
+ #kus .kapi-label::before{inset:-8px -22px -9px -14px;background:radial-gradient(closest-side,rgba(2,13,19,.74),rgba(2,13,19,.60) 62%,transparent)}
+ #kus .yapi{display:none}#kus .jssiz{left:20px;right:20px;top:auto;bottom:5px}#top:has(.jssiz){--dip:84px}
+}
+/* dik tablet: bina boya gore olculur, levhanin yetmedigi yanlar bahcenin karanligina erir */
+@media (max-aspect-ratio:19/20) and (min-width:600px){#top{--b1:clamp(30px,min(5.3vw,3.9svh),60px);--b3:clamp(15px,min(2.05vw,1.65svh),22px);--b2:clamp(15px,min(2.5vw,1.9svh),24px);--b4:clamp(13px,min(1.9vw,1.45svh),18px);--ust:calc(86px + 2.14*var(--b1) + 8px + 2.72*var(--b3) + 26px);--dip:62px;--S:min(calc((100vw + 8px)/(2*var(--kx) + .4)),calc((100svh - var(--ust) - var(--dip))/(var(--ky) + var(--ka))));--bosluk:max(0px,calc((100vw - var(--en)*var(--S))/2))}
+ #kus .soz{top:86px;left:var(--side);right:var(--side)}#kus #dur{top:80px;right:var(--side)}#kus .kapi-label u{display:inline}#kus::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(90deg,#051d28 var(--bosluk),transparent calc(var(--bosluk) + 84px),transparent calc(100% - var(--bosluk) - 84px),#051d28 calc(100% - var(--bosluk)));transition:opacity .28s linear}:is(.icerde,.donus,.iner) #kus::before{opacity:0;transition:none}}
+
+/* oda: genis ekranda alt yazilarin altindaki zemin, kesik koltuk ve lamba uclarini da orter; dik filmin ustune tasmaz */
+@media (min-aspect-ratio:19/20){.alt-soz::before{content:"";position:absolute;z-index:-1;inset:-40px calc(-1*var(--side)) -26px;background:linear-gradient(transparent,#070708 78%);pointer-events:none}.salon.tall .alt-soz::before{inset:auto calc(-1*var(--side)) -26px;height:40px;background:linear-gradient(transparent,#070708 60%)}}
+/* film bitince: perdede salonun filmi kisik doner, tek dugme */
+.bitis #player.salon.over :is(video,iframe){opacity:0!important}
+#player.salon .end::before{content:"";position:fixed;z-index:-1;left:calc(50% - var(--fw)/2);top:calc(var(--u) + (100dvh - var(--u) - var(--a) - var(--fw)/var(--o))/2);width:var(--fw);height:calc(var(--fw)/var(--o));background:rgba(5,5,6,.62);animation:kis .7s linear both;pointer-events:none}@keyframes kis{from{opacity:0}}
+#player.salon .end>.b:first-child+.g{display:none}#player .end .b:focus-visible{outline:2px solid transparent;outline-offset:2px;box-shadow:var(--halka);border-radius:var(--kose)}
+/* ekran karti yoksa tas resim cizimin ustune, avludan acilan halkayla gelir */
+.tas img{clip-path:circle(0 at calc(var(--ox)/var(--en)*100%) calc(var(--oy)/var(--boy)*100%))}.tas.ac img{clip-path:circle(75% at calc(var(--ox)/var(--en)*100%) calc(var(--oy)/var(--boy)*100%));transition:clip-path 1.8s cubic-bezier(.3,.05,.6,1) .15s}.tas.ani img{transition:none}
+@media (prefers-reduced-motion:reduce){.tas.ac img{transition:none}}
+.at{position:absolute;top:0}
+/* saga dayali diller: bina yerinde kalir, sozler kendi yonunde */
+[dir=rtl] #kus{direction:ltr}[dir=rtl] #kus :is(.soz,.yapi,.kapi-label){direction:rtl}[dir=rtl] #kus :is(.soz,.yapi){text-align:right}[dir=rtl] .kapi-label i{unicode-bidi:isolate}
+/* uzun baslikli dil ve cok dar telefon */
+:lang(fi) #kus .baslik{font-size:calc(var(--b1)*.91)}@media (max-aspect-ratio:19/20){[dir=rtl] #kus #dur{right:auto;left:20px}[dir=rtl] :not(.git)>#dur .pz{justify-content:flex-start}[dir=rtl] :not(.git)>#dur .pz svg{margin-inline:-6px 0}}@media (max-width:340px){#top{--b1:22px}#kus .kapi-label i{display:none}}
+
+:root{--night:#051d28;--gold:#f4efe6}
+:focus-visible{border-radius:var(--kose)}
+@view-transition{navigation:auto}
+/* sayfadan sayfaya: kisa erime; siradaki filme gecerken kamera o salona iner */
+::view-transition{background:#051d28}::view-transition-old(root),::view-transition-new(root){transform-origin:50% 50%;mix-blend-mode:normal}
+::view-transition-old(root){animation:git .14s linear both}::view-transition-new(root){animation:gel .22s .04s linear both}@keyframes git{to{opacity:0}}@keyframes gel{from{opacity:0}}
+.dal::view-transition-old(root){transform-origin:var(--do,61% 46%);animation:in .52s cubic-bezier(.5,0,.3,1) both}.dal::view-transition-new(root){transform-origin:62% 46%;animation:var_ .52s cubic-bezier(.3,.2,.2,1) both}
+@keyframes in{60%{opacity:1}to{transform:scale(2.3);opacity:0}}@keyframes var_{from{opacity:0;transform:scale(.62)}55%{opacity:1}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation-duration:.01s!important;animation-delay:0s!important}}

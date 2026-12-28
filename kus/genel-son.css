@@ -1,0 +1,16 @@
+/* Genel sayfalarda ana sayfanin iki parcasi: tas cerceveli resim ve en alttaki salon. Kurallari yukarida, alt.css'ten; burada yalniz bu sayfadaki yerleri */
+:root{--S:1.273vw;--k:calc(.02772*var(--S));--z:#051d28;--z2:#0c2a37;--cz:rgba(244,239,230,.16);--yazi:#f4efe6;--yazi2:rgba(244,239,230,.86);--ikinci:rgba(244,239,230,.80);--kose:3px;--halka:0 0 0 2px #f4efe6,0 0 0 5px #000;--m1:clamp(28px,3.34vw,60px);--m2:clamp(19px,1.39vw,23px);--m3:clamp(16px,1.18vw,19px);--m4:clamp(14px,1.04vw,16px);--erit:linear-gradient(transparent 2%,rgba(0,0,0,.42) 22%,rgba(0,0,0,.88) 42%,#000 62%)}
+@media (max-aspect-ratio:19/20){:root{--S:2.6vw;--m1:clamp(28px,6.6vw,52px);--m2:clamp(19px,2.5vw,24px);--m3:clamp(16px,2.05vw,19px);--m4:clamp(14px,1.8vw,16px)}}
+.esik{position:absolute;left:0;top:0;width:1px;height:28px;pointer-events:none}
+main section:has(.row.pic){isolation:isolate}.row.pic{border-top:0;padding:clamp(26px,3.2vw,52px) 0}.row.pic:first-child{padding-top:14px}.row.pic .cer{margin:0 2.9%}
+main section.salon5{width:auto;padding-top:0;margin:calc(13.6*var(--S)) calc(-16*var(--k)) 0}.salon5 .at{position:absolute;top:0;scroll-margin-top:-6px}
+.salon5>.yolu{inset:auto auto calc(100% - 17*var(--k)) 50%;width:calc(14.0346*var(--S));height:calc(15.428*var(--S));transform:translateX(-50%);z-index:-1;border:0;border-image:none;background:url(/kus/alt/yol.webp) 0 0/100% 100% no-repeat;-webkit-mask:var(--erit);mask:var(--erit)}
+.sol5 .lead,.sol5 h2{max-width:none}.steps{list-style:none;padding:0}.steps h3{font-weight:500;color:var(--yazi)}.salon5 :is(.icin,.say,#sent){color:var(--yazi)}.salon5{font-size:var(--m3);line-height:1.46}main{overflow-x:clip}.steps p{max-width:none}
+#cform .b{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:var(--kose);background:var(--yazi);color:#17130d;font-weight:500;line-height:1.1;cursor:pointer}@media (hover:hover){#cform .b:hover{background:#fff}}
+main:has(.salon5)+.ft{margin-top:clamp(26px,4.6vh,54px)}
+@media (max-width:699px){main section.salon5{margin-inline:calc(7px - var(--side))}}
+/* yazisi Latin olmayan diller: film sayfalariyla ayni yazi ve agirlik */
+:is(:root:lang(ar),:root:lang(zh),:root:lang(ja),:root:lang(ko)) :is(body,h1,h2,h3,p,b,a,li,dt,dd,label,input,textarea,button,summary,small,span){font-family:Archivo,system-ui,sans-serif;letter-spacing:0}
+:root:lang(ja) :is(h1,h2,h3,b){font-weight:600}:root:lang(ja) :is(h1,h2,h3,p,small,summary){word-break:auto-phrase}:root:is(:lang(ja),:lang(zh)){line-break:strict}:root:lang(ko){word-break:keep-all;overflow-wrap:anywhere}:root:lang(ar) :is(h1,h2){line-height:1.3}
+[dir=rtl] .row .n{margin-right:0;margin-left:18px}
+@media (min-width:761px){[dir=rtl] body::before{left:0;right:auto;transform:scaleX(-1)}}

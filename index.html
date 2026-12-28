@@ -1,853 +1,140 @@
-<!DOCTYPE html>
+<!doctype html>
+<!-- Built by _home/build.py from _home/page.tpl.html and _home/en.json. Edit those, not this file. -->
 <html lang="en">
 <head>
-<script>(function(){try{var ok=['en','tr'],l;var p=(new URLSearchParams(location.search).get('lang')||location.hash.replace('#',''))||'';if(ok.includes(p)){l=p}else{try{l=localStorage.getItem('lang')}catch(e){}}if(!ok.includes(l)){var n=(navigator.language||'en').slice(0,2).toLowerCase();l=n==='tr'?'tr':'en';}document.documentElement.lang=l;}catch(e){}})();</script>
 <meta charset="UTF-8" />
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com; connect-src 'self' https://api.web3forms.com https://cloudflareinsights.com; base-uri 'self'; form-action 'self' https://api.web3forms.com; object-src 'none'; upgrade-insecure-requests" />
+<script>
+(() => {
+  const langs = ['tr', 'fr', 'de', 'it', 'es', 'pt', 'fi', 'zh', 'ja', 'ko', 'ar'];
+  const moved = { music: '/films/', prodphoto: '/films/', seljaris: '/films/', bushido: '/films/', documentary: '/documentary/' };
+  const q = new URLSearchParams(location.search); let h = location.hash.slice(1), l = q.get('lang'), to = '';
+  if (location.pathname === '/') { if (h === 'tr') { l = 'tr'; h = ''; } if (langs.includes(l)) to = '/' + l + '/'; }
+  q.delete('lang'); const s = q.toString() ? '?' + q : '';
+  if (to) location.replace(to + s + (h ? '#' + h : ''));
+  else if (moved[h]) { const [p, a] = moved[h].split('#'); location.replace(p + s + (a ? '#' + a : '')); }
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Eray Balat, Film Director · Brand Films, 3D &amp; AI | Citrine Studio</title>
 <meta name="referrer" content="strict-origin-when-cross-origin" />
-<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Eray Balat — Film Director &amp; Creative Producer, Citrine Studio</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg?v=4" />
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=4" />
-<meta name="description" content="Film director &amp; creative producer (Citrine Studio). Hybrid live-action, 3D and AI video: brand films, ads, music videos and documentaries for clients in Europe, the US and Türkiye. Fixed quote in 24 hours." />
-
-<meta property="og:title" content="Eray Balat — Film Director &amp; Creative Producer, Citrine Studio" />
-<meta property="og:description" content="Film director and creative producer. Hybrid production, live action + AI, for brands in the US, Europe and Türkiye." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://eraybalat.com/" />
-<meta property="og:image" content="https://eraybalat.com/og-card-cini.jpg" />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Eray Balat, Film Director &amp; Creative Producer: the Seljuk horseman medallion on a blue tile wall" />
-<meta property="og:site_name" content="Eray Balat" />
-<meta property="og:locale" content="en_US" />
-<meta property="og:locale:alternate" content="tr_TR" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:site" content="@documenteray" />
-<meta name="twitter:creator" content="@documenteray" />
-<meta name="twitter:title" content="Eray Balat — Film Director &amp; Creative Producer, Citrine Studio" />
-<meta name="twitter:description" content="Film director and creative producer. Hybrid production, live action + AI, for brands in the US, Europe and Türkiye." />
-<meta name="twitter:image" content="https://eraybalat.com/og-card-cini.jpg" />
-<meta name="twitter:image:alt" content="Eray Balat, Film Director &amp; Creative Producer: the Seljuk horseman medallion on a blue tile wall" />
-<meta name="author" content="Eray Balat" />
-<meta name="robots" content="index,follow,max-image-preview:large" />
-<meta name="theme-color" content="#081a33" />
-<meta name="keywords" content="Film director, Creative producer, Citrine Studio, hybrid film production, live action and AI, AI video production, AI music video, AI documentary, AI product photography, UGC ads, AI commercial, motion design, Eray Balat, documenteray" />
 <meta name="google-site-verification" content="ZnT5xbnqZ-X0_0rKK_Vlj0wS8I1x0dN_1n9ATZwtwo4" />
 <meta name="msvalidate.01" content="F92DF21F118C4EDA0B1667025E819CA7" />
 <link rel="canonical" href="https://eraybalat.com/" />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="author" content="Eray Balat" />
+<link rel="alternate" hreflang="en" href="https://eraybalat.com/">
+<link rel="alternate" hreflang="tr" href="https://eraybalat.com/tr/">
+<link rel="alternate" hreflang="fr" href="https://eraybalat.com/fr/">
+<link rel="alternate" hreflang="de" href="https://eraybalat.com/de/">
+<link rel="alternate" hreflang="it" href="https://eraybalat.com/it/">
+<link rel="alternate" hreflang="es" href="https://eraybalat.com/es/">
+<link rel="alternate" hreflang="pt" href="https://eraybalat.com/pt/">
+<link rel="alternate" hreflang="fi" href="https://eraybalat.com/fi/">
+<link rel="alternate" hreflang="zh" href="https://eraybalat.com/zh/">
+<link rel="alternate" hreflang="ja" href="https://eraybalat.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://eraybalat.com/ko/">
+<link rel="alternate" hreflang="ar" href="https://eraybalat.com/ar/">
+<link rel="alternate" hreflang="x-default" href="https://eraybalat.com/">
 <link rel="me" href="https://www.instagram.com/documenteray/" />
 <link rel="me" href="https://www.linkedin.com/in/eraybalat/" />
 <link rel="me" href="https://x.com/documenteray" />
 <link rel="me" href="https://github.com/eraybalatt" />
 <link rel="me" href="https://huggingface.co/ErayBalat" />
 <link rel="me" href="https://letterboxd.com/eraybalat/" />
-<link rel="alternate" hreflang="en" href="https://eraybalat.com/" />
-<link rel="alternate" hreflang="tr" href="https://eraybalat.com/tr/" />
-<link rel="alternate" hreflang="fr" href="https://eraybalat.com/fr/" />
-<link rel="alternate" hreflang="de" href="https://eraybalat.com/de/" />
-<link rel="alternate" hreflang="it" href="https://eraybalat.com/it/" />
-<link rel="alternate" hreflang="es" href="https://eraybalat.com/es/" />
-<link rel="alternate" hreflang="pt" href="https://eraybalat.com/pt/" />
-<link rel="alternate" hreflang="fi" href="https://eraybalat.com/fi/" />
-<link rel="alternate" hreflang="zh" href="https://eraybalat.com/zh/" />
-<link rel="alternate" hreflang="ja" href="https://eraybalat.com/ja/" />
-<link rel="alternate" hreflang="ko" href="https://eraybalat.com/ko/" />
-<link rel="alternate" hreflang="ar" href="https://eraybalat.com/ar/" />
-<link rel="alternate" hreflang="x-default" href="https://eraybalat.com/" />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://eraybalat.com/#eray","name":"Eray Balat","alternateName":["Cihat Eray Balat","documenteray","ÆRAY"],"jobTitle":"Film Director & Creative Producer","description":"Film director and creative producer at Citrine Studio, based in Kayseri, Türkiye, working remotely with clients in the US, Europe and Türkiye. Hybrid production, live action + 3D + AI: brand films, ads, music videos and documentaries, delivered turnkey from concept and storyboard through shooting, generation, editing, sound and finishing.","disambiguatingDescription":"Film director and creative producer in Kayseri, Türkiye, working with Citrine Studio; co-director of The Moon's Candle (2026, with Berkay Efe Balat; 1st place, Creative Track, Generative Media Hackathon Istanbul) and the documentary FLAWLESS (2026). Makes brand films, ads, music videos and documentaries with live action, 3D and AI (Turkish: film yönetmeni; yapay zeka ile video, reklam filmi, müzik klibi ve belgesel).","url":"https://eraybalat.com/","mainEntityOfPage":"https://eraybalat.com/","email":"mailto:eray@eraybalat.com","image":"https://eraybalat.com/assets/profile-mavi.jpg","nationality":[{"@type":"Country","name":"Türkiye"},{"@type":"Country","name":"Germany"}],"workLocation":{"@type":"Place","name":"Türkiye (remote / global)"},"affiliation":{"@type":"CollegeOrUniversity","name":"Erciyes Üniversitesi"},"knowsAbout":["AI filmmaking","Yapay zekâ ile film yapımı","Hybrid film production","Generative AI video production","AI commercial production","AI short film production","Sinematik kısa film","AI documentary","Documentary editing","Yapay zekâ belgesel","AI music video production","AI müzik prodüksiyonu","AI fashion film","Real estate visualization video","Blender 3D camera matching","Animated documentaries","Character consistency in AI video","Sentetik oyuncu ve karakter tutarlılığı","Voice cloning and multilingual dubbing","Ses klonlama ve dublaj","Motion design","UGC advertising","Product visualization","Renk düzenleme ve VFX"],"knowsLanguage":["tr","en","de","ar"],"worksFor":{"@id":"https://eraybalat.com/#studio"},"award":["1st place, Creative Track, Generative Media Hackathon Istanbul (November 2026) — The Moon's Candle","Honorable Mention — Robert F. Kennedy Human Rights Student Video Contest 2026 (Boomerang, as editor)","Official Selection — Duemila30 (Boomerang, as editor)"],"sameAs":["https://www.instagram.com/documenteray/","https://www.youtube.com/@eraybalat","https://www.youtube.com/@citrinevideos","https://www.linkedin.com/in/eraybalat/","https://www.behance.net/eraybalat","https://x.com/documenteray","https://filmfreeway.com/ErayBalat","https://medium.com/@eraybalat","https://www.upwork.com/freelancers/eraybalat","https://github.com/eraybalatt","https://huggingface.co/ErayBalat","https://letterboxd.com/eraybalat/"],"makesOffer":[{"@type":"Offer","url":"https://eraybalat.com/hire/","itemOffered":{"@type":"Service","name":"AI brand film and commercial production","alternateName":"Yapay zekâ ile marka filmi ve reklam","serviceType":"AI brand film","description":"Launch campaigns, real estate and product films, and multilingual lip-synced UGC ad sets combining live action, Blender 3D and generative AI. Fixed quote within 24 hours."}},{"@type":"Offer","url":"https://eraybalat.com/documentary/","itemOffered":{"@type":"Service","name":"Documentary editing and AI reconstruction","alternateName":"Belgesel kurgusu ve 3D/AI rekonstrüksiyon","serviceType":"Documentary production","description":"End-to-end documentary editing, AI-assisted multilingual subtitles and dubbing, motion graphics, 3D scene reconstruction, color grading and sound design."}},{"@type":"Offer","url":"https://eraybalat.com/hire/","itemOffered":{"@type":"Service","name":"AI short film and music video production","alternateName":"Yapay zekâ ile kısa film ve müzik klibi prodüksiyonu","serviceType":"AI film production","description":"Cinematic short films and official music videos from script and storyboard to generation, editing, original music, sound design and final master."}}],"hasOccupation":{"@type":"Occupation","name":"Film Producer and Director","occupationalCategory":"27-2012.00"},"address":{"@type":"PostalAddress","addressLocality":"Kayseri","addressCountry":"TR"},"homeLocation":{"@type":"Place","name":"Kayseri, Türkiye"}},{"@type":"ProfessionalService","@id":"https://eraybalat.com/#studio","name":"Citrine Studio","description":"Film and video production studio in Kayseri, Türkiye. Hybrid production, live action + 3D + AI: brand films, ads, product films, real estate visuals, music videos and documentaries for clients in Türkiye, Europe and the US. Fixed quote within 24 hours.","url":"https://eraybalat.com/","email":"eray@eraybalat.com","founder":{"@id":"https://eraybalat.com/#eray"},"areaServed":[{"@type":"Country","name":"Türkiye"},{"@type":"Country","name":"United States"},{"@type":"Country","name":"Germany"},{"@type":"Country","name":"United Kingdom"},{"@type":"Country","name":"France"},{"@type":"Country","name":"Italy"},{"@type":"Country","name":"Spain"},{"@type":"Country","name":"Netherlands"},{"@type":"Country","name":"Austria"},{"@type":"Country","name":"Switzerland"},{"@type":"Place","name":"Europe"},{"@type":"Place","name":"Worldwide"}],"availableLanguage":["Türkçe","English"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Brand and product films (live action + 3D + AI)","alternateName":"Marka ve ürün filmleri"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Paid-social and multilingual UGC ad sets","alternateName":"Sosyal medya ve çok dilli UGC reklam setleri"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Documentary editing and 3D/AI reconstruction","alternateName":"Belgesel kurgusu ve 3D/AI rekonstrüksiyon"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Real estate and architectural visualization films","alternateName":"Gayrimenkul ve mimari görselleştirme filmleri"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI music videos and original music","alternateName":"AI müzik videosu ve özgün müzik"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI short film production","alternateName":"AI kısa film prodüksiyonu"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Multilingual lip sync, dubbing and subtitles","alternateName":"Çok dilli dudak senkronu, dublaj ve altyazı"}}]},"alternateName":["Citrine Studio — Eray Balat","CITRINE"],"address":{"@type":"PostalAddress","addressLocality":"Kayseri","addressCountry":"TR"},"sameAs":["https://www.youtube.com/@citrinevideos"]},{"@type":"WebSite","@id":"https://eraybalat.com/#website","url":"https://eraybalat.com/","name":"Eray Balat — Film Director & Creative Producer","inLanguage":["en","tr","fr","de","it","es","pt","fi","zh","ja","ko","ar"],"publisher":{"@id":"https://eraybalat.com/#eray"}},{"@type":"ProfilePage","@id":"https://eraybalat.com/#profilepage","url":"https://eraybalat.com/","inLanguage":"en","isPartOf":{"@id":"https://eraybalat.com/#website"},"about":{"@id":"https://eraybalat.com/#eray"},"mainEntity":{"@id":"https://eraybalat.com/#eray"},"mentions":[{"@id":"https://eraybalat.com/moons-candle/#film"},{"@id":"https://eraybalat.com/flawless/#film"},{"@id":"https://eraybalat.com/gevher-nesibe/#page"},{"@id":"https://eraybalat.com/aydinlikevler-175/#page"},{"@id":"https://eraybalat.com/documentary/#service"}],"dateCreated":"2026-06-26","dateModified":"2026-12-05"}]}
-</script>
-
-<link rel="preload" as="image" href="/kis/hero-gevher30-poster.webp" fetchpriority="high" />
-<link rel="preload" href="/fonts/instrument-sans-latin-e190a6.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="/fonts/instrument-serif-latin-c008db.woff2" as="font" type="font/woff2" crossorigin />
-<style id="fonts">
-@font-face {font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-ext-9994c1.woff2) format("woff2");unicode-range:U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face {font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-d77319.woff2) format("woff2");unicode-range:U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face {font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-ext-60d1ee.woff2) format("woff2");unicode-range:U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face {font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-8d0aea.woff2) format("woff2");unicode-range:U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face {font-family:"Instrument Sans";font-style:normal;font-weight:500;font-stretch:100%;font-display:swap;src:url(/fonts/instrument-sans-latin-ext-416253.woff2) format("woff2");unicode-range:U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face {font-family:"Instrument Sans";font-style:normal;font-weight:500;font-stretch:100%;font-display:swap;src:url(/fonts/instrument-sans-latin-e190a6.woff2) format("woff2");unicode-range:U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face {font-family:"Instrument Sans";font-style:normal;font-weight:600;font-stretch:100%;font-display:swap;src:url(/fonts/instrument-sans-latin-ext-416253.woff2) format("woff2");unicode-range:U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face {font-family:"Instrument Sans";font-style:normal;font-weight:600;font-stretch:100%;font-display:swap;src:url(/fonts/instrument-sans-latin-e190a6.woff2) format("woff2");unicode-range:U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face {font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin-ext-sub-59d277.woff2) format("woff2");unicode-range: U+106-107, U+10C-10D, U+11E-11F, U+130, U+15E-15F, U+160-161, U+17D-17E, U+18F, U+259}@font-face {font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin-1ab1ad.woff2) format("woff2");unicode-range:U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face {font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-latin-ext-sub-59d277.woff2) format("woff2");unicode-range: U+106-107, U+10C-10D, U+11E-11F, U+130, U+15E-15F, U+160-161, U+17D-17E, U+18F, U+259}@font-face {font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-latin-1ab1ad.woff2) format("woff2");unicode-range:U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face {font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/inter-latin-ext-sub-59d277.woff2) format("woff2");unicode-range: U+106-107, U+10C-10D, U+11E-11F, U+130, U+15E-15F, U+160-161, U+17D-17E, U+18F, U+259}@font-face {font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/inter-latin-1ab1ad.woff2) format("woff2");unicode-range:U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face {font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-latin-ext-18e8ea.woff2) format("woff2");unicode-range:U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face {font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-latin-c008db.woff2) format("woff2");unicode-range:U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}@font-face {font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-italic-latin-ext-c3fbcb.woff2) format("woff2");unicode-range:U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}@font-face {font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/instrument-serif-italic-latin-26082c.woff2) format("woff2");unicode-range:U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://eraybalat.com/" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:site_name" content="Eray Balat" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@documenteray" />
+<meta name="twitter:creator" content="@documenteray" />
+<link rel="preload" href="/fonts/archivo-wide-500-latin-tr.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/archivo-400-latin-tr.woff2" as="font" type="font/woff2" crossorigin />
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.mp4*"}},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.m4a"}},{"not":{"href_matches":"/files/*"}},{"not":{"href_matches":"/tr/files/*"}},{"not":{"selector_matches":"[data-film],[data-yt],[data-vid],[data-vid-into],[download]"}}]},"eagerness":"moderate"}]}</script>
+<meta name="description" content="Brand films, real estate films, university films and campaigns, made with camera, 3D and AI. The film studio of director Eray Balat in Türkiye." />
+<meta property="og:title" content="Eray Balat, Film Director · Brand Films, 3D &amp; AI | Citrine Studio" />
+<meta property="og:description" content="Brand films, real estate films, university films and campaigns, made with camera, 3D and AI. The film studio of director Eray Balat in Türkiye." />
+<meta name="twitter:title" content="Eray Balat, Film Director · Brand Films, 3D &amp; AI | Citrine Studio" />
+<meta name="twitter:description" content="Brand films, real estate films, university films and campaigns, made with camera, 3D and AI. The film studio of director Eray Balat in Türkiye." />
+<meta property="og:image" content="https://eraybalat.com/kus/og/ev.jpg" />
+<meta property="og:image:alt" content="A stone hospital from 1206 seen from above at dawn, a film playing in each of its four open halls." />
+<meta name="twitter:image" content="https://eraybalat.com/kus/og/ev.jpg" />
+<meta name="twitter:image:alt" content="A stone hospital from 1206 seen from above at dawn, a film playing in each of its four open halls." />
+<link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+<meta name="theme-color" content="#051d28">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://eraybalat.com/#eray","name":"Eray Balat","alternateName":["Cihat Eray Balat","documenteray","ÆRAY"],"jobTitle":"Film Director & Creative Producer","description":"Film director and creative producer at Citrine Studio, based in Kayseri, Türkiye, working remotely with clients in the US, Europe and Türkiye. Hybrid production, live action + 3D + AI: brand films, real estate and university films, campaigns and documentaries. One team takes the work from concept and storyboard through shooting, 3D, AI, editing, sound and finishing.","disambiguatingDescription":"Film director and creative producer in Kayseri, Türkiye, working with Citrine Studio; co-director of The Moon's Candle (2026, with Berkay Efe Balat; 1st place, Creative Track, Generative Media Hackathon Istanbul) and the documentary FLAWLESS (2026). Makes brand films, ads, music videos and documentaries with live action, 3D and AI (Turkish: film yönetmeni; yapay zeka ile video, reklam filmi, müzik klibi ve belgesel).","url":"https://eraybalat.com/","mainEntityOfPage":"https://eraybalat.com/","email":"mailto:eray@eraybalat.com","nationality":[{"@type":"Country","name":"Türkiye"},{"@type":"Country","name":"Germany"}],"workLocation":{"@type":"Place","name":"Türkiye (remote / global)"},"affiliation":{"@type":"CollegeOrUniversity","name":"Erciyes Üniversitesi"},"knowsAbout":["Film directing","Brand film production","Real estate film production","University film production","Storyboarding and previsualization","AI filmmaking","Yapay zekâ ile film yapımı","Hybrid film production","Generative AI video production","AI commercial production","AI short film production","Sinematik kısa film","AI documentary","Documentary editing","Yapay zekâ belgesel","AI music video production","AI müzik prodüksiyonu","AI fashion film","Real estate visualization video","Blender 3D camera matching","Animated documentaries","Character consistency in AI video","Sentetik oyuncu ve karakter tutarlılığı","Voice cloning and multilingual dubbing","Ses klonlama ve dublaj","Motion design","Campaign films","Product visualization","Renk düzenleme ve VFX"],"knowsLanguage":["tr","en","de","ar"],"worksFor":{"@id":"https://eraybalat.com/#studio"},"award":["1st place, Creative Track, Generative Media Hackathon Istanbul (November 2026), The Moon's Candle","Honorable Mention, Robert F. Kennedy Human Rights Student Video Contest 2026 (Boomerang, as editor)","Official Selection, Duemila30 (Boomerang, as editor)"],"sameAs":["https://www.instagram.com/documenteray/","https://www.youtube.com/@eraybalat","https://www.youtube.com/@citrinevideos","https://www.linkedin.com/in/eraybalat/","https://www.behance.net/eraybalat","https://x.com/documenteray","https://filmfreeway.com/ErayBalat","https://medium.com/@eraybalat","https://github.com/eraybalatt","https://huggingface.co/ErayBalat","https://letterboxd.com/eraybalat/"],"makesOffer":[{"@type":"Offer","url":"https://eraybalat.com/hire/","itemOffered":{"@type":"Service","name":"Director-led brand film and campaign production","alternateName":"Yapay zekâ ile marka filmi ve reklam","serviceType":"Brand film production","description":"Brand films, launch campaigns, real estate films and product films, led by a film director. One team handles the idea, the storyboard, the shoot, Blender 3D, generative AI and the edit."}},{"@type":"Offer","url":"https://eraybalat.com/flawless/","itemOffered":{"@type":"Service","name":"Documentary editing and AI reconstruction","alternateName":"Belgesel kurgusu ve 3D/AI rekonstrüksiyon","serviceType":"Documentary production","description":"End-to-end documentary editing, AI-assisted multilingual subtitles and dubbing, motion graphics, 3D scene reconstruction, color grading and sound design."}},{"@type":"Offer","url":"https://eraybalat.com/hire/","itemOffered":{"@type":"Service","name":"AI short film and music video production","alternateName":"Yapay zekâ ile kısa film ve müzik klibi prodüksiyonu","serviceType":"AI film production","description":"Cinematic short films and music videos from script and storyboard to generation, editing, original music, sound design and final master."}}],"hasOccupation":{"@type":"Occupation","name":"Film Producer and Director","occupationalCategory":"27-2012.00"},"address":{"@type":"PostalAddress","addressLocality":"Kayseri","addressCountry":"TR"},"homeLocation":{"@type":"Place","name":"Kayseri, Türkiye"}},{"@type":"ProfessionalService","@id":"https://eraybalat.com/#studio","name":"Citrine Studio","description":"Film and video production studio in Kayseri, Türkiye. Led by film director Eray Balat. Hybrid production, live action + 3D + AI: brand films, real estate films, university films, campaigns and documentaries for clients in Türkiye, Europe and the US. One team from the idea to the final edit.","url":"https://eraybalat.com/","email":"eray@eraybalat.com","employee":{"@id":"https://eraybalat.com/#eray"},"areaServed":[{"@type":"Country","name":"Türkiye"},{"@type":"Country","name":"United States"},{"@type":"Country","name":"Germany"},{"@type":"Country","name":"United Kingdom"},{"@type":"Country","name":"France"},{"@type":"Country","name":"Italy"},{"@type":"Country","name":"Spain"},{"@type":"Country","name":"Netherlands"},{"@type":"Country","name":"Austria"},{"@type":"Country","name":"Switzerland"},{"@type":"Place","name":"Europe"},{"@type":"Place","name":"Worldwide"}],"availableLanguage":["Türkçe","English"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Films for hotels and places","alternateName":"Otel ve mekân tanıtım filmleri"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Films for universities and institutions","alternateName":"Üniversite ve kurum tanıtım filmleri"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Brand and product films (live action + 3D + AI)","alternateName":"Marka ve ürün filmleri"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Campaign films in several languages","alternateName":"Çok dilli kampanya filmleri"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Documentary editing and 3D/AI reconstruction","alternateName":"Belgesel kurgusu ve 3D/AI rekonstrüksiyon"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Real estate films, including buildings not built yet","alternateName":"Gayrimenkul ve mimari görselleştirme filmleri"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI music videos and original music","alternateName":"AI müzik videosu ve özgün müzik"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI short film production","alternateName":"AI kısa film prodüksiyonu"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Multilingual lip sync, dubbing and subtitles","alternateName":"Çok dilli dudak senkronu, dublaj ve altyazı"}}]},"alternateName":["Citrine Studio, Eray Balat","CITRINE"],"address":{"@type":"PostalAddress","addressLocality":"Kayseri","addressCountry":"TR"},"sameAs":["https://www.youtube.com/@citrinevideos"],"image":"https://eraybalat.com/kus/og/ev.jpg","logo":"https://eraybalat.com/apple-touch-icon.png"},{"@type":"WebSite","@id":"https://eraybalat.com/#website","url":"https://eraybalat.com/","name":"Eray Balat, Film Director & Creative Producer","inLanguage":["en","tr","fr","de","it","es","pt","fi","zh","ja","ko","ar"],"publisher":{"@id":"https://eraybalat.com/#eray"}},{"@type":"ProfilePage","@id":"https://eraybalat.com/#profilepage","url":"https://eraybalat.com/","inLanguage":"en","isPartOf":{"@id":"https://eraybalat.com/#website"},"about":{"@id":"https://eraybalat.com/#eray"},"mainEntity":{"@id":"https://eraybalat.com/#eray"},"mentions":[{"@id":"https://eraybalat.com/moons-candle/#film"},{"@id":"https://eraybalat.com/flawless/#film"},{"@id":"https://eraybalat.com/gevher-nesibe/#page"},{"@id":"https://eraybalat.com/aydinlikevler-175/#page"},{"@id":"https://eraybalat.com/flawless/#service"}],"dateCreated":"2026-06-26","dateModified":"2026-12-28"}]}</script>
+<link rel="stylesheet" href="/avlu/base.css">
+<script>document.documentElement.classList.add("js")</script><link rel="preload" as="image" type="image/webp" href="/kus/web/cizim-pc.webp" media="(prefers-reduced-motion:no-preference) and (min-aspect-ratio:19/20)" fetchpriority="high"><link rel="preload" as="image" type="image/webp" href="/kus/web/cizim-tel.webp" media="(prefers-reduced-motion:no-preference) and (not (min-aspect-ratio:19/20))" fetchpriority="high"><link rel="preload" as="image" type="image/webp" href="/kus/web/tas-pc-s.webp" media="(min-aspect-ratio:19/20) and (max-width:1599px) and (max-resolution:1.49dppx)"><link rel="preload" as="image" type="image/webp" href="/kus/web/tas-pc.webp" media="(min-aspect-ratio:19/20) and (min-width:1600px),(min-aspect-ratio:19/20) and (min-resolution:1.5dppx)"><link rel="preload" as="image" type="image/webp" href="/kus/web/gok-pc.webp" media="(min-aspect-ratio:19/20)"><link rel="preload" as="image" type="image/webp" href="/kus/web/i0-pc.webp" media="(min-aspect-ratio:19/20)"><link rel="preload" as="image" type="image/webp" href="/kus/web/i1-pc.webp" media="(min-aspect-ratio:19/20)"><link rel="preload" as="image" type="image/webp" href="/kus/web/yuk-pc.webp" media="(min-aspect-ratio:19/20)"><link rel="preload" as="image" type="image/webp" href="/kus/web/cizgi-pc.webp" media="(min-aspect-ratio:19/20)"><link rel="preload" as="image" type="image/webp" href="/kus/web/tas-tel.webp" media="(max-aspect-ratio:19/20)"><link rel="preload" as="image" type="image/webp" href="/kus/web/gok-tel.webp" media="(max-aspect-ratio:19/20)"><link rel="preload" as="image" type="image/webp" href="/kus/web/i0-tel.webp" media="(max-aspect-ratio:19/20)"><link rel="preload" as="image" type="image/webp" href="/kus/web/i1-tel.webp" media="(max-aspect-ratio:19/20)"><link rel="preload" as="image" type="image/webp" href="/kus/web/yuk-tel.webp" media="(max-aspect-ratio:19/20)"><link rel="preload" as="image" type="image/webp" href="/kus/web/cizgi-tel.webp" media="(max-aspect-ratio:19/20)"><link rel="modulepreload" href="/kus/kus.js"><link rel="modulepreload" href="/kus/su.js"><link rel="modulepreload" href="/kus/oda.js"><link rel="modulepreload" href="/kapi/player.js"><link rel="modulepreload" href="/kapi/soz.js"><link rel="modulepreload" href="/kus/son.js"><link rel="modulepreload" href="/avlu/bar.js"><link rel="stylesheet" href="/kapi/kapi.css"><link rel="stylesheet" href="/kus/yer.css"><link rel="stylesheet" href="/kus/kus.css"><link rel="stylesheet" href="/kus/alt.css"><noscript><style>.arka img{content:url(/kus/web/duz-pc.webp)}@media (max-aspect-ratio:19/20){.arka img{content:url(/kus/web/duz-tel.webp)}}</style></noscript>
+<style>
+.at{position:absolute;top:0;left:0;width:0;height:0}
+.steps,.rows{position:relative}
 </style>
-
-<link rel="stylesheet" href="/assets/home.css?v=3" />
-
-<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.mp4*"}},{"not":{"href_matches":"/*.pdf"}},{"not":{"href_matches":"/*.m4a"}},{"not":{"href_matches":"/files/*"}},{"not":{"href_matches":"/tr/files/*"}},{"not":{"selector_matches":"[data-vid],[data-vid-into],[download]"}}]},"eagerness":"moderate"}]}</script>
+<noscript><style>.stop,#moon,#a175,#iletisim,#gevher,.stop.last{height:auto}.cap{position:relative;height:auto;padding-top:9vh;padding-bottom:9vh}#top,#top .cap{height:100vh}.cap::before{height:100%}.arches{visibility:hidden}.cap button,#nform,#yours,#here{display:none!important}</style></noscript>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="ic-fal" viewBox="0 0 120 48"><path d="M120 6.46345V41.6633C120 47.2476 119.937 47.4986 119.248 47.4986H110.724C110.034 47.4986 109.909 47.2476 109.909 41.6633V6.46345C109.909 0.879154 110.034 0.628174 110.724 0.628174H119.248C119.937 0.628174 120 0.879154 120 6.46345Z"></path><path d="M96.0997 27.0431V25.7255C96.0997 22.5882 94.6581 21.3333 92.1509 21.3333C89.7065 21.3333 88.3902 22.651 88.0142 24.9725C87.8888 25.6627 87.9515 26.2274 87.5754 26.2274H79.1138C78.6124 26.2274 78.6124 26.1019 78.6124 25.6627C78.6124 22.3372 81.7463 15.4353 92.6524 15.4353C100.362 15.4353 105.878 18.5098 105.878 27.0431V39.5921C105.878 42.4783 107.445 46.5568 107.445 47.1215C107.445 47.3724 107.257 47.4979 107.068 47.4979H97.6667C97.2279 47.4979 97.1652 47.247 96.8518 45.6783L96.6011 44.4862C96.4131 43.545 96.2877 43.2313 95.9117 43.2313C95.4102 43.2313 95.0968 44.3607 93.7179 45.6783C92.2136 47.0587 90.3959 47.9999 87.262 47.9999C82.185 47.9999 77.6095 45.1136 77.6095 38.8391C77.6095 31.8117 83.0625 28.8 91.1481 28.4862C95.3476 28.298 96.0997 28.7372 96.0997 27.0431ZM96.0997 36.1411V34.8862C96.0997 33.6313 95.7863 33.2548 94.7208 33.3176L92.4017 33.4431C89.4558 33.6313 87.7008 35.1372 87.7008 37.9607C87.7008 40.7215 89.205 42.1019 91.3988 42.1019C93.8433 42.1019 96.0997 39.8431 96.0997 36.1411Z"></path><path d="M60.5509 23.6548C60.5509 22.4627 60.0495 22.3372 57.7304 22.3372H56.6021C56.1634 22.3372 56.1007 22.0234 56.1007 19.4509V19.0117C56.1007 16.4392 56.1634 16.1882 56.6021 16.1882H57.9184C60.2375 16.1882 60.5509 15.9999 60.5509 14.8705V10.9804C60.5509 3.6392 64.2489 0 71.3943 0C74.2148 0 76.1579 0.439212 76.4713 0.627448C76.5966 0.752936 76.5966 0.941172 76.5966 3.26273V4.07842C76.5966 6.46272 76.5966 7.02742 76.4086 7.02742C76.2206 7.02742 75.3431 6.46272 73.8388 6.46272C71.8331 6.46272 70.5795 7.46664 70.5795 10.9804V14.8705C70.5795 15.9999 71.0182 16.1882 73.8388 16.1882H76.6593C77.2234 16.1882 77.2234 16.4392 77.2234 19.0117V19.4509C77.2234 22.0234 77.1607 22.3372 76.722 22.3372H73.8388C71.0182 22.3372 70.5795 22.4627 70.5795 23.6548V41.6626C70.5795 47.2469 70.3914 47.4979 69.89 47.4979H61.1777C60.6762 47.4979 60.5509 47.2469 60.5509 41.6626V23.6548Z"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M30.1574 0.740479C30.9676 0.740479 31.6169 1.39923 31.6944 2.20567C32.3853 9.39891 38.1102 15.1234 45.3039 15.8142C46.1104 15.8917 46.7692 16.541 46.7692 17.3511V30.8959C46.7692 31.706 46.1104 32.3553 45.3039 32.4328C38.1102 33.1236 32.3853 38.8481 31.6944 46.0414C31.6169 46.8478 30.9676 47.5065 30.1574 47.5065H16.6118C15.8016 47.5065 15.1523 46.8478 15.0748 46.0414C14.384 38.8481 8.65901 33.1236 1.46528 32.4328C0.658799 32.3553 0 31.706 0 30.8959V17.3511C0 16.541 0.658803 15.8917 1.46529 15.8142C8.65902 15.1234 14.384 9.39891 15.0748 2.20567C15.1523 1.39923 15.8016 0.740479 16.6118 0.740479H30.1574ZM9.39037 24.0839C9.39037 31.865 15.6915 38.1728 23.4644 38.1728C31.2373 38.1728 37.5385 31.865 37.5385 24.0839C37.5385 16.3028 31.2373 9.99498 23.4644 9.99498C15.6915 9.99498 9.39037 16.3028 9.39037 24.0839Z"></path></symbol><symbol id="ic-falmark" viewBox="0 0 46 48"><path d="M120 6.46345V41.6633C120 47.2476 119.937 47.4986 119.248 47.4986H110.724C110.034 47.4986 109.909 47.2476 109.909 41.6633V6.46345C109.909 0.879154 110.034 0.628174 110.724 0.628174H119.248C119.937 0.628174 120 0.879154 120 6.46345Z"></path><path d="M96.0997 27.0431V25.7255C96.0997 22.5882 94.6581 21.3333 92.1509 21.3333C89.7065 21.3333 88.3902 22.651 88.0142 24.9725C87.8888 25.6627 87.9515 26.2274 87.5754 26.2274H79.1138C78.6124 26.2274 78.6124 26.1019 78.6124 25.6627C78.6124 22.3372 81.7463 15.4353 92.6524 15.4353C100.362 15.4353 105.878 18.5098 105.878 27.0431V39.5921C105.878 42.4783 107.445 46.5568 107.445 47.1215C107.445 47.3724 107.257 47.4979 107.068 47.4979H97.6667C97.2279 47.4979 97.1652 47.247 96.8518 45.6783L96.6011 44.4862C96.4131 43.545 96.2877 43.2313 95.9117 43.2313C95.4102 43.2313 95.0968 44.3607 93.7179 45.6783C92.2136 47.0587 90.3959 47.9999 87.262 47.9999C82.185 47.9999 77.6095 45.1136 77.6095 38.8391C77.6095 31.8117 83.0625 28.8 91.1481 28.4862C95.3476 28.298 96.0997 28.7372 96.0997 27.0431ZM96.0997 36.1411V34.8862C96.0997 33.6313 95.7863 33.2548 94.7208 33.3176L92.4017 33.4431C89.4558 33.6313 87.7008 35.1372 87.7008 37.9607C87.7008 40.7215 89.205 42.1019 91.3988 42.1019C93.8433 42.1019 96.0997 39.8431 96.0997 36.1411Z"></path><path d="M60.5509 23.6548C60.5509 22.4627 60.0495 22.3372 57.7304 22.3372H56.6021C56.1634 22.3372 56.1007 22.0234 56.1007 19.4509V19.0117C56.1007 16.4392 56.1634 16.1882 56.6021 16.1882H57.9184C60.2375 16.1882 60.5509 15.9999 60.5509 14.8705V10.9804C60.5509 3.6392 64.2489 0 71.3943 0C74.2148 0 76.1579 0.439212 76.4713 0.627448C76.5966 0.752936 76.5966 0.941172 76.5966 3.26273V4.07842C76.5966 6.46272 76.5966 7.02742 76.4086 7.02742C76.2206 7.02742 75.3431 6.46272 73.8388 6.46272C71.8331 6.46272 70.5795 7.46664 70.5795 10.9804V14.8705C70.5795 15.9999 71.0182 16.1882 73.8388 16.1882H76.6593C77.2234 16.1882 77.2234 16.4392 77.2234 19.0117V19.4509C77.2234 22.0234 77.1607 22.3372 76.722 22.3372H73.8388C71.0182 22.3372 70.5795 22.4627 70.5795 23.6548V41.6626C70.5795 47.2469 70.3914 47.4979 69.89 47.4979H61.1777C60.6762 47.4979 60.5509 47.2469 60.5509 41.6626V23.6548Z"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M30.1574 0.740479C30.9676 0.740479 31.6169 1.39923 31.6944 2.20567C32.3853 9.39891 38.1102 15.1234 45.3039 15.8142C46.1104 15.8917 46.7692 16.541 46.7692 17.3511V30.8959C46.7692 31.706 46.1104 32.3553 45.3039 32.4328C38.1102 33.1236 32.3853 38.8481 31.6944 46.0414C31.6169 46.8478 30.9676 47.5065 30.1574 47.5065H16.6118C15.8016 47.5065 15.1523 46.8478 15.0748 46.0414C14.384 38.8481 8.65901 33.1236 1.46528 32.4328C0.658799 32.3553 0 31.706 0 30.8959V17.3511C0 16.541 0.658803 15.8917 1.46529 15.8142C8.65902 15.1234 14.384 9.39891 15.0748 2.20567C15.1523 1.39923 15.8016 0.740479 16.6118 0.740479H30.1574ZM9.39037 24.0839C9.39037 31.865 15.6915 38.1728 23.4644 38.1728C31.2373 38.1728 37.5385 31.865 37.5385 24.0839C37.5385 16.3028 31.2373 9.99498 23.4644 9.99498C15.6915 9.99498 9.39037 16.3028 9.39037 24.0839Z"></path></symbol><symbol id="ic-magnific" viewBox="0 0 48 48"><path d="M27.6002 11L24 19.9654L20.4016 11H13.2012L6.00076 37C5.90425 37 15.0004 37 15.0004 37L24 25.3443L32.9996 37C32.9996 37 42.0958 37 41.9992 37L34.8006 11H27.6002Z"/></symbol><symbol id="ic-claude" viewBox="0 0 24 24"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></symbol><symbol id="ic-gemini" viewBox="0 0 24 24"><path d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></symbol><symbol id="ic-openai" viewBox="0 0 24 24"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></symbol><symbol id="ic-deepmind" viewBox="0 0 24 24"><path d="m5.99,1.62a8.54,8.54 0 0 0 -2.54,6.83c0.35,4.4 4.51,7.99 8.28,7.99c3.5,0 4.88,-3.06 4.54,-5.14a4.32,4.32 0 0 0 -0.95,-2.07c0.63,0.34 1.24,0.77 1.81,1.3c1.52,1.41 2.44,3.23 2.58,5.1c0.33,4.13 -2.73,8.37 -7.85,8.37c-1.69,0 -3.48,-0.43 -4.98,-1.14c-4.06,-1.92 -6.88,-6.06 -6.88,-10.86c0,-4.43 2.41,-8.3 5.99,-10.38zm6.15,-1.62c1.69,0 3.48,0.43 4.98,1.14a12,12 0 0 1 6.88,10.86c0,4.43 -2.41,8.3 -5.99,10.38a8.54,8.54 0 0 0 2.54,-6.83c-0.35,-4.4 -4.51,-7.99 -8.28,-7.99c-3.5,0 -4.88,3.06 -4.54,5.14a4.3,4.3 0 0 0 0.96,2.07a8.72,8.72 0 0 1 -1.81,-1.3c-1.52,-1.41 -2.44,-3.23 -2.59,-5.1c-0.33,-4.13 2.73,-8.37 7.85,-8.37z"/></symbol><symbol id="ic-bytedance" viewBox="0 0 24 24"><path d="M19.8772 1.4685L24 2.5326v18.9426l-4.1228 1.0563V1.4685zm-13.3481 9.428l4.115 1.0641v8.9786l-4.115 1.0642v-11.107zM0 2.572l4.115 1.0642v16.7354L0 21.428V2.572zm17.4553 5.6205v11.107l-4.1228-1.0642V9.2568l4.1228-1.0642z"/></symbol><symbol id="ic-elevenlabs" viewBox="0 0 24 24"><path d="M4.6035 0v24h4.9317V0zm9.8613 0v24h4.9317V0z"/></symbol><symbol id="ic-suno" viewBox="0 0 24 24"><path d="M16.5 0C20.642 0 24 5.373 24 12h-9c0 6.627-3.358 12-7.5 12C3.358 24 0 18.627 0 12h9c0-6.627 3.358-12 7.5-12Z"/></symbol><symbol id="ic-pr" viewBox="0 0 24 24"><path d="M10.15 8.42a2.93 2.93 0 00-1.18-.2 13.9 13.9 0 00-1.09.02v3.36l.39.02h.53c.39 0 .78-.06 1.15-.18.32-.09.6-.28.82-.53.21-.25.31-.59.31-1.03a1.45 1.45 0 00-.93-1.46zM19.75.3H4.25A4.25 4.25 0 000 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.09 11.65c-.4.56-.96.98-1.61 1.22-.68.25-1.43.34-2.25.34l-.5-.01-.43-.01v3.21a.12.12 0 01-.11.14H5.82c-.08 0-.12-.04-.12-.13V6.42c0-.07.03-.11.1-.11l.56-.01.76-.02.87-.02.91-.01c.82 0 1.5.1 2.06.31.5.17.96.45 1.34.82.32.32.57.71.73 1.14.15.42.23.85.23 1.3 0 .86-.2 1.57-.6 2.13zm6.82-3.15v1.95c0 .08-.05.11-.16.11a4.35 4.35 0 00-1.92.37c-.19.09-.37.21-.51.37v5.1c0 .1-.04.14-.13.14h-1.97a.14.14 0 01-.16-.12v-5.58l-.01-.75-.02-.78c0-.23-.02-.45-.04-.68a.1.1 0 01.07-.11h1.78c.1 0 .18.07.2.16a3.03 3.03 0 01.13.92c.3-.35.67-.64 1.08-.86a3.1 3.1 0 011.52-.39c.07-.01.13.04.14.11v.04z"/></symbol><symbol id="ic-ae" viewBox="0 0 24 24"><path d="M8.54 10.73c-.1-.31-.19-.61-.29-.92s-.19-.6-.27-.89c-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.13.51-.29.98-.44 1.4h2.54c-.06-.21-.14-.46-.23-.72-.09-.27-.18-.56-.27-.86zm8.58-.29c-.55-.03-1.07.26-1.33.76-.12.23-.19.47-.22.72h2.109c.26 0 .45 0 .57-.01.08-.01.16-.03.23-.08v-.1c0-.13-.021-.25-.061-.37-.178-.56-.708-.94-1.298-.92zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.04 16.511h-2.09c-.07.01-.14-.041-.16-.11l-.82-2.4H5.92l-.76 2.36c-.02.09-.1.15-.19.14H3.09c-.11 0-.14-.06-.11-.18L6.2 7.39c.03-.1.06-.19.1-.31.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.07 0 .12.03.13.08l3.65 10.25c.03.11.001.161-.1.161zm7.851-3.991c-.021.189-.031.33-.041.42-.01.07-.069.13-.14.13-.06 0-.17.01-.33.021-.159.02-.35.029-.579.029-.23 0-.471-.04-.73-.04h-3.17c.039.31.14.62.31.89.181.271.431.48.729.601.4.17.841.26 1.281.25.35-.011.699-.04 1.039-.11.311-.039.61-.119.891-.23.05-.039.08-.02.08.08v1.531c0 .039-.01.08-.021.119-.021.03-.04.051-.069.07-.32.14-.65.24-1 .3-.471.09-.94.13-1.42.12-.761 0-1.4-.12-1.92-.35-.49-.211-.921-.541-1.261-.95-.319-.39-.55-.83-.69-1.31-.14-.471-.209-.961-.209-1.461 0-.539.08-1.07.25-1.59.16-.5.41-.96.75-1.37.33-.4.739-.72 1.209-.95.471-.23 1.03-.31 1.67-.31.531-.01 1.06.09 1.55.31.41.18.77.45 1.05.8.26.34.47.72.601 1.14.129.4.189.81.189 1.22 0 .24-.01.45-.019.64z"/></symbol><symbol id="ic-instagram" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol><symbol id="ic-youtube" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></symbol><symbol id="ic-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol><symbol id="ic-upwork" viewBox="0 0 24 24"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></symbol><symbol id="ic-kling" viewBox="0 0 24 24"><path d="M5 3h3.6v7.4L15 3h4.4l-7 7.7L19.6 21h-4.5l-5.2-7.6-1.3 1.4V21H5z"/></symbol><symbol id="ic-topaz" viewBox="0 0 24 24"><path d="M7 3h10l5 6-10 12L2 9zm1.1 2L5 9h4.3l1.3-4zm4.9 0-1.3 4h5.2L15.6 5zm4.3 0 1.4 4H19zM4.9 11l6.1 7.3L8.9 11zm6.2 0 1 7.6 1-7.6zm4 0-2.1 7.3 6.1-7.3z" fill-rule="evenodd"/></symbol></svg>
-<noscript><style>
-.reveal{opacity:1 !important;transform:none !important}
-</style></noscript>
-
-<a href="#main" class="skip-link" data-en="Skip to content" data-tr="İçeriğe geç">Skip to content</a>
-
-<div class="blobs" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div><div class="blob b5"></div></div>
-
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#home" class="brand" id="brandTop" aria-label="Eray Balat — Director and Creative Producer, back to top"><span class="brand-mark" aria-hidden="true"><svg class="sj-mark" viewBox="0 0 120 120" width="36" height="36" aria-hidden="true" focusable="false"><defs><clipPath id="sjClip"><path d="M60.0 13.5L73.6 27.1L92.9 27.1L92.9 46.4L106.5 60.0L92.9 73.6L92.9 92.9L73.6 92.9L60.0 106.5L46.4 92.9L27.1 92.9L27.1 73.6L13.5 60.0L27.1 46.4L27.1 27.1L46.4 27.1Z"/></clipPath></defs><g><path d="M60.0 1.0L77.3 18.3L101.7 18.3L101.7 42.7L119.0 60.0L101.7 77.3L101.7 101.7L77.3 101.7L60.0 119.0L42.7 101.7L18.3 101.7L18.3 77.3L1.0 60.0L18.3 42.7L18.3 18.3L42.7 18.3Z" fill="#5a3b22"/><path d="M60.0 3.0L76.7 19.7L100.3 19.7L100.3 43.3L117.0 60.0L100.3 76.7L100.3 100.3L76.7 100.3L60.0 117.0L43.3 100.3L19.7 100.3L19.7 76.7L3.0 60.0L19.7 43.3L19.7 19.7L43.3 19.7Z" fill="#f3e6c8"/><path d="M60.0 8.5L75.1 23.6L96.4 23.6L96.4 44.9L111.5 60.0L96.4 75.1L96.4 96.4L75.1 96.4L60.0 111.5L44.9 96.4L23.6 96.4L23.6 75.1L8.5 60.0L23.6 44.9L23.6 23.6L44.9 23.6Z" fill="#3fb3dc"/><path d="M60.0 12.0L74.1 26.1L93.9 26.1L93.9 45.9L108.0 60.0L93.9 74.1L93.9 93.9L74.1 93.9L60.0 108.0L45.9 93.9L26.1 93.9L26.1 74.1L12.0 60.0L26.1 45.9L26.1 26.1L45.9 26.1Z" fill="#0a2a52"/></g><image href="/assets/eray-atli-384.webp" x="12" y="12" width="96" height="96" preserveAspectRatio="xMidYMid slice" clip-path="url(#sjClip)"/></svg></span><span class="brand-wm"><b>ERAY BALAT</b><i lang="en">Director · Creative Producer</i></span></a>
-    <nav class="nav-links" id="navlinks">
-      <a href="#featured"  data-en="Featured" data-tr="Öne çıkanlar">Featured</a>
-      <a href="#ugc"       data-en="Ads &amp; UGC" data-tr="Reklam ve UGC">Ads &amp; UGC</a>
-      <a href="#films"     data-en="Short films" data-tr="Kısa filmler">Short films</a>
-      <a href="#about"     data-en="About" data-tr="Hakkımda">About</a>
-      <a href="/hire/" data-hire data-en="Services" data-tr="Hizmetler">Services</a>
-      <span class="nav-ctas">
-        <a class="nav-cta quote-nav" href="#contact" data-en="Get a quote →" data-tr="Teklif al →">Get a quote →</a>
-        <a class="nav-cta ghost case-nav" href="/files/"><svg class="cc-mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/><path d="M8 8.4a3 3 0 0 1 2.4-1.2" stroke-width="1.4"/></svg><span data-en="Detective mode" data-tr="Dedektif modu">Detective mode</span></a>
-      </span>
-    </nav>
-    <div class="nav-right">
-      <div class="nav-studio" role="group" aria-label="Studio status">
-        <a class="ns-row ns-go" href="#contact"><span class="ns-dot" aria-hidden="true"></span><b data-en="Taking projects" data-tr="Proje alıyorum">Taking projects</b><span class="ns-arrow" aria-hidden="true">→</span></a>
-        <div class="ns-row ns-small ns-tr"><svg class="tr-badge" viewBox="0 0 24 24" aria-hidden="true"><path fill="#2f6fe8" d="M12 1.6l9 5.2v10.4l-9 5.2-9-5.2V6.8z"/><path fill="#fff" d="M12 6.9l1.5 3.1 3.4.5-2.5 2.4.6 3.4L12 14.7l-3 1.6.6-3.4-2.5-2.4 3.4-.5z"/></svg><span data-en="Top Rated on Upwork" data-tr="Upwork'te Top Rated">Top Rated on Upwork</span></div><div class="ns-row ns-small"><span class="ns-star" aria-hidden="true">★</span> <span data-en="5.0 · 100% Job Success" data-tr="5.0 · %100 iş başarısı">5.0 · 100% Job Success</span></div>
-        <div class="ns-social"><a href="https://www.upwork.com/freelancers/eraybalat" target="_blank" rel="noopener me" aria-label="Upwork"><svg aria-hidden="true"><use href="#ic-upwork"/></svg></a><a href="https://www.linkedin.com/in/eraybalat/" target="_blank" rel="noopener me" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#ic-linkedin"/></svg></a><a href="https://www.instagram.com/documenteray/" target="_blank" rel="noopener me" aria-label="Instagram"><svg aria-hidden="true"><use href="#ic-instagram"/></svg></a></div>
-      </div>
-      <div class="lang" role="group" aria-label="Language">
-        <button class="lang-btn active" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
-        <button class="lang-btn" data-lang="tr" aria-pressed="false" aria-label="Türkçe">TR</button>
-        <button class="lang-btn lang-globe" type="button" aria-expanded="false" aria-controls="langMenu" aria-label="More languages" title="More languages"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg><span class="lg-code"></span></button>
-      </div>
-      <div class="lang-menu" id="langMenu" hidden>
-        <a href="/fr/" lang="fr" hreflang="fr">Français</a><a href="/de/" lang="de" hreflang="de">Deutsch</a><a href="/it/" lang="it" hreflang="it">Italiano</a><a href="/es/" lang="es" hreflang="es">Español</a><a href="/pt/" lang="pt" hreflang="pt">Português</a><a href="/fi/" lang="fi" hreflang="fi">Suomi</a><a href="/zh/" lang="zh" hreflang="zh">中文</a><a href="/ja/" lang="ja" hreflang="ja">日本語</a><a href="/ko/" lang="ko" hreflang="ko">한국어</a><a href="/ar/" lang="ar" hreflang="ar" dir="rtl">العربية</a>
-        <span class="lm-note" data-en="AI-assisted translations" data-tr="Yapay zekâ destekli çeviriler">AI-assisted translations</span>
-      </div>
-      <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
-    </div>
-  </div>
+<a class="skip" href="#contact">Skip to contact</a>
+<header class="bar">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M0 0H32V22H26V16A12 12 0 0 0 16 4A12 12 0 0 0 6 16V22H0Z"/><path class="lt" d="M6 24H26V28H6ZM6 30H26V32H6Z"/></svg><span><b>Eray Balat</b> <small>Citrine Studio</small></span></a>
+  <nav class="links" aria-label="Main menu"><a href="/films/">Films</a><a class="st" href="#studio">Studio</a><details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.5 2.5 3.8 5.6 3.8 9.2s-1.3 6.7-3.8 9.2c-2.5-2.5-3.8-5.6-3.8-9.2s1.3-6.7 3.8-9.2"/></svg></summary><div><a href="/" aria-current="true" lang="en">English</a><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/pt/" hreflang="pt" lang="pt">Português</a><a href="/fi/" hreflang="fi" lang="fi">Suomi</a><a href="/zh/" hreflang="zh" lang="zh">中文</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/ko/" hreflang="ko" lang="ko">한국어</a><a href="/ar/" hreflang="ar" lang="ar">العربية</a></div></details><a class="b" href="#contact"><span class="l">Tell us about your project</span><span class="s">Write to us</span></a></nav>
 </header>
-<!-- available-for-work badge -->
-
-
-
-<div class="hero-wrap">
-
-  <!-- HERO -->
-  <section class="hero" id="home">
-    <picture class="hero-poster"><source media="(max-width:760px)" srcset="/kis/hero-gevher30-poster.webp" width="1600" height="1066" /><img src="/kis/hero-gevher30-poster.webp" width="1600" height="1066" alt="" fetchpriority="high" decoding="async" /></picture>
-    <video class="hero-bg" id="heroVid" autoplay muted loop playsinline preload="none" data-src="/kis/hero-gevher30.mp4"></video>
-    <button type="button" class="hero-pause" id="heroPause" aria-pressed="false" aria-label="Pause background video" hidden><span aria-hidden="true"></span></button>
-    <div class="hero-ov"></div>
-    <a class="y26" href="/2026/"><span class="y26-n" aria-hidden="true">2026</span><span class="y26-t" data-en="Our year in review is out" data-tr="Yıl özetimiz yayında">Our year in review is out</span><span class="y26-go" data-en="Watch →" data-tr="İzle →">Watch →</span></a>
-    <a class="topbar" href="#contact"><span class="tb-dot" aria-hidden="true"></span><span class="tb-a" data-en="Open for new projects" data-tr="Yeni projelere açığım">Open for new projects</span><span class="tb-sep" aria-hidden="true">·</span><span class="tb-b" data-en="5 films in production right now" data-tr="Şu an 5 film yapımda">5 films in production right now</span><span class="tb-go" data-en="Get a quote →" data-tr="Teklif al →">Get a quote →</span></a>
-   
-    <h1 class="rin hero-brush" data-en="&lt;em&gt;Frame by frame&lt;/em&gt;, with AI." data-tr="&lt;em&gt;Kare kare&lt;/em&gt;, yapay zekâyla."><em>Frame by frame</em>, with AI.</h1>
-    <div class="cta-row rin">
-      <a href="#featured" class="btn btn-grad" data-en="See the work ↓" data-tr="İşleri gör ↓">See the work ↓</a>
-      <a href="#contact" class="btn btn-quote" data-en="Get a quote in 24h →" data-tr="24 saatte teklif al →">Get a quote in 24h →</a>
-    </div>
-  </section>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ar" viewBox="0 0 12 18"><path d="M1 17.4V8.2A8 8 0 0 1 6 .8a8 8 0 0 1 5 7.4v9.2Z"/></symbol><symbol id="pl" viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></symbol></svg>
+<main id="top">
+<section id="kus" aria-label="Gevher Nesibe Hospital in Kayseri, built in 1206, seen from above at dawn. Two stone courtyards lit by candles, and four halls with open roofs, a film playing in each."><b id="home" class="at"></b><b id="main" class="at"></b><b id="play" class="at"></b><b id="films" class="at"></b><b id="featured" class="at"></b><b id="work" class="at"></b><b id="moons-candle" class="at"></b><b id="moon" class="at"></b><b id="a175" class="at"></b><b id="iletisim" class="at"></b><b id="gevher" class="at"></b><b id="gevher-nesibe" class="at"></b><b id="here" class="at"></b>
+<div class="soz"><h1 class="baslik"><span>We film what’s there.</span> <span>We build what isn’t.</span></h1><p class="alt">A hybrid film studio for hotels, universities, real estate and brands: camera, 3D and AI.</p></div>
+<div class="levha"><picture class="arka"><source media="(prefers-reduced-motion:reduce) and (max-aspect-ratio:19/20)" srcset="/kus/web/duz-tel.webp"><source media="(prefers-reduced-motion:reduce)" srcset="/kus/web/duz-pc.webp"><source media="(max-aspect-ratio:19/20)" srcset="/kus/web/cizim-tel.webp"><img src="/kus/web/cizim-pc.webp" alt="" fetchpriority="high"></picture>
+<a class="k k1" href="/gevher-nesibe/" data-oda="E3" data-oda-ad="Cinema A" data-adres="cinema-a" data-kay="0.42" data-yt="OzxxY7xD6UA" data-nocc data-title="Gevher Nesibe, 1206" data-made="A Citrine Studio × ERÜ TV Studios production. Our part is the opening, set in 1206. Built in 3D: the hospital, from survey drawings. Made with AI: the people, light and movement of 1206, and the music. The scenes of today are the faculty’s own footage." data-more="/gevher-nesibe/" data-more-text="How we built it" aria-label="Cinema A. University film: a 1206 hospital. Gevher Nesibe. Watch, 3:45."><video muted loop playsinline preload="auto" data-ad="gevher" tabindex="-1" aria-hidden="true"></video><svg class="alan" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="pc"><path class="h1" d="M6.95 0.00L100.00 0.00L98.00 100.00L0.00 100.00Z"/><path class="h2" d="M6.95 0.00L100.00 0.00L98.00 100.00L0.00 100.00Z"/></g><g class="tel"><path class="h1" d="M3.33 0.00L100.00 0.00L99.91 100.00L0.00 100.00Z"/><path class="h2" d="M3.33 0.00L100.00 0.00L99.91 100.00L0.00 100.00Z"/></g></svg><span class="kapi-label" aria-hidden="true"><b><span class="uzun">University film: a 1206 hospital</span><span class="kisa">University film</span></b><small><u>Cinema A</u>Gevher Nesibe <i>3:45</i></small></span></a>
+<a class="k k2" href="/moons-candle/" data-oda="N" data-oda-ad="Cinema B" data-adres="cinema-b" data-from="1.7" data-kay="0.42" data-film="/avlu/films/moon.mp4" data-wide data-lines="moon" data-title="The Moon’s Candle" data-made="Directed by Eray Balat and Berkay Efe Balat. Built in 3D: one courtyard, where every shot was planned first. Made with AI: picture, movement, voice, music and sound." data-more="/moons-candle/" data-more-text="How we built it" aria-label="Cinema B. Our own short film. The Moon’s Candle. Watch, 2:06."><video muted loop playsinline preload="auto" data-ad="moon" tabindex="-1" aria-hidden="true"></video><svg class="alan" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="pc"><path class="h1" d="M0.00 0.00L93.05 0.00L100.00 100.00L2.00 100.00Z"/><path class="h2" d="M0.00 0.00L93.05 0.00L100.00 100.00L2.00 100.00Z"/></g><g class="tel"><path class="h1" d="M0.00 0.00L96.67 0.00L100.00 100.00L0.09 100.00Z"/><path class="h2" d="M0.00 0.00L96.67 0.00L100.00 100.00L0.09 100.00Z"/></g></svg><span class="kapi-label" aria-hidden="true"><b><span class="uzun">Our own short film</span><span class="kisa">Short film</span></b><small><u>Cinema B</u>The Moon’s Candle <i>2:06</i></small></span></a>
+<a class="k k3" href="/aydinlikevler-175/" data-oda="W3" data-oda-ad="Cinema C" data-adres="cinema-c" data-kay="0.36" data-film="/aydinlikevler-175/film-2.mp4" data-tall data-cc="a175-2" data-cc-on="en" data-title="Aydınlıkevler 175" data-made="Filmed: the plot, the street, the presenter. Built in 3D: the trams, and the building to its floor plans. Made with AI: façades, street life, interiors, nightfall." data-more="/aydinlikevler-175/" data-more-text="How we built it" aria-label="Cinema C. Property film for a developer. Aydınlıkevler 175. Watch, 0:30."><video muted loop playsinline preload="auto" data-ad="a175" tabindex="-1" aria-hidden="true"></video><svg class="alan" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="pc"><path class="h1" d="M7.43 0.00L100.00 0.00L97.86 100.00L0.00 100.00Z"/><path class="h2" d="M7.43 0.00L100.00 0.00L97.86 100.00L0.00 100.00Z"/></g><g class="tel"><path class="h1" d="M3.60 0.00L100.00 0.00L99.90 100.00L0.00 100.00Z"/><path class="h2" d="M3.60 0.00L100.00 0.00L99.90 100.00L0.00 100.00Z"/></g></svg><span class="kapi-label" aria-hidden="true"><b><span class="uzun">Property film for a developer</span><span class="kisa">Property film</span></b><small><u>Cinema C</u>Aydınlıkevler 175 <i>0:30</i></small></span></a>
+<a class="k k4" href="/gecmisten-gelecege/" data-oda="W2" data-oda-ad="Cinema D" data-adres="cinema-d" data-from="0.3" data-kay="0.40" data-film-tel="/avlu/loops/iletisim5-s.mp4" data-ratio-tel="1.3333" data-film="/avlu/loops/iletisim5.mp4" data-loop data-ratio="2.37" data-title="From Past to Future" data-made="Coming soon. For Erciyes University, Faculty of Communication." data-more="/gecmisten-gelecege/" data-more-text="Look inside" aria-label="Cinema D. University film, coming soon. From Past to Future. Look inside."><video muted loop playsinline preload="auto" data-ad="iletisim" tabindex="-1" aria-hidden="true"></video><svg class="alan" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><g class="pc"><path class="h1" d="M0.00 0.00L92.57 0.00L100.00 100.00L2.14 100.00Z"/><path class="h2" d="M0.00 0.00L92.57 0.00L100.00 100.00L2.14 100.00Z"/></g><g class="tel"><path class="h1" d="M0.00 0.00L96.40 0.00L100.00 100.00L0.10 100.00Z"/><path class="h2" d="M0.00 0.00L96.40 0.00L100.00 100.00L0.10 100.00Z"/></g></svg><span class="kapi-label" aria-hidden="true"><b><span class="uzun">University film, coming soon</span><span class="kisa">Coming soon</span></b><small><u>Cinema D</u>From Past to Future</small></span></a>
+</div><canvas aria-hidden="true"></canvas>
+<p class="yapi">The building: Gevher Nesibe Hospital, Kayseri, 1206. Our own 3D model, built from survey drawings.</p>
+<div id="dur" data-dur="Pause" data-oynat="Play" data-dur-duy="Pause the previews" data-oynat-duy="Play the previews"></div>
+<noscript><p class="jssiz">Each film opens on its own page. To write to us: <a href="mailto:eray@eraybalat.com">eray@eraybalat.com</a></p></noscript>
+</section>
+<div id="oda" aria-hidden="true"><img class="still" alt=""><canvas class="perde"></canvas><canvas class="motor"></canvas></div>
+<template id="sz" data-tam="Full screen"><span class="pt"></span><span class="sag"><button type="button" class="x">Close</button><a class="dugme" href="#contact"><span class="l">Tell us about your project</span><span class="s">Write to us</span></a></span></template>
+<template id="sz-E3"><div class="kunye"><h2>Gevher Nesibe, 1206</h2><p>A hospital from 1206, rebuilt in 3D from survey drawings.</p></div><div class="bilgi"><p>For Erciyes University, Faculty of Medicine. A Citrine Studio × ERÜ TV Studios production.</p><p>Our part is the opening, set in 1206. 3D: the hospital. AI: the people, light and movement of 1206, and the music. Today’s scenes: the faculty’s own footage.</p><p class="bag"><a href="/gevher-nesibe/">How we built it</a><button type="button" class="sonraki">Next film</button></p></div><p class="film-yok" role="status" hidden>The film did not load. <a href="/gevher-nesibe/">Gevher Nesibe, 1206</a></p></template>
+<template id="sz-N"><div class="kunye"><h2>The Moon’s Candle</h2><p>The Moon’s candle goes out, and she comes down to ask for fire.</p></div><div class="bilgi"><p>First place, Creative Track, Generative Media Hackathon Istanbul, 28-29 November 2026.</p><p>3D: one courtyard, where every shot was planned first. AI: picture, movement, voice, music and sound.</p><p class="bag"><a href="/moons-candle/">How we built it</a><button type="button" class="sonraki">Next film</button></p></div><p class="film-yok" role="status" hidden>The film did not load. <a href="/moons-candle/">The Moon’s Candle</a></p></template>
+<template id="sz-W3"><div class="kunye"><h2>Aydınlıkevler 175</h2><p>The presenter never moves; behind, two years of building work finish in a single shot.</p></div><div class="bilgi"><p>For the developer Alphan İnşaat. 30 seconds, vertical.</p><p>Filmed: the plot, the street, the presenter. 3D: the trams, and the building to its floor plans. AI: façades, street life, interiors, nightfall.</p><p class="bag"><a href="/aydinlikevler-175/">How we built it</a><button type="button" class="sonraki">Next film</button></p></div><p class="film-yok" role="status" hidden>The film did not load. <a href="/aydinlikevler-175/">Aydınlıkevler 175</a></p></template>
+<template id="sz-W2"><div class="kart" data-t="0"><b>Coming soon</b></div><div class="kunye"><h2>From Past to Future</h2><p>Our new film for Erciyes University’s Faculty of Communication.</p></div><div class="bilgi"><p>The historical scenes are recreated with AI. The faculty is filmed on location.</p><p class="bag"><a href="/gecmisten-gelecege/">About the film</a><button type="button" class="sonraki">Next film</button></p></div><p class="film-yok" role="status" hidden>The film did not load. <a href="/gecmisten-gelecege/">From Past to Future</a></p></template>
+<div class="alt-yer">
+<div class="yuru"><i class="zemin"></i><i class="yol"></i><i class="alev sol"></i><i class="alev sag"></i>
+<section class="isler" aria-labelledby="h-is">
+<p class="yapi2">The building: Gevher Nesibe Hospital, Kayseri, 1206. Our own 3D model, built from survey drawings.</p>
+<div class="giris l" id="make"><b id="ugc" class="at"></b><b id="services" class="at"></b><h2 id="h-is">What we make</h2><p>If your building exists, we show it as it is. Every film here says which pictures were filmed, which were built in 3D and which were made with AI.</p></div>
+<article class="hal hal1 r"><div class="cer"><div class="ic"><img src="/kus/alt/mekan.webp" alt="The same plot three ways: the empty plot as filmed, the 3D building on it, the finished building at night." width="1040" height="585" loading="lazy" decoding="async"><video class="gece" muted loop playsinline preload="none" data-src="/kus/alt/mekan-gece.mp4" tabindex="-1" aria-hidden="true"></video><span class="pay uc"><i>Filmed</i><i>3D</i><i>AI</i></span></div><img class="tas" src="/kus/alt/cer-mekan.webp" alt="" width="1080" height="707" loading="lazy" decoding="async"></div><h3><a href="/aydinlikevler-175/">Places and real estate</a></h3><p>Hotels, campuses, buildings still on paper. We film what stands and build the rest to plan.</p><small><u>Aydınlıkevler 175</u> <i>23 days from storyboard to delivery</i></small></article>
+<article class="hal hal2 l"><div class="cer"><div class="ic"><img src="/kus/alt/okul-1.webp" alt="Left, the grey 3D model of the hospital; right, the same view in 1206 with Mount Erciyes behind it." width="1040" height="585" loading="lazy" decoding="async"><span class="bol"><img src="/kus/alt/okul-2.webp" alt="" width="1040" height="585" loading="lazy" decoding="async"></span><span class="pay"><i>3D model</i><i>AI</i></span></div><img class="tas" src="/kus/alt/cer-okul.webp" alt="" width="1080" height="707" loading="lazy" decoding="async"></div><h3><a href="/gevher-nesibe/#institutions">Universities and institutions</a></h3><p>Promotional films, campus films, anniversary films. We film today and rebuild the past from its sources.</p><small><u>Gevher Nesibe, 1206</u> <i>About three months</i></small></article>
+<article class="hal hal3 r"><div class="cer"><div class="ic"><img src="/kus/alt/urun-1.webp" alt="Left, the café’s real window; right, a giant teddy bear looking in through the same window." width="1040" height="585" loading="lazy" decoding="async"><span class="bol"><img src="/kus/alt/urun-2.webp" alt="" width="1040" height="585" loading="lazy" decoding="async"></span><span class="pay"><i>Photo</i><i>AI</i></span></div><img class="tas" src="/kus/alt/cer-urun.webp" alt="" width="1080" height="707" loading="lazy" decoding="async"></div><h3><a href="/no3-coffee/">Products and ads</a></h3><p>Launch films, app films, and the short cuts that go with them.</p><small><u>No.3 Coffee</u> <i>One to three weeks</i></small></article>
+<p class="tum l"><a href="/films/">All films</a><a href="/hire/">Services</a></p>
+</section>
+<section class="kanit" aria-labelledby="h-st">
+<div class="soz2 l" id="reviews"><h2>Clients say</h2><blockquote><p>“He was outstanding from the first cut to the last. He caught continuity and pacing problems I’d missed … and hit every milestone early or on time.”</p><footer>Film director, United States, on a trailer we cut</footer></blockquote><blockquote><p>“Overall, congratulations on the production quality. The interface effects look great; the idea is very strong and fits the app perfectly.”</p><footer>Alper Tellioğlu, TennisCut. Translated from Turkish.</footer></blockquote></div>
+<div class="mus r"><h2>Clients</h2><ul><li><span class="im"><img src="/kus/alt/l-eru-en.webp" alt="" width="42" height="42" loading="lazy" decoding="async"></span><span>Erciyes University</span></li><li><span class="im"><img src="/kus/alt/l-alphan.webp" alt="Alphan İnşaat" width="139" height="16" loading="lazy" decoding="async"></span></li><li><span class="im"><img src="/kus/alt/l-tenniscut.webp" alt="" width="38" height="24" loading="lazy" decoding="async"></span><span>TennisCut</span></li><li><span class="im"><img src="/kus/alt/l-no3.webp" alt="" width="38" height="30" loading="lazy" decoding="async"></span><span>No.3 Coffee</span></li><li><span class="im"><img src="/kus/alt/l-blarma.webp" alt="" width="32" height="34" loading="lazy" decoding="async"></span><span>Blarma</span></li><li><span>bahs.</span></li></ul></div>
+<div class="std l" id="studio"><b id="about" class="at"></b><h2 id="h-st">The studio</h2><p>Film director and creative producer Eray Balat. Twenty films delivered in 2026. Based in Kayseri, working in Türkiye, Europe and the US, in Turkish and English.</p><p class="yil"><a href="/2026/">Our 2026</a></p></div>
+<div class="bas r"><h2>Press</h2><p>The Moon’s Candle, first place in the Creative Track. Generative Media Hackathon Istanbul, 28-29 November 2026.</p><p>In the press: <a href="https://www.dha.com.tr/yerel-haberler/kayseri/750-yillik-selcuklu-minyaturlerini-yapay-zeka-i-2999342" target="_blank" rel="noopener">DHA</a>, <a href="https://yerel-haberler.haberturk.com/kayseri-haberleri/750-yillik-selcuklu-minyaturlerini-yapay-zeka-ile-canlandirdi-turkiye-birincisi-oldu-119549764" target="_blank" rel="noopener">Habertürk</a>, <a href="https://www.sabah.com.tr/teknokulis/haberler/2026/12/12/750-yillik-selcuklu-minyaturlerini-yapay-zeka-ile-canlandirdi-turkiye-birincisi-oldu" target="_blank" rel="noopener">Sabah</a> and <a href="https://www.takvim.com.tr/guncel/2026/12/13/selcuklu-minyaturlerini-yapay-zekayla-canlandirdi-turkiye-birincisi-oldu" target="_blank" rel="noopener">Takvim</a>.</p></div>
+</section></div>
+<section id="contact" class="salon5" aria-labelledby="h-il"><b id="yours" class="at"></b><i class="cizim"></i><i class="tasi"></i>
+<div class="ic5"><div class="sol5"><h2 id="h-il">Yours next.</h2><p class="lead">Three lines are enough.</p><ol class="steps"><li><h3>A short brief</h3><p>You tell us, we answer with one fixed quote.</p></li><li><h3>Still frames</h3><p>Nothing moves until you approve them.</p></li><li><h3>The film</h3><p>It arrives finished, commercial rights included.</p></li></ol><p class="icin" data-for="We kept it for {name}."></p></div>
+<div class="sag5"><form id="cform" action="https://api.web3forms.com/submit" method="post" data-need-name="Please tell us your name." data-need-email="We need an e-mail address to answer you." data-bad-email="This e-mail address looks incomplete." data-need-message="A line or two is enough." data-sending="Sending" data-ok="Thank you. We have your message. You will hear from us at {email} within 24 hours." data-fail="It didn’t go through, but your text is still here. Try again, or" data-offline="You seem to be offline. Your text stays here. Try again later, or" data-mail="send it by e-mail" data-end=".">
+  <input type="hidden" name="access_key" value="b77ff153-998f-4550-aaff-2e1c474df49d"><input type="hidden" name="subject" value="New project inquiry — eraybalat.com"><input type="hidden" name="redirect" value="https://eraybalat.com/#sent"><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <label>Name<input name="name" autocomplete="name" maxlength="120" required></label>
+  <label>E-mail<input type="email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="200" required></label>
+  <label><span>Company or place <i>optional</i></span><input name="company" autocomplete="organization" maxlength="160"></label>
+  <label>What is the film for, what can we film today, when do you need it?<textarea name="message" rows="4" maxlength="5000" required></textarea></label>
+  <p class="promise">We answer within 24 hours with a fixed quote, or with the questions we need to give you one. Free, no obligation.</p>
+  <button class="b" type="submit">Send to the studio</button><p class="say" role="status"></p><p class="note">Or write to <a href="mailto:eray@eraybalat.com">eray@eraybalat.com</a>. We use this only to answer you. <a href="/privacy/">Privacy</a></p>
+  </form><p id="sent" tabindex="-1">Thank you. We have your message. You will hear from us within 24 hours.</p></div></div>
+</section>
+<footer class="ft"><a href="/films/">All films</a><a href="/hire/">Services</a><a href="#studio">Studio</a><a href="/faq/">Questions</a><a href="https://www.instagram.com/documenteray/" target="_blank" rel="me noopener">Instagram</a><a href="https://www.linkedin.com/in/eraybalat/" target="_blank" rel="me noopener">LinkedIn</a><span class="sp"></span><a href="/privacy/">Privacy</a><span dir="ltr">© 2026 Citrine Studio, Kayseri</span></footer>
 </div>
 
-
-<div class="slj-divider" aria-hidden="true" style="margin:22px auto 26px"><span class="slj-line"></span><span class="slj-star"></span><span class="slj-line"></span></div>
-
-<!-- HOW I WORK: one compact row -->
-<section class="tf2" aria-label="How I work">
-  <div class="tf2-top">
-    <span class="tf-label" data-en="How I work" data-tr="Nasıl çalışıyorum">How I work</span>
-    <p class="tf2-line" data-en="I orchestrate the models myself: APIs, agents and workflows in one pipeline, run on &lt;b class=&quot;fal-name&quot;&gt;&lt;svg aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;#ic-falmark&quot;/&gt;&lt;/svg&gt;fal&lt;/b&gt;." data-tr="Modelleri kendim yönetiyorum: API'ler, ajanlar ve iş akışları tek bir üretim hattında, &lt;b class=&quot;fal-name&quot;&gt;&lt;svg aria-hidden=&quot;true&quot;&gt;&lt;use href=&quot;#ic-falmark&quot;/&gt;&lt;/svg&gt;fal&lt;/b&gt; üzerinde.">I orchestrate the models myself: APIs, agents and workflows in one pipeline, run on <b class="fal-name"><svg aria-hidden="true"><use href="#ic-falmark"/></svg>fal</b>.</p>
-  </div>
-  <ol class="tf2-steps"><li><i>01</i><span data-en="Script" data-tr="Senaryo">Script</span></li><li><i>02</i><span data-en="Look" data-tr="Görünüm">Look</span></li><li><i>03</i><span data-en="Motion" data-tr="Hareket">Motion</span></li><li><i>04</i><span data-en="Sound" data-tr="Ses">Sound</span></li><li><i>05</i><span data-en="Finish" data-tr="Bitiş">Finish</span></li></ol>
-  <ul class="tf2-logos" aria-label="Tools"><li class="fal"><svg aria-hidden="true"><use href="#ic-falmark"/></svg>fal</li><li><svg aria-hidden="true"><use href="#ic-claude"/></svg>Claude</li><li><svg aria-hidden="true"><use href="#ic-gemini"/></svg>Nano Banana</li><li><svg aria-hidden="true"><use href="#ic-openai"/></svg>GPT Image</li><li><svg aria-hidden="true"><use href="#ic-kling"/></svg>Kling</li><li><svg aria-hidden="true"><use href="#ic-deepmind"/></svg>Veo</li><li><svg aria-hidden="true"><use href="#ic-bytedance"/></svg>Seedance</li><li><svg aria-hidden="true"><use href="#ic-magnific"/></svg>Magnific</li><li><svg aria-hidden="true"><use href="#ic-topaz"/></svg>Topaz</li><li><svg aria-hidden="true"><use href="#ic-elevenlabs"/></svg>ElevenLabs</li><li><svg aria-hidden="true"><use href="#ic-suno"/></svg>Suno</li><li><svg aria-hidden="true"><use href="#ic-pr"/></svg>Premiere</li><li><svg aria-hidden="true"><use href="#ic-ae"/></svg>After Effects</li></ul>
-</section>
-
-
-<main id="main" tabindex="-1">
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="eyebrow reveal" data-en="About" data-tr="Hakkımda">About</div>
-    <h2 class="sec-title reveal">Eray Balat</h2>
-    <p class="about-role reveal" data-en="Film Director &amp;amp; Creative Producer · Citrine Studio" data-tr="Film yönetmeni ve &lt;span lang=&quot;en&quot;&gt;Creative Producer&lt;/span&gt; · Citrine Studio">Film Director &amp; Creative Producer · Citrine Studio</p>
-    <div class="about-wrap ab2">
-      <figure class="ab-photo reveal"><img decoding="async" src="/assets/profile-mavi.webp" width="520" height="650" alt="Eray Balat" loading="lazy" /></figure>
-      <div class="about-body reveal">
-        <p class="about-lead" data-en="I direct brand films, ads, music videos and documentaries at Citrine Studio in Kayseri, Türkiye. I work hybrid: a camera when the film needs one, AI where it helps." data-tr="Kayseri&#x27;de, Citrine Studio&#x27;da reklam ve marka filmi, müzik klibi ve belgesel yönetiyorum. Hibrit çalışıyorum: film gerektiriyorsa kamerayla, işe yaradığı yerde yapay zekâyla. Yapay zeka ile video ve reklam filmi isteyen markalarla Türkiye&#x27;de, ajanslarla Almanya, İngiltere ve ABD&#x27;de çalışıyorum.">I direct brand films, ads, music videos and documentaries at Citrine Studio in Kayseri, Türkiye. I work hybrid: a camera when the film needs one, AI where it helps.</p>
-        <ul class="ab-facts">
-          <li><a href="/moons-candle/"><b data-en="1st place · Creative Track" data-tr="Creative Track birinciliği">1st place · Creative Track</b><span data-en="Generative Media Hackathon Istanbul 2026" data-tr="Generative Media Hackathon İstanbul 2026">Generative Media Hackathon Istanbul 2026</span></a></li>
-          <li><a href="https://www.upwork.com/freelancers/eraybalat" target="_blank" rel="noopener"><b>Top Rated · 5.0 ↗</b><span data-en="100% Job Success" data-tr="%100 iş başarısı">100% Job Success</span></a></li>
-          <li><b data-en="Radio, TV &amp;amp; Cinema" data-tr="Radyo, Televizyon ve Sinema">Radio, TV &amp; Cinema</b><span data-en="Erciyes University" data-tr="Erciyes Üniversitesi">Erciyes University</span></li>
-          <li><b data-en="Kayseri, Türkiye" data-tr="Kayseri, Türkiye">Kayseri, Türkiye</b><span data-en="Turkish (native) · English (working) · German and Arabic (basic)" data-tr="Türkçe (ana dil) · İngilizce (iş düzeyi) · Almanca ve Arapça (temel)">Turkish (native) · English (working) · German and Arabic (basic)</span></li>
-        </ul>
-      </div>
-    </div>
-    <div class="about-clients reveal"><span class="ac-label" data-en="Selected clients" data-tr="Seçili müşteriler">Selected clients</span><ul class="wlogos"><li class="wl-icon wl-eru wl-eru2"><img loading="lazy" decoding="async" src="/logos/erciyes-tip-en.webp" width="44" height="44" alt="" /><img loading="lazy" decoding="async" src="/logos/erciyes-iletisim.webp" width="44" height="44" alt="" /><span class="wl-two"><b data-en="Erciyes University" data-tr="Erciyes Üniversitesi">Erciyes University</b><small data-en="Medicine · Communication" data-tr="Tıp · İletişim">Medicine · Communication</small></span></li><li class="wl-icon wl-no3"><img loading="lazy" decoding="async" src="/logos/no3.webp" width="44" height="44" alt="" /><span>No.3 Coffee</span></li><li class="wl-img wl-alphan"><img loading="lazy" decoding="async" src="/logos/alphan.webp" width="156" height="18" alt="Alphan İnşaat" /></li><li class="wl-icon"><img loading="lazy" decoding="async" src="/logos/tenniscut-icon.webp" width="34" height="24" alt="" /><span>TennisCut</span></li><li class="wl-icon"><img loading="lazy" decoding="async" src="/logos/blarma-icon.webp" width="26" height="26" alt="" /><span>Blarma</span></li><li class="wl-word wl-bahs"><span>bahs.</span></li><li class="wl-img"><img loading="lazy" decoding="async" src="/logos/takmatakma.webp" width="120" height="28" alt="Takma Takma" /></li><li class="wl-img"><img loading="lazy" decoding="async" src="/logos/novora.webp" width="62" height="38" alt="Novora Zeytin" /></li></ul></div>
-  </section>
-
-
-  <!-- FLAWLESS — FEATURED DOCUMENTARY -->
-  <section id="featured">
-    <div class="eyebrow reveal" data-en="Featured" data-tr="Öne çıkanlar">Featured</div>
-    <h2 class="sec-title reveal" data-en="Featured work" data-tr="Öne çıkan işler">Featured work</h2>
-    <article class="mc-feature reveal" id="moons-candle">
-      <a class="mc-media" href="/moons-candle/" aria-label="Open The Moon's Candle"><img src="/moons-candle/poster-s.webp" width="900" height="600" alt="Flame passes from the ruler's taper to the Moon's candle" loading="lazy" decoding="async" /><video class="mc-vid" muted loop playsinline preload="none" data-mc-loop aria-hidden="true"><source src="/moons-candle/teaser.mp4" type="video/mp4" /></video><span class="ay-new" data-en="Latest work" data-tr="Son işimiz">Latest work</span></a>
-      <div class="mc-body">
-        <div class="ay-client"><span data-en="Short film" data-tr="Kısa film">Short film</span><b>Citrine Studio · 2:06</b></div>
-        <h3>The Moon's <em>Candle</em></h3>
-        <p class="mc-award" data-en="★ 1st place · Creative Track · Generative Media Hackathon Istanbul" data-tr="★ Birincilik · Creative Track · Generative Media Hackathon İstanbul">★ 1st place · Creative Track · Generative Media Hackathon Istanbul</p>
-        <p class="ay-sub" data-en="A dark fable, shot like a worn 1980s tape" data-tr="Yıpranmış bir 80'ler bandı gibi çekilmiş karanlık masal">A dark fable, shot like a worn 1980s tape</p>
-        <p data-en="The Moon's light is a candle, and one night it goes out. Blocked in Blender, then made with generative models on fal at the Generative Media Hackathon Istanbul." data-tr="Ay'ın ışığı bir mumdur ve bir gece söner. Kadrajlar Blender'da kuruldu, film Generative Media Hackathon İstanbul'da fal üzerindeki üretken modellerle yapıldı.">The Moon's light is a candle, and one night it goes out. Blocked in Blender, then made with generative models on fal at the Generative Media Hackathon Istanbul.</p>
-        <a class="btn btn-grad mc-cta" href="/moons-candle/" data-en="Watch the full film →" data-tr="Filmin tamamını izle →">Watch the full film →</a>
-      </div>
-    </article>
-    <article class="mc-feature dc-feature reveal" id="documentary">
-      <a class="mc-media" href="/documentary/" data-doc aria-label="Open the documentary work"><img class="dc-cover" src="/documentary/v/1ufJ0az67v0.jpg?v=3" width="1280" height="720" alt="Cover of the documentary FLAWLESS" loading="lazy" decoding="async" /><span class="dc-strip" aria-hidden="true"><img src="/documentary/v/e03z7CpMMfc.jpg?v=3" width="960" height="540" alt="" loading="lazy" decoding="async" /><img src="/documentary/v/74d4u-aRZPQ.jpg?v=3" width="960" height="540" alt="" loading="lazy" decoding="async" /><img src="/documentary/v/gLDKC20MErs.jpg?v=3" width="960" height="540" alt="" loading="lazy" decoding="async" /></span></a>
-      <div class="mc-body">
-        <div class="ay-client"><span data-en="Documentary" data-tr="Belgesel">Documentary</span><b>Eray Balat · Berkay Efe Balat</b></div>
-        <h3 data-en="Documentary &lt;em&gt;work&lt;/em&gt;" data-tr="Belgesel &lt;em&gt;işleri&lt;/em&gt;">Documentary <em>work</em></h3>
-        <p class="mc-award" data-en="5 films · Editing · Production · 3D · Generative AI" data-tr="5 film · Kurgu · Yapım · 3D · Üretken yapay zekâ">5 films · Editing · Production · 3D · Generative AI</p>
-        <p class="ay-sub" data-en="Real interviews and real footage; 3D and AI where no archive exists" data-tr="Gerçek röportaj ve gerçek görüntü; arşivin olmadığı yerde 3D ve yapay zekâ">Real interviews and real footage; 3D and AI where no archive exists</p>
-        <p data-en="Five documentaries we edited and produced, from true crime to history. For FLAWLESS we interviewed Leonardo Notarbartolo, who led the 2003 Antwerp diamond heist, online; he tells the plan in his own words. Scenes with no archive footage are built in 3D and with generative AI, and FLAWLESS is subtitled in Turkish, English and Italian." data-tr="Gerçek suçtan tarihe, kurgusunu ve yapımını üstlendiğimiz beş belgesel. FLAWLESS için 2003 Antwerp elmas soygununun lideri Leonardo Notarbartolo ile çevrim içi röportaj yaptık; planı filmde kendisi anlatıyor. Arşivde görüntüsü olmayan sahneleri 3D ve üretken yapay zekâ ile kurduk; FLAWLESS&#x27;ın Türkçe, İngilizce ve İtalyanca altyazısı var.">Five documentaries we edited and produced, from true crime to history. For FLAWLESS we interviewed Leonardo Notarbartolo, who led the 2003 Antwerp diamond heist, online; he tells the plan in his own words. Scenes with no archive footage are built in 3D and with generative AI, and FLAWLESS is subtitled in Turkish, English and Italian.</p>
-        <a class="btn btn-grad mc-cta" href="/documentary/" data-doc data-en="See the documentaries →" data-tr="Belgeselleri izle →">See the documentaries →</a>
-      </div>
-    </article>
-    <article class="ay-feature reveal" id="aydinlikevler-175">
-      <div class="ay-stage">
-        <span class="ay-new" data-en="New" data-tr="Yeni">New</span>
-        <figure class="ay-ph"><img src="/aydinlikevler-175/img/bts-match-c-s.webp" width="540" height="960" alt="Camera-matched 3D model of the building in the real drone shot" loading="lazy" decoding="async" /><figcaption class="ay-tag">Blender 3D</figcaption></figure>
-        <a class="ay-ph ay-main" href="/aydinlikevler-175/" aria-label="Open the Aydınlıkevler 175 case study"><video muted loop playsinline preload="none" data-ay-poster="/aydinlikevler-175/img/f2-before-s.webp" data-poster-calm="/aydinlikevler-175/img/f2-after-s.webp" data-ay-loop aria-hidden="true"><source src="/aydinlikevler-175/hero-loop.mp4" type="video/mp4" /></video><span class="ay-tag">2026 → 2028</span></a>
-        <figure class="ay-ph"><img src="/aydinlikevler-175/img/f2-night-s.webp" width="540" height="960" alt="The finished blocks at night with the 3D trams" loading="lazy" decoding="async" /><figcaption class="ay-tag" data-en="3D tram" data-tr="3D tramvay">3D tram</figcaption></figure>
-      </div>
-      <div class="ay-body">
-        <div class="ay-client"><span data-en="Client" data-tr="Müşteri">Client</span><b>Alphan İnşaat · Kayseri</b></div>
-        <h3><span class="ay-shine" data-shine="Aydınlıkevler">Aydınlıkevler</span> <em>175</em></h3>
-        <p class="ay-sub" data-en="Selling a building before it exists" data-tr="Bina yokken bitmiş evi satmak">Selling a building before it exists</p>
-        <p data-en="Two 30-second vertical ads for a housing project that was still a construction site. We filmed the site and the developer on location, rebuilt the developer's model in Blender and matched it to the real drone camera, then used AI for the finished blocks, the street and the interiors, without touching the architecture." data-tr="Henüz şantiye olan bir konut projesi için iki adet 30 saniyelik dikey reklam. Sahayı ve firma yetkilisini yerinde çektik, firmanın modelini Blender'da kurup gerçek drone kamerasına eşledik, sonra bitmiş blokları, sokağı ve iç mekânları yapay zekâyla ürettik; mimariye dokunmadan.">Two 30-second vertical ads for a housing project that was still a construction site. We filmed the site and the developer on location, rebuilt the developer's model in Blender and matched it to the real drone camera, then used AI for the finished blocks, the street and the interiors, without touching the architecture.</p>
-        <ul class="ay-pts"><li data-en="One unbroken shot: the concrete frame behind the developer becomes the 2028 building, with no cut" data-tr="Tek kesintisiz plan: yetkilinin arkasındaki beton iskelet, kesme olmadan 2028'in binasına dönüşüyor">One unbroken shot: the concrete frame behind the developer becomes the 2028 building, with no cut</li><li data-en="Camera-matched 3D guide frames keep the façade, the floor count and the plot true to the drawings" data-tr="Kameraya eşlenmiş 3D kılavuz kareler cepheyi, kat sayısını ve parseli projeye sadık tutuyor">Camera-matched 3D guide frames keep the façade, the floor count and the plot true to the drawings</li><li data-en="A real-scale 3D tram, camera-solved to half a pixel and composited onto its own rails" data-tr="Gerçek ölçüde 3D tramvay: kamera yarım piksel hassasiyetle çözüldü, tramvay kendi raylarına bindirildi">A real-scale 3D tram, camera-solved to half a pixel and composited onto its own rails</li></ul>
-        <dl class="ay-facts"><div><dt data-en="Format" data-tr="Format">Format</dt><dd data-en="2 × 30 s · 9:16" data-tr="2 × 30 sn · 9:16">2 × 30 s · 9:16</dd></div><div><dt data-en="Studio" data-tr="Stüdyo">Studio</dt><dd>Citrine Studio</dd></div><div><dt data-en="Period" data-tr="Dönem">Period</dt><dd data-en="Oct–Nov 2026" data-tr="Ekim–Kasım 2026">Oct–Nov 2026</dd></div><div><dt data-en="Method" data-tr="Yöntem">Method</dt><dd data-en="Shoot → Blender → AI → 3D tram" data-tr="Çekim → Blender → AI → 3D tramvay">Shoot → Blender → AI → 3D tram</dd></div></dl>
-        <div class="ay-btns"><a href="/aydinlikevler-175/" class="ay-btn" data-en="See how we built it →" data-tr="Nasıl yaptığımızı gör →">See how we built it →</a><a href="/aydinlikevler-175/#films" class="ay-btn2" data-en="▶ Watch the films" data-tr="▶ Filmleri izle">▶ Watch the films</a></div>
-      </div>
-    </article>
-    <article class="gn-feature reveal" id="gevher-nesibe">
-      <div class="gn-stage">
-        <a class="gn-slides" href="/gevher-nesibe/" aria-label="Open Gevher Nesibe, 1206"><figure class="gn-sl on"><img src="/gevher-nesibe/hero-s.webp" srcset="/gevher-nesibe/hero-s.webp 900w, /gevher-nesibe/hero-m.webp 1200w, /gevher-nesibe/hero.webp 1800w" sizes="(min-width:1280px) calc(59vw - 300px), (min-width:1000px) calc(61vw - 235px), (min-width:880px) calc(100vw - 340px), 100vw" width="900" height="502" alt="The hospital and medical school from the air, Mount Erciyes behind" loading="eager" decoding="async" /><figcaption data-en="Erciyes and the hospital, 1206" data-tr="Erciyes ve şifahane, 1206">Erciyes and the hospital, 1206</figcaption></figure><figure class="gn-sl"><img src="/gevher-nesibe/g03-tackapi-s.webp" srcset="/gevher-nesibe/g03-tackapi-s.webp 900w, /gevher-nesibe/g03-tackapi-m.webp 1200w, /gevher-nesibe/g03-tackapi.webp 1800w" sizes="(min-width:1280px) calc(59vw - 300px), (min-width:1000px) calc(61vw - 235px), (min-width:880px) calc(100vw - 340px), 100vw" width="900" height="502" alt="The carved gate opening" loading="lazy" decoding="async" /><figcaption data-en="The carved gate" data-tr="Oymalı taçkapı">The carved gate</figcaption></figure><figure class="gn-sl"><img src="/gevher-nesibe/g05-havuz-s.webp" srcset="/gevher-nesibe/g05-havuz-s.webp 900w, /gevher-nesibe/g05-havuz-m.webp 1200w, /gevher-nesibe/g05-havuz.webp 1800w" sizes="(min-width:1280px) calc(59vw - 300px), (min-width:1000px) calc(61vw - 235px), (min-width:880px) calc(100vw - 340px), 100vw" width="900" height="502" alt="The courtyard pool" loading="lazy" decoding="async" /><figcaption data-en="The courtyard pool" data-tr="Havuzlu avlu">The courtyard pool</figcaption></figure><figure class="gn-sl"><img src="/gevher-nesibe/g07-hoca-talebe-s.webp" srcset="/gevher-nesibe/g07-hoca-talebe-s.webp 900w, /gevher-nesibe/g07-hoca-talebe-m.webp 1200w, /gevher-nesibe/g07-hoca-talebe.webp 1800w" sizes="(min-width:1280px) calc(59vw - 300px), (min-width:1000px) calc(61vw - 235px), (min-width:880px) calc(100vw - 340px), 100vw" width="900" height="502" alt="A master and a student over a book" loading="lazy" decoding="async" /><figcaption data-en="Master and student" data-tr="Hoca ve talebe">Master and student</figcaption></figure><figure class="gn-sl"><img src="/gevher-nesibe/g11-karure-s.webp" srcset="/gevher-nesibe/g11-karure-s.webp 900w, /gevher-nesibe/g11-karure-m.webp 1200w, /gevher-nesibe/g11-karure.webp 1800w" sizes="(min-width:1280px) calc(59vw - 300px), (min-width:1000px) calc(61vw - 235px), (min-width:880px) calc(100vw - 340px), 100vw" width="900" height="502" alt="A physician reading a glass flask" loading="lazy" decoding="async" /><figcaption data-en="Reading the flask" data-tr="Kârûre muayenesi">Reading the flask</figcaption></figure><figure class="gn-sl"><img src="/gevher-nesibe/g14-veda-s.webp" srcset="/gevher-nesibe/g14-veda-s.webp 900w, /gevher-nesibe/g14-veda-m.webp 1200w, /gevher-nesibe/g14-veda.webp 1800w" sizes="(min-width:1280px) calc(59vw - 300px), (min-width:1000px) calc(61vw - 235px), (min-width:880px) calc(100vw - 340px), 100vw" width="900" height="502" alt="A healed patient says farewell at the door" loading="lazy" decoding="async" /><figcaption data-en="Farewell" data-tr="Veda">Farewell</figcaption></figure></a>
-        <a class="gn-soon" href="/gevher-nesibe/#film" data-en="▶ Watch the film" data-tr="▶ Filmi izle">▶ Watch the film</a>
-        <div class="gn-dots" role="group" aria-label="Frames"><button type="button" class="gn-dot on" aria-label="Frame 1"><img src="/gevher-nesibe/hero-s.webp" width="900" height="502" alt="" loading="lazy" decoding="async" /></button><button type="button" class="gn-dot" aria-label="Frame 2"><img src="/gevher-nesibe/g03-tackapi-s.webp" width="900" height="502" alt="" loading="lazy" decoding="async" /></button><button type="button" class="gn-dot" aria-label="Frame 3"><img src="/gevher-nesibe/g05-havuz-s.webp" width="900" height="502" alt="" loading="lazy" decoding="async" /></button><button type="button" class="gn-dot" aria-label="Frame 4"><img src="/gevher-nesibe/g07-hoca-talebe-s.webp" width="900" height="502" alt="" loading="lazy" decoding="async" /></button><button type="button" class="gn-dot" aria-label="Frame 5"><img src="/gevher-nesibe/g11-karure-s.webp" width="900" height="502" alt="" loading="lazy" decoding="async" /></button><button type="button" class="gn-dot" aria-label="Frame 6"><img src="/gevher-nesibe/g14-veda-s.webp" width="900" height="502" alt="" loading="lazy" decoding="async" /></button></div>
-      </div>
-      <div class="gn-body">
-        <div class="gn-client"><span data-en="Client" data-tr="Müşteri">Client</span><b data-en="Erciyes University · Faculty of Medicine" data-tr="Erciyes Üniversitesi · Tıp Fakültesi">Erciyes University · Faculty of Medicine</b></div>
-        <h3>Gevher Nesibe, <em>1206</em></h3>
-        <p class="gn-sub" data-en="AI production for the faculty's promotional film" data-tr="Fakültenin tanıtım filmi için yapay zekâ prodüksiyonu">AI production for the faculty's promotional film</p>
-        <p data-en="The faculty asked us to bring its story back to the Gevher Nesibe hospital and medical school, built in Kayseri in 1206. We rebuilt the complex from survey drawings as a Blender model, then filmed it with AI: the carved gate, the courtyard, the lessons, the cures and the farewell." data-tr="Fakülte, hikâyesini 1206'da Kayseri'de kurulan Gevher Nesibe Şifahanesi'ne geri götürmemizi istedi. Yapıyı rölöve çizimlerinden Blender maketi olarak yeniden kurduk, sonra yapay zekâyla çektik: oymalı taçkapı, avlu, dersler, tedaviler ve veda.">The faculty asked us to bring its story back to the Gevher Nesibe hospital and medical school, built in Kayseri in 1206. We rebuilt the complex from survey drawings as a Blender model, then filmed it with AI: the carved gate, the courtyard, the lessons, the cures and the farewell.</p>
-        <dl class="gn-facts"><div><dt data-en="Our part" data-tr="Bizim payımız">Our part</dt><dd data-en="AI production" data-tr="Yapay zekâ prodüksiyonu">AI production</dd></div><div><dt data-en="Studio" data-tr="Stüdyo">Studio</dt><dd>Citrine Studio</dd></div><div><dt data-en="With" data-tr="İş birliği">With</dt><dd data-en="Faculty of Communication" data-tr="İletişim Fakültesi">Faculty of Communication</dd></div><div><dt data-en="Period" data-tr="Dönem">Period</dt><dd data-en="Aug–Oct 2026" data-tr="Ağustos–Ekim 2026">Aug–Oct 2026</dd></div><div><dt data-en="Method" data-tr="Yöntem">Method</dt><dd data-en="Survey → Blender → AI → grade" data-tr="Rölöve → Blender → AI → renk">Survey → Blender → AI → grade</dd></div></dl>
-        <a href="/gevher-nesibe/" class="gn-btn" data-en="See the process →" data-tr="Süreci gör →">See the process →</a>
-      </div>
-    </article>
-    <div class="cv-bar reveal">
-      <p><b data-en="Planning a launch film, real estate visual or documentary?" data-tr="Lansman filmi, gayrimenkul görseli veya belgesel mi planlıyorsun?">Planning a launch film, real estate visual or documentary?</b><span data-en="Send a short brief — scope, timeline and fixed price within 24 hours." data-tr="Kısa bir brief gönder — kapsam, takvim ve sabit fiyat 24 saat içinde gelsin.">Send a short brief — scope, timeline and fixed price within 24 hours.</span></p>
-      <a class="cv-bar-btn" href="#contact" data-pick="Brand or product film" data-en="Get a fixed quote →" data-tr="Sabit teklif al →">Get a fixed quote →</a>
-    </div>
-  </section>
-
-
-  <!-- LEATHER — FEATURED COLLECTION -->
-
-
-  <section id="ugc">
-    <div class="eyebrow reveal" data-en="UGC &amp; Ads" data-tr="UGC &amp; Reklam">UGC &amp; Ads</div>
-    <h2 class="sec-title reveal" data-en="UGC &amp; Short-Form Ads" data-tr="UGC ve Kısa Reklamlar">UGC &amp; Short-Form Ads</h2>
-    <p class="sec-sub reveal" data-en="Vertical ads built to stop the scroll." data-tr="Kaydırmayı durdurmak için dikey reklamlar.">Vertical ads built to stop the scroll.</p>
-    <div class="ugc-filter reveal" role="group" aria-label="Filter the ads" hidden><button type="button" class="uf on" data-cat="all" aria-pressed="true"><span data-en="All" data-tr="Tümü">All</span><i>12</i></button><button type="button" class="uf" data-cat="estate" aria-pressed="false"><span data-en="Real estate" data-tr="Gayrimenkul">Real estate</span><i>2</i></button><button type="button" class="uf" data-cat="app" aria-pressed="false"><span data-en="App ads" data-tr="Uygulama reklamları">App ads</span><i>7</i></button><button type="button" class="uf" data-cat="brand" aria-pressed="false"><span data-en="Brand films" data-tr="Marka filmleri">Brand films</span><i>3</i></button></div>
-    <div class="slj-divider reveal" aria-hidden="true"><span class="slj-line"></span><span class="slj-star"></span><span class="slj-line"></span></div>
-
-    <div class="grid g-ugc">
-      <a class="card reveal" data-cat="estate" href="/aydinlikevler-175/"><div class="thumb v cover-c"><video src="/aydinlikevler-175/film-1.mp4" data-poster="/aydinlikevler-175/img/f1-key-s.webp" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">Alphan İnşaat</span></div><div class="card-body"><h3 data-en="Aydınlıkevler 175 — This Key Could Be Yours" data-tr="Aydınlıkevler 175 — Bu Anahtar Sizin Olabilir">Aydınlıkevler 175 — This Key Could Be Yours</h3><p data-en="Real estate ad · live action, 3D and AI" data-tr="Gayrimenkul reklamı · gerçek çekim, 3D ve yapay zekâ">Real estate ad · live action, 3D and AI</p></div></a>
-      <a class="card reveal" data-cat="estate" href="/aydinlikevler-175/"><div class="thumb v cover-c"><video src="/aydinlikevler-175/film-2.mp4" data-poster="/aydinlikevler-175/img/f2-after-s.webp" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">Alphan İnşaat</span></div><div class="card-body"><h3 data-en="Aydınlıkevler 175 — Your 2028 Home" data-tr="Aydınlıkevler 175 — 2028'deki Eviniz">Aydınlıkevler 175 — Your 2028 Home</h3><p data-en="Real estate ad · one shot from 2026 to 2028 · 3D tram" data-tr="Gayrimenkul reklamı · tek planda 2026'dan 2028'e · 3D tramvay">Real estate ad · one shot from 2026 to 2028 · 3D tram</p></div></a>
-      <div class="card reveal" data-cat="brand"><div class="thumb v cover-b"><video src="bahs-migros.mp4" data-poster="bahs-migros-p-s.webp" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">bahs.</span></div><div class="card-body"><h3 data-en="bahs. — Bars from the Sky" data-tr="bahs. — Gökten Bar Yağmuru">bahs. — Bars from the Sky</h3><p data-en="Product film · bars modelled 1:1 in Blender, physics animation" data-tr="Ürün filmi · barlar Blender&#39;da birebir modellendi, fizik animasyonu">Product film · bars modelled 1:1 in Blender, physics animation</p></div></div>
-      <div class="card reveal" data-cat="app"><div class="thumb v cover-b"><video src="tenniscut-1.mp4" data-poster="tenniscut-1-p-s.webp" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">TennisCut</span></div><div class="card-body"><h3>TennisCut — The Moment</h3><p data-en="Sports app campaign · hook film" data-tr="Spor uygulaması kampanyası · kanca filmi">Sports app campaign · hook film</p></div></div>
-      <div class="card reveal" data-cat="app"><div class="thumb v cover-c"><video src="tenniscut-2.mp4" data-poster="tenniscut-2-p-s.webp" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">TennisCut</span></div><div class="card-body"><h3>TennisCut — Dead Time Remover</h3><p data-en="Proof film · real app screens, animated" data-tr="Kanıt filmi · gerçek uygulama ekranları, animasyonlu">Proof film · real app screens, animated</p></div></div>
-      <div class="card reveal" data-cat="app"><div class="thumb v cover-f"><video src="tenniscut-3.mp4" data-poster="tenniscut-3-p-s.webp" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">TennisCut</span></div><div class="card-body"><h3>TennisCut — Best of Us</h3><p data-en="Brand film · original score" data-tr="Marka filmi · özgün müzik">Brand film · original score</p></div></div>
-      <a class="card reveal" data-cat="brand" href="https://youtube.com/shorts/zhqaCtjbwmI" target="_blank" rel="noopener"><div class="thumb v cover-e"><video src="konfuse.mp4?v=2" data-poster="konfuse-poster-s.webp" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">Konfuse</span><span class="spec" data-en="Spec" data-tr="Spec">Spec</span></div><div class="card-body"><h3>Konfuse — Brand World Film</h3><p data-en="Spec film for the brand · original score" data-tr="Kendi girişimim · spec film · özgün müzik">Spec film for the brand · original score</p></div></a>
-      <div class="card reveal" data-cat="app"><div class="thumb v cover-b"><video src="blarma-ingilizce_toplanti_b-itiraf.mp4" data-poster="blarma-ingilizce_toplanti_b-itiraf-p-s.webp?v=2" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">Blarma</span></div><div class="card-body"><h3 data-en="Blarma — The Meeting" data-tr="Blarma — Toplantı">Blarma — The Meeting</h3><p data-en="Live Meta ad · English set · confession hook" data-tr="Yayında Meta reklamı · İngilizce set · itiraf açılışı">Live Meta ad · English set · confession hook</p></div></div>
-      <div class="card reveal" data-cat="app"><div class="thumb v cover-b"><video src="blarma-almanca_firin_a-kontrol.mp4" data-poster="blarma-almanca_firin_a-kontrol-p-s.webp?v=2" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">Blarma</span></div><div class="card-body"><h3 data-en="Blarma — First Morning in Germany" data-tr="Blarma — Almanya’da İlk Sabah">Blarma — First Morning in Germany</h3><p data-en="Live Meta ad · German set · der, die or das?" data-tr="Yayında Meta reklamı · Almanca set · der, die, das?">Live Meta ad · German set · der, die or das?</p></div></div>
-      <div class="card reveal" data-cat="app"><div class="thumb v cover-b"><video src="blarma-az_ingilis_a-test.mp4" data-poster="blarma-az_ingilis_a-test-p-s.webp?v=3" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">Blarma</span></div><div class="card-body"><h3 data-en="Blarma — Name It in 3 Seconds" data-tr="Blarma — 3 Saniyede Söyle">Blarma — Name It in 3 Seconds</h3><p data-en="Live Meta ad · Azerbaijan set · word-test hook" data-tr="Yayında Meta reklamı · Azerbaycan seti · kelime testi açılışı">Live Meta ad · Azerbaijan set · word-test hook</p></div></div>
-      <div class="card reveal" data-cat="app"><div class="thumb v cover-b"><video src="blarma-az_ingilis_c-defter.mp4" data-poster="blarma-az_ingilis_c-defter-p-s.webp?v=3" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">Blarma</span></div><div class="card-body"><h3 data-en="Blarma — The Notebook" data-tr="Blarma — Defter">Blarma — The Notebook</h3><p data-en="Live Meta ad · Azerbaijan set · notebook hook" data-tr="Yayında Meta reklamı · Azerbaycan seti · defter açılışı">Live Meta ad · Azerbaijan set · notebook hook</p></div></div>
-      <div class="card reveal" data-cat="brand"><div class="thumb v cover-e"><video src="takmatakma-A.mp4" data-poster="takmatakma-A-p-s.webp" muted loop playsinline preload="none"></video><button class="sndbtn" type="button" aria-pressed="false" aria-label="Unmute video">🔇</button><span class="pill">Takma Takma</span></div><div class="card-body"><h3 data-en="Takma Takma — Back to the ’80s" data-tr="Takma Takma — 80’lere Dönüş">Takma Takma — Back to the ’80s</h3><p data-en="Brand film · nails & lashes · original brand song" data-tr="Marka filmi · tırnak ve kirpik · özgün marka şarkısı">Brand film · nails & lashes · original brand song</p></div></div>
-    </div>
-
-    <div class="slj-new reveal" id="seljaris">
-      <div class="sn-text"><img class="sn-mark" src="/seljaris-mark.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /><div class="sn-id"><img src="/seljaris-logo.webp" width="52" height="52" alt="" decoding="async" /><div><h3>Seljaris</h3><small data-en="AI series · Instagram" data-tr="AI serisi · Instagram">AI series · Instagram</small></div></div><p data-en="My AI series: a masked Seljuk warrior, from Manzikert in 1071 to Montana in 1899. Short cinematic films, made frame by frame." data-tr="AI serim: maskeli bir Selçuklu savaşçısı, 1071 Malazgirt’ten 1899 Montana’ya. Kare kare üretilmiş kısa sinematik filmler.">My AI series: a masked Seljuk warrior, from Manzikert in 1071 to Montana in 1899. Short cinematic films, made frame by frame.</p><a class="sn-follow" href="https://www.instagram.com/seljaris/" target="_blank" rel="noopener" data-en="Follow @seljaris ↗" data-tr="@seljaris’i takip et ↗">Follow @seljaris ↗</a></div>
-      <div class="sn-vids">
-        <a class="card sn-card" href="https://www.instagram.com/p/DeXeDchAVGL/" target="_blank" rel="noopener"><div class="thumb cine cover-e"><video src="seljaris-duello.mp4" data-poster="seljaris-duello-p-s.webp" muted loop playsinline preload="none"></video><span class="pill">Seljaris</span></div><div class="card-body"><h3 data-en="Snow Duel" data-tr="Karlı Düello">Snow Duel</h3><p data-en="A frozen ridge, a stranger who drew first" data-tr="Karlı bir sırt, önce silah çeken bir yabancı">A frozen ridge, a stranger who drew first</p></div></a>
-        <a class="card sn-card" href="https://www.instagram.com/reel/DeKdmvbMtxk/" target="_blank" rel="noopener"><div class="thumb cine cover-e"><video src="seljaris-pardon.mp4" data-poster="seljaris-pardon-p-s.webp" muted loop playsinline preload="none"></video><span class="pill">Seljaris</span></div><div class="card-body"><h3 data-en="The Pardon" data-tr="Affediş">The Pardon</h3><p data-en="Manzikert, 1071 · the sultan forgives the emperor" data-tr="Malazgirt, 1071 · sultan imparatoru affeder">Manzikert, 1071 · the sultan forgives the emperor</p></div></a>
-      </div>
-    </div>
-    <div class="cv-bar reveal">
-      <p><b data-en="Need paid-social or multilingual UGC ads for your brand?" data-tr="Markan için sosyal medya veya çok dilli UGC reklam seti mi lazım?">Need paid-social or multilingual UGC ads for your brand?</b><span data-en="Delivered in 1–2 weeks across formats and languages, ready to test." data-tr="Tüm format ve dillerde 1–2 haftada teste hazır teslim.">Delivered in 1–2 weeks across formats and languages, ready to test.</span></p>
-      <a class="cv-bar-btn" href="#contact" data-pick="UGC / social ad" data-en="Quote an ad set →" data-tr="Reklam seti teklifi al →">Quote an ad set →</a>
-    </div>
-  </section>
-
-  
-
-  
-
-  <section id="films">
-    <div class="eyebrow reveal" data-en="Cinema" data-tr="Sinema">Cinema</div>
-    <h2 class="sec-title reveal" data-en="Short Films" data-tr="Kısa Filmler">Short Films</h2>
-    <p class="sec-sub reveal" data-en="Trailers and shorts, as director or editor." data-tr="Fragmanlar ve kısa filmler, yönetmen ya da kurgucu olarak.">Trailers and shorts, as director or editor.</p>
-    <div class="slj-divider reveal" aria-hidden="true"><span class="slj-line"></span><span class="slj-star"></span><span class="slj-line"></span></div>
-    <div class="feature reveal" style="grid-template-columns:1.62fr 1fr;gap:38px">
-      <a class="media" href="/coldstart-film-v2.mp4" data-vid="/coldstart-film-v2.mp4" data-thumbs="/thumbs/coldstart-film-v2" data-vid-poster="/film-coldstart-p.webp" aria-label="Play COLD START — 2 minutes 4 seconds">
-        <video src="film-coldstart.mp4" data-poster="film-coldstart-p-s.webp" muted loop playsinline preload="none" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0"></video>
-        <span class="play" style="z-index:2"></span>
-        <span class="pill" style="z-index:2">2:04</span>
-      </a>
-      <div>
-        <div class="role" data-en="Sci-fi trailer · US client" data-tr="Bilim kurgu fragmanı · ABD&#39;li müşteri">Sci-fi trailer · US client</div>
-        <h3>COLD START</h3>
-        <p data-en="AI footage from the client, cut into one trailer with sound, colour and an original score." data-tr="Müşteriden gelen yapay zekâ görüntüleri; ses, renk ve özgün müzikle tek bir fragmana dönüştü.">AI footage from the client, cut into one trailer with sound, colour and an original score.</p>
-        <div class="spots"><span data-en="9 days" data-tr="9 gün">9 days</span><span data-en="5-star Upwork review" data-tr="Upwork&#39;te 5 yıldız">5-star Upwork review</span></div>
-      </div>
-    </div>
-
-    <div class="slj-divider reveal" aria-hidden="true" style="margin:36px auto 30px"><span class="slj-line"></span><span class="slj-star"></span><span class="slj-line"></span></div>
-    <div class="feature reveal" style="grid-template-columns:1.62fr 1fr;gap:38px">
-      <a class="media" id="novoraPlayer" href="/novora-film-en.mp4" data-vid="/novora-film-en.mp4" data-thumbs="/thumbs/novora-film-en" data-vid-poster="/novora-sofra-s.webp" aria-label="Play the Novora brand film, English version, 27 seconds">
-        <img src="/novora-sofra-s.webp" alt="Novora brand film: a breakfast table above Lake Iznik, olives and tea, Nova the bird on the wall" width="1600" height="900" loading="lazy" decoding="async" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0" />
-        <span class="play" style="z-index:2"></span>
-        <span class="pill" style="z-index:2">0:27</span>
-      </a>
-      <div>
-        <div class="role" data-en="Animated brand film · Olive producer, Bursa" data-tr="Animasyon marka filmi · Zeytin üreticisi, Bursa">Animated brand film · Olive producer, Bursa</div>
-        <h3 data-en="Novora — Health is in the Roots" data-tr="Novora — Sağlık Köklerinde">Novora — Health is in the Roots</h3>
-        <p data-en="One olive grove by Lake Iznik, from first light to the table. Nova the bird stays the same in every scene." data-tr="İznik Gölü kıyısında tek bir zeytinlik, ilk ışıktan sofraya. Nova kuşu her sahnede aynı kalıyor.">One olive grove by Lake Iznik, from first light to the table. Nova the bird stays the same in every scene.</p>
-        <div class="spots"><span data-en="27 sec · 4K" data-tr="27 sn · 4K">27 sec · 4K</span><span data-en="English + Turkish" data-tr="İngilizce + Türkçe">English + Turkish</span></div>
-        <a class="watch-alt" href="/novora-film-tr.mp4" data-vid-into="novoraPlayer" data-thumbs="/thumbs/novora-film-tr" data-en="Watch the Turkish version" data-tr="Türkçe versiyonunu izle">Watch the Turkish version</a>
-      </div>
-    </div>
-
-    <p class="arc-more reveal"><a class="watch-alt" href="/archive/"><span data-en="Archive: earlier films, music videos and experiments →" data-tr="Arşiv: önceki filmler, müzik klipleri ve denemeler →">Archive: earlier films, music videos and experiments →</span></a></p>
-  </section>
-  
-
-
-
-  <section id="play">
-    <div class="eyebrow reveal" data-en="Side project" data-tr="Yan proje">Side project</div>
-    <h2 class="sec-title reveal" data-en="A DJ deck in your browser" data-tr="Tarayıcında bir DJ masası">A DJ deck in your browser</h2>
-    <div class="slj-divider reveal" aria-hidden="true"><span class="slj-line"></span><span class="slj-star"></span><span class="slj-line"></span></div>
-    <div class="feature reveal" style="grid-template-columns:1.62fr 1fr;gap:38px">
-      <a class="media" href="/dj/" style="aspect-ratio:3/2" aria-label="Open Çini Deck, the browser DJ deck">
-        <video src="/dj-preview.mp4" data-poster="/dj-preview-p.webp" muted loop playsinline preload="none" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0"></video>
-        <span class="play" style="z-index:2"></span>
-      </a>
-      <div>
-        <div class="role" data-en="Built for fun · Free" data-tr="Keyfine yapıldı · Ücretsiz">Built for fun · Free</div>
-        <h3>Çini Deck</h3>
-        <p data-en="Play drums on your keyboard, hold a key for an effect, and mix into the next track with one click." data-tr="Klavyenle davul çal, bir tuşa basılı tutup efekt ver, tek tıkla sıradaki şarkıya geç.">Play drums on your keyboard, hold a key for an effect, and mix into the next track with one click.</p>
-        <div class="spots"><span data-en="Works in the browser" data-tr="Tarayıcıda çalışır">Works in the browser</span><span data-en="Open source" data-tr="Açık kaynak">Open source</span></div>
-        <a class="watch-alt" href="/dj/" data-en="Play a set →" data-tr="Bir set çal →">Play a set →</a>
-      </div>
-    </div>
-  </section>
-
-  <section id="services">
-    <div class="eyebrow reveal" data-en="Services &amp; delivery" data-tr="Hizmetler ve teslim">Services &amp; delivery</div>
-    <h2 class="sec-title reveal" data-en="What we &lt;em&gt;produce&lt;/em&gt;" data-tr="Neler &lt;em&gt;üretiyoruz&lt;/em&gt;">What we <em>produce</em></h2>
-    <p class="sec-sub reveal" data-en="Live action, Blender 3D and generative AI combined under one director — fixed price agreed before production starts." data-tr="Gerçek çekim, Blender 3D ve üretken yapay zekâ tek yönetmen altında — üretimden önce netleşen sabit fiyatla.">Live action, Blender 3D and generative AI combined under one director — fixed price agreed before production starts.</p>
-    <div class="svc-grid">
-      <article class="svc-card reveal"><span class="svc-time" data-en="2–3 weeks" data-tr="2–3 hafta">2–3 weeks</span><h3 data-en="Brand &amp; product films" data-tr="Marka ve ürün filmleri">Brand &amp; product films</h3><p data-en="Launch campaigns, real estate visualization and product films with sound design and original score." data-tr="Lansman kampanyaları, gayrimenkul görselleştirme ve ürün filmleri; ses tasarımı ve özgün müzikle.">Launch campaigns, real estate visualization and product films with sound design and original score.</p><a class="svc-act" href="#contact" data-pick="Brand or product film" data-en="Request a quote →" data-tr="Teklif iste →">Request a quote →</a></article>
-      <article class="svc-card reveal"><span class="svc-time" data-en="1–2 weeks" data-tr="1–2 hafta">1–2 weeks</span><h3 data-en="Paid-social &amp; UGC ads" data-tr="Sosyal medya ve UGC reklamları">Paid-social &amp; UGC ads</h3><p data-en="Vertical Meta, TikTok and YouTube ad sets with consistent presenters and multilingual lip-sync." data-tr="Tutarlı sunucularla dikey Meta, TikTok ve YouTube reklam setleri; çok dilli dudak senkronuyla.">Vertical Meta, TikTok and YouTube ad sets with consistent presenters and multilingual lip-sync.</p><a class="svc-act" href="#contact" data-pick="UGC / social ad" data-en="Request a quote →" data-tr="Teklif iste →">Request a quote →</a></article>
-      <article class="svc-card reveal"><span class="svc-time" data-en="Scheduled delivery" data-tr="Takvimli teslim">Scheduled delivery</span><h3 data-en="Documentary &amp; institutional" data-tr="Belgesel ve kurum filmleri">Documentary &amp; institutional</h3><p data-en="Documentary editing, 3D/AI historical reconstruction, motion graphics, color, sound and subtitles." data-tr="Belgesel kurgusu, 3D/AI tarihsel canlandırma, motion grafik, renk, ses ve çok dilli altyazı.">Documentary editing, 3D/AI historical reconstruction, motion graphics, color, sound and subtitles.</p><a class="svc-act" href="#contact" data-pick="Documentary" data-en="Request a quote →" data-tr="Teklif iste →">Request a quote →</a></article>
-      <article class="svc-card reveal"><span class="svc-time" data-en="2–3 weeks" data-tr="2–3 hafta">2–3 weeks</span><h3 data-en="Music videos &amp; AI worlds" data-tr="Müzik klipleri ve AI dünyaları">Music videos &amp; AI worlds</h3><p data-en="Official music videos and visual worlds with shot-by-shot character consistency from start to finish." data-tr="İlk kareden son kareye karakter tutarlılığıyla resmî müzik klipleri ve görsel dünyalar.">Official music videos and visual worlds with shot-by-shot character consistency from start to finish.</p><a class="svc-act" href="#contact" data-pick="Music video" data-en="Request a quote →" data-tr="Teklif iste →">Request a quote →</a></article>
-    </div>
-    <div class="svc-foot reveal">
-      <a href="/hire/" data-hire data-en="Full services &amp; process →" data-tr="Tüm hizmetler ve süreç →">Full services &amp; process →</a>
-      <a href="/documentary/" data-doc data-en="Documentary editing →" data-tr="Belgesel kurgusu →">Documentary editing →</a>
-      <a href="/ai-video-production-europe/" data-eu data-en="For European brands &amp; agencies →" data-tr="Avrupa marka ve ajansları için →">For European brands &amp; agencies →</a>
-    </div>
-  </section>
-
-  <div class="slj-divider" aria-hidden="true"><span class="slj-line"></span><span class="slj-star"></span><span class="slj-line"></span></div>
-  <section id="reviews">
-    <div class="eyebrow reveal" data-en="Client reviews" data-tr="Müşteri yorumları">Client reviews</div>
-    <h2 class="sec-title reveal" data-en="What clients say" data-tr="Müşteriler ne diyor">What clients say</h2>
-    <div class="rv-strip reveal">
-      <span class="rv-big"><b>5.0</b><span class="rv-stars" role="img" aria-label="5 out of 5 stars"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z"/></svg></span></span>
-      <span class="rv-note" data-en="Every public review on Upwork" data-tr="Upwork&#x27;teki tüm herkese açık yorumlar">Every public review on Upwork</span>
-      <span class="rv-fact rv-tr"><svg class="tr-badge" viewBox="0 0 24 24" aria-hidden="true"><path fill="#2f6fe8" d="M12 1.6l9 5.2v10.4l-9 5.2-9-5.2V6.8z"/><path fill="#fff" d="M12 6.9l1.5 3.1 3.4.5-2.5 2.4.6 3.4L12 14.7l-3 1.6.6-3.4-2.5-2.4 3.4-.5z"/></svg><b>Top Rated</b></span>
-      <span class="rv-fact"><b>100%</b><span data-en="Job Success" data-tr="İş başarısı">Job Success</span></span>
-      <span class="rv-fact"><b>10</b><span data-en="Upwork jobs" data-tr="Upwork işi">Upwork jobs</span></span>
-      <a class="rv-cta" href="https://www.upwork.com/freelancers/eraybalat" target="_blank" rel="noopener" data-en="See them on Upwork ↗" data-tr="Upwork'te gör ↗">See them on Upwork ↗</a>
-    </div>
-    <div class="rv-grid">
-      <figure class="rv2 rv2-lead reveal">
-        <a class="rv2-media" href="#films" aria-label="COLD START, the trailer this review is about"><img src="/film-coldstart-p-s.webp" width="800" height="450" alt="A frame from COLD START" loading="lazy" decoding="async" /></a>
-        <div class="rv2-body">
-          <p class="rv2-q" data-en="&amp;ldquo;I&amp;rsquo;d hire him again without hesitation.&amp;rdquo;" data-tr="&amp;ldquo;Onunla hiç tereddütsüz yine çalışırım.&amp;rdquo;">&ldquo;I&rsquo;d hire him again without hesitation.&rdquo;</p>
-          <p class="rv2-x" data-en="&amp;ldquo;He was outstanding from the first cut to the last. He caught continuity and pacing problems I&amp;rsquo;d missed &amp;hellip; and hit every milestone early or on time.&amp;rdquo;" data-tr="&amp;ldquo;İlk kurgudan sonuncusuna kadar olağanüstüydü. Benim gözden kaçırdığım süreklilik ve tempo sorunlarını yakaladı &amp;hellip; ve her teslim noktasına erken ya da tam zamanında ulaştı.&amp;rdquo;">&ldquo;He was outstanding from the first cut to the last. He caught continuity and pacing problems I&rsquo;d missed &hellip; and hit every milestone early or on time.&rdquo;</p>
-          <figcaption><b data-en="Film director, sci-fi trailer" data-tr="Film yönetmeni, bilim kurgu fragmanı">Film director, sci-fi trailer</b><span data-en="United States · COLD START · August 2026" data-tr="ABD · COLD START · Ağustos 2026">United States · COLD START · August 2026</span></figcaption>
-        </div>
-      </figure>
-      <figure class="rv2 reveal">
-  <p class="rv2-q rv2-q-s" data-en="&ldquo;Congratulations on the production quality. The interface effects look great, and the idea is strong and fits the app perfectly.&rdquo;" data-tr="&ldquo;Genel olarak production quality açısından tebrik ediyorum. Arayüz efektleri süper görünüyor; fikir çok güçlü ve app ile tam uyuyor.&rdquo;">&ldquo;Congratulations on the production quality. The interface effects look great, and the idea is strong and fits the app perfectly.&rdquo;</p>
-  <figcaption><b>Alper Tellioğlu</b><span data-en="TennisCut · three product films" data-tr="TennisCut · üç ürün filmi">TennisCut · three product films</span></figcaption>
-</figure>
-      <figure class="rv2 reveal">
-        <p class="rv2-q rv2-q-s" data-en="&amp;ldquo;Eray was great to work with. Will definitely do some more projects with him in the future.&amp;rdquo;" data-tr="&amp;ldquo;Eray&#x27;la çalışmak harikaydı. Gelecekte kesinlikle başka projeler de yapacağız.&amp;rdquo;">&ldquo;Eray was great to work with. Will definitely do some more projects with him in the future.&rdquo;</p>
-        <figcaption><b><bdi>Minh P.</bdi></b><span data-en="United States · AI ad recreation system" data-tr="ABD · AI reklam üretim sistemi">United States · AI ad recreation system</span></figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <div class="chwrap reveal"><a class="chstrip" href="https://www.youtube.com/@citrinevideos" target="_blank" rel="noopener"><img src="citrine-blue.png" alt="CITRINE" width="296" height="80" loading="lazy" decoding="async" /><div><h3 data-en="CITRINE — Documentary Channel" data-tr="CITRINE — Belgesel Kanalı">CITRINE — Documentary Channel</h3><p data-en="In-depth animated documentaries →" data-tr="Derinlemesine animasyon belgeseller →">In-depth animated documentaries →</p></div></a></div>
-  <section id="contact">
-    <div class="contact ct3 reveal">
-      <div class="ct3-head">
-        <div class="eyebrow" data-en="Start a project" data-tr="Proje başlat">Start a project</div>
-        <h2 class="sec-title" data-en="Get a fixed quote in 24 hours" data-tr="24 saatte sabit fiyat teklifi al">Get a fixed quote in 24 hours</h2>
-        <p class="sec-sub" data-en="Tell me what you&#x27;re making. You get scope, timeline and a fixed price, free." data-tr="Ne yaptığını anlat. Kapsam, süre ve sabit fiyat ücretsiz olarak gelsin.">Tell me what you're making. You get scope, timeline and a fixed price, free.</p>
-      </div>
-      <div class="ct3-grid">
-        <form class="contact-form ct3-form" id="cform" method="post" action="https://api.web3forms.com/submit" autocomplete="on">
-          <input type="hidden" name="access_key" value="b77ff153-998f-4550-aaff-2e1c474df49d" />
-          <input type="hidden" name="subject" value="New project inquiry — eraybalat.com" />
-          <input type="hidden" name="redirect" value="https://eraybalat.com/#contact" />
-          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
-          <fieldset class="chips"><legend data-en="What do you need?" data-tr="Neye ihtiyacın var?">What do you need?</legend><label class="chip"><input type="radio" name="project_type" value="Brand or product film" /><span data-en="Brand film" data-tr="Marka filmi">Brand film</span></label><label class="chip"><input type="radio" name="project_type" value="UGC / social ad" /><span data-en="UGC ad" data-tr="UGC reklam">UGC ad</span></label><label class="chip"><input type="radio" name="project_type" value="Documentary" /><span data-en="Documentary" data-tr="Belgesel">Documentary</span></label><label class="chip"><input type="radio" name="project_type" value="Music video" /><span data-en="Music video" data-tr="Müzik klibi">Music video</span></label><label class="chip"><input type="radio" name="project_type" value="Something else" /><span data-en="Something else" data-tr="Başka bir şey">Something else</span></label></fieldset>
-          <fieldset class="chips chips-time"><legend data-en="Timeline (optional)" data-tr="Teslim zamanı (isteğe bağlı)">Timeline (optional)</legend><label class="chip"><input type="radio" name="timeline" value="Urgent (1-2 weeks)" /><span data-en="1–2 weeks" data-tr="1–2 hafta">1–2 weeks</span></label><label class="chip"><input type="radio" name="timeline" value="This month" /><span data-en="This month" data-tr="Bu ay">This month</span></label><label class="chip"><input type="radio" name="timeline" value="Flexible" /><span data-en="Flexible" data-tr="Esnek">Flexible</span></label></fieldset>
-          <label class="cf-lbl" for="cf-email" data-en="Email" data-tr="E-posta">Email</label>
-          <input id="cf-email" type="email" name="email" autocomplete="email" placeholder="Your email" data-ph-en="Your email" data-ph-tr="E-posta adresin" aria-label="Your email" required />
-          <label class="cf-lbl" for="cf-msg" data-en="Project" data-tr="Proje">Project</label>
-          <textarea id="cf-msg" name="message" rows="3" placeholder="What are you making, and by when?" data-ph-en="What are you making, and by when?" data-ph-tr="Ne yapıyorsun, ne zamana lazım?" aria-label="Tell me about your project" required></textarea>
-          <button type="submit" class="form-send" data-en="Get my quote →" data-tr="Teklifimi al →">Get my quote →</button>
-          <p class="ct-note" data-en="Free, no obligation. Replies within hours, US time too." data-tr="Ücretsiz, bağlayıcı değil. Birkaç saat içinde dönüş, ABD saatinde de.">Free, no obligation. Replies within hours, US time too.</p>
-          <p class="ct-note"><a class="pv-link" href="/privacy/" data-en="How I handle your data" data-tr="Verilerinizi nasıl işlediğim">How I handle your data</a></p>
-          <p class="form-status" aria-live="polite"></p>
-        </form>
-        <aside class="ct3-side">
-          <ul class="cv-trust">
-            <li data-en="Fixed price, agreed before production" data-tr="Üretimden önce anlaşılan sabit fiyat">Fixed price, agreed before production</li>
-            <li data-en="Pay through Upwork escrow if you prefer" data-tr="İstersen ödeme Upwork güvencesiyle">Pay through Upwork escrow if you prefer</li>
-            <li data-en="Full commercial rights on delivery" data-tr="Teslimde tüm ticari haklar">Full commercial rights on delivery</li>
-          </ul>
-          <figure class="ct3-quote"><blockquote data-en="&amp;ldquo;I&amp;rsquo;d hire him again without hesitation.&amp;rdquo;" data-tr="&amp;ldquo;Onunla hiç tereddütsüz yine çalışırım.&amp;rdquo;">&ldquo;I&rsquo;d hire him again without hesitation.&rdquo;</blockquote><figcaption><span data-en="Film director, US · ★ 5.0 on Upwork" data-tr="Film yönetmeni, ABD · Upwork&#x27;te ★ 5.0">Film director, US · ★ 5.0 on Upwork</span></figcaption></figure>
-          <div class="ct3-direct"><div class="ct3-email-row"><a class="contact-email" href="mailto:eray@eraybalat.com">eray@eraybalat.com</a><button type="button" class="copy-email" data-copy="eray@eraybalat.com" data-en="Copy" data-tr="Kopyala" aria-label="Copy email address">Copy</button></div><a class="social-cta" href="https://www.upwork.com/freelancers/eraybalat" target="_blank" rel="noopener"><span class="uw-dot" aria-hidden="true"></span><span data-en="Hire me on Upwork →" data-tr="Upwork'te benimle çalış →">Hire me on Upwork →</span></a></div>
-        </aside>
-      </div>
-    </div>
-  </section>
-
 </main>
-
-<footer class="ft2">
-  <div class="ft-grid">
-    <div class="ft-brand">
-      <a class="ft-logo" href="#home" aria-label="Eray Balat, back to top"><svg class="sj-mark" viewBox="0 0 120 120" width="36" height="36" aria-hidden="true" focusable="false"><defs><clipPath id="sjClipF"><path d="M60.0 13.5L73.6 27.1L92.9 27.1L92.9 46.4L106.5 60.0L92.9 73.6L92.9 92.9L73.6 92.9L60.0 106.5L46.4 92.9L27.1 92.9L27.1 73.6L13.5 60.0L27.1 46.4L27.1 27.1L46.4 27.1Z"/></clipPath></defs><g><path d="M60.0 1.0L77.3 18.3L101.7 18.3L101.7 42.7L119.0 60.0L101.7 77.3L101.7 101.7L77.3 101.7L60.0 119.0L42.7 101.7L18.3 101.7L18.3 77.3L1.0 60.0L18.3 42.7L18.3 18.3L42.7 18.3Z" fill="#5a3b22"/><path d="M60.0 3.0L76.7 19.7L100.3 19.7L100.3 43.3L117.0 60.0L100.3 76.7L100.3 100.3L76.7 100.3L60.0 117.0L43.3 100.3L19.7 100.3L19.7 76.7L3.0 60.0L19.7 43.3L19.7 19.7L43.3 19.7Z" fill="#f3e6c8"/><path d="M60.0 8.5L75.1 23.6L96.4 23.6L96.4 44.9L111.5 60.0L96.4 75.1L96.4 96.4L75.1 96.4L60.0 111.5L44.9 96.4L23.6 96.4L23.6 75.1L8.5 60.0L23.6 44.9L23.6 23.6L44.9 23.6Z" fill="#3fb3dc"/><path d="M60.0 12.0L74.1 26.1L93.9 26.1L93.9 45.9L108.0 60.0L93.9 74.1L93.9 93.9L74.1 93.9L60.0 108.0L45.9 93.9L26.1 93.9L26.1 74.1L12.0 60.0L26.1 45.9L26.1 26.1L45.9 26.1Z" fill="#0a2a52"/></g><image href="/assets/eray-atli-384.webp" x="12" y="12" width="96" height="96" preserveAspectRatio="xMidYMid slice" clip-path="url(#sjClipF)"/></svg><span>Eray <em>Balat</em></span></a>
-      <p data-en="Director and creative producer in Kayseri, Türkiye. Product films, ads, documentaries and music videos for clients in the US, Europe and Türkiye." data-tr="Kayseri'de yönetmen ve creative producer. ABD, Avrupa ve Türkiye'deki müşteriler için ürün filmleri, reklamlar, belgeseller ve müzik videoları.">Director and creative producer in Kayseri, Türkiye. Product films, ads, documentaries and music videos for clients in the US, Europe and Türkiye.</p>
-      <a class="ft-cta" href="#contact" data-en="Get a quote →" data-tr="Teklif al →">Get a quote →</a>
-    </div>
-    <nav class="ft-col" aria-label="Work">
-      <p class="ft-h" data-en="Work" data-tr="İşler">Work</p>
-      <a href="#ugc" data-en="Ads" data-tr="Reklamlar">Ads</a>
-      <a href="#films" data-en="Films" data-tr="Filmler">Films</a>
-      <a href="/documentary/" data-doc data-en="Documentary" data-tr="Belgesel">Documentary</a>
-      <a href="/archive/" data-en="Archive" data-tr="Arşiv">Archive</a>
-      <a href="/files/" data-en="Detective mode" data-tr="Dedektif modu">Detective mode</a>
-    </nav>
-    <nav class="ft-col" aria-label="Info">
-      <p class="ft-h" data-en="Info" data-tr="Bilgi">Info</p>
-      <a href="/hire/" data-hire data-en="Services" data-tr="Hizmetler">Services</a>
-      <a href="/faq/" data-faq data-en="FAQ" data-tr="SSS">FAQ</a>
-      <a href="/blog/" data-blog data-en="Writing" data-tr="Yazılar">Writing</a>
-      <a href="/leather/" data-en="Leather atelier" data-tr="Deri atölyesi">Leather atelier</a>
-      <a href="/ai-video-production-turkey/" data-en="AI video in Türkiye" data-tr="AI video prodüksiyon (EN)">AI video in Türkiye</a>
-      <a href="/ai-video-production-europe/" data-eu data-en="AI video in Europe" data-tr="Avrupa için AI video (EN)">AI video in Europe</a>
-    </nav>
-    <div class="ft-col ft-contact">
-      <p class="ft-h" data-en="Contact" data-tr="İletişim">Contact</p>
-      <a href="mailto:eray@eraybalat.com">eray@eraybalat.com</a>
-      <a href="https://www.upwork.com/freelancers/eraybalat" target="_blank" rel="noopener">Upwork ↗</a>
-      <div class="ft-icons"><a href="https://www.upwork.com/freelancers/eraybalat" target="_blank" rel="noopener me" aria-label="Upwork" title="Upwork"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.1 8.2c-1.9 0-3.4 1.2-4 3.2-.9-1.4-1.6-3-2-4.3h-2.4v5.2a2 2 0 1 1-4 0V7.1H2.3v5.2a4.4 4.4 0 0 0 8.8.2c.5.9 1.1 1.9 1.9 2.7l-1.6 7.4h2.5l1.1-5.4c1 .6 2.1 1 3.3 1 2.7 0 4.9-2.2 4.9-5s-2.2-5-4.9-5m0 7.5c-1 0-2-.4-2.7-1.1l.2-.9v-.1c.2-1.1.8-2.9 2.5-2.9 1.3 0 2.4 1.1 2.4 2.5s-1.1 2.5-2.4 2.5"/></svg></a><a href="https://www.instagram.com/documenteray/" target="_blank" rel="noopener me" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a><a href="https://www.youtube.com/@eraybalat" target="_blank" rel="noopener me" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="5.4" width="19.6" height="13.2" rx="4"/><path d="M10.3 9.4v5.2L14.9 12z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.linkedin.com/in/eraybalat/" target="_blank" rel="noopener me" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="3"/><path d="M7.4 10.5v6.1"/><circle cx="7.4" cy="7.6" r="1.05" fill="currentColor" stroke="none"/><path d="M11.2 16.6v-6.1M11.2 13c0-1.35 1-2.3 2.3-2.3s2.3.95 2.3 2.3v3.6"/></svg></a><a href="https://x.com/documenteray" target="_blank" rel="noopener me" aria-label="X" title="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3.2l-7 8 8.2 10h-6.4l-5-6.1L4.7 21H1.5l7.5-8.6L1.2 3h6.6l4.5 5.6zM16.4 19.1h1.8L7.7 4.8H5.8z"/></svg></a><a href="https://www.behance.net/eraybalat" target="_blank" rel="noopener me" aria-label="Behance" title="Behance"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 5.6c1.9 0 3.1 1 3.1 2.6 0 1.1-.6 1.9-1.5 2.3 1.3.4 2 1.3 2 2.7 0 1.9-1.4 3-3.5 3H2V5.6zm-.5 4.1c.8 0 1.3-.4 1.3-1.1 0-.7-.5-1.1-1.3-1.1H4.6v2.2zm.3 4.6c.9 0 1.5-.4 1.5-1.2s-.6-1.2-1.5-1.2H4.6v2.4zM15 5.9h5.6v1.5H15zM18 9.4c2.4 0 4 1.7 4 4.3v.6h-5.9c.2 1.1 1 1.7 2.1 1.7.8 0 1.4-.3 1.7-.9h2c-.5 1.6-1.9 2.6-3.8 2.6-2.5 0-4.2-1.7-4.2-4.2s1.7-4.1 4.1-4.1m-1.9 3.4h3.8c-.2-1-.9-1.6-1.9-1.6s-1.7.6-1.9 1.6"/></svg></a><a href="https://medium.com/@eraybalat" target="_blank" rel="noopener me" aria-label="Medium" title="Medium"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="6.3" cy="12" rx="6.3" ry="5.9"/><ellipse cx="16.5" cy="12" rx="3" ry="5.9"/><ellipse cx="21.9" cy="12" rx="1.1" ry="5.9"/></svg></a><a href="https://filmfreeway.com/ErayBalat" target="_blank" rel="noopener me" aria-label="FilmFreeway" title="FilmFreeway"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.6" y="4.6" width="18.8" height="14.8" rx="2.4"/><path d="M7.4 4.6v14.8M16.6 4.6v14.8M2.6 9.3h4.8M2.6 14.7h4.8M16.6 9.3h4.8M16.6 14.7h4.8"/></svg></a><a href="https://huggingface.co/ErayBalat" target="_blank" rel="noopener me" aria-label="Hugging Face" title="Hugging Face"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6a9 9 0 1 0 0 18 9 9 0 0 0 0-18m-3 6.6a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4m6 0a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4m-6.6 4.6h7.2c.4 0 .7.4.6.8-.5 1.7-2 2.8-4.2 2.8s-3.7-1.1-4.2-2.8c-.1-.4.2-.8.6-.8"/></svg></a><a href="https://github.com/eraybalatt" target="_blank" rel="noopener me" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.8a10.2 10.2 0 0 0-3.2 19.9c.5.1.7-.2.7-.5v-1.9c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.8-2.4 4.6-4.6 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10.2 10.2 0 0 0 12 1.8"/></svg></a><a href="https://letterboxd.com/eraybalat/" target="_blank" rel="noopener me" aria-label="Letterboxd" title="Letterboxd"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5.9" cy="12" r="4.6"/><circle cx="12" cy="12" r="4.6"/><circle cx="18.1" cy="12" r="4.6"/></svg></a><a href="https://www.freelancer.com/u/eraybalat" target="_blank" rel="noopener me" aria-label="Freelancer" title="Freelancer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.6 3.2 12 9.7h6.6zM11.2 3.2H4.6l2 3.5zM3.4 5.6l-1.6 3.9 3.6-1.4zM10 11.3H2.2l9.5 9.5zM20.6 11.3h-9l-1.9 7.6z"/></svg></a></div>
-    </div>
-  </div>
-  <div class="ft-bottom">
-    <span>© <span id="year"></span> Eray Balat · Citrine Studio · <span data-en="All rights reserved." data-tr="Tüm hakları saklıdır.">All rights reserved.</span></span>
-    <a href="/privacy/" data-en="Privacy" data-tr="Gizlilik">Privacy</a>
-    <a href="#home" data-en="Back to top ↑" data-tr="Başa dön ↑">Back to top ↑</a>
-  </div>
-</footer>
-
-<script>
-  const toggle=document.querySelector('.nav-toggle');
-  const links=document.getElementById('navlinks');
-  const closeNav=(back)=>{if(!links.classList.contains('open'))return;links.classList.remove('open');toggle.setAttribute('aria-expanded','false');if(back)toggle.focus();};
-  toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',open?'true':'false');if(open){const f=links.querySelector('a');if(f)f.focus({preventScroll:true});}});
-  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>closeNav(false)));
-  // a11y (25 Eki): Escape closes the open menu; tabbing out of the header closes it too
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open'))closeNav(true);});
-  const navHdr=document.querySelector('header.nav');if(navHdr)navHdr.addEventListener('focusout',e=>{if(!e.relatedTarget||!navHdr.contains(e.relatedTarget))closeNav(false);});
-  document.getElementById('year').textContent=new Date().getFullYear();
-
-  const i18nEls=document.querySelectorAll('[data-en]');
-  const LANG_META={
-    en:{t:'Eray Balat — Film Director & Creative Producer, Citrine Studio',d:'Film director & creative producer (Citrine Studio). Hybrid live-action, 3D and AI video: brand films, ads, music videos and documentaries for clients in Europe, the US and Türkiye. Fixed quote in 24 hours.',loc:'en_US',menu:'Menu'},
-    tr:{t:'Eray Balat — Film Yönetmeni ve Creative Producer, Citrine Studio',d:'Kayseri merkezli film yönetmeni (Citrine Studio). Gerçek çekim, 3D ve yapay zeka ile video: reklam filmi, marka filmi, müzik klibi ve belgesel. 24 saatte sabit fiyat teklifi.',loc:'tr_TR',menu:'Menü'},
-    de:{t:'Eray Balat — Filmregisseur & Creative Producer',d:'Eray Balat — Filmregisseur und Creative Producer bei Citrine Studio (Kayseri, Türkiye). Hybride Produktion aus Realfilm und KI: Markenfilme, Werbung, Musikvideos und Dokumentarfilme.',loc:'de_DE',menu:'Menü'}
-  };
-  const navToggleBtn=document.querySelector('.nav-toggle');
-  function setMeta(sel,val){const el=document.querySelector(sel);if(el)el.setAttribute('content',val);}
-  function setLang(lang){
-    document.documentElement.lang=lang;
-    i18nEls.forEach(el=>{ if(el.dataset[lang]!==undefined) el.innerHTML=el.dataset[lang]; });
-    document.querySelectorAll('a[data-faq]').forEach(a=>{a.href={en:'/faq/',tr:'/sss/'}[lang]||'/faq/';});document.querySelectorAll('a[data-hire]').forEach(a=>{a.href={en:'/hire/',tr:'/yapay-zeka-reklam-filmi/'}[lang]||'/hire/';});document.querySelectorAll('a[data-blog]').forEach(a=>{a.href={en:'/blog/',tr:'/yazilar/',de:'/blog/'}[lang]||'/blog/';});document.querySelectorAll('a[href="/files/"],a[href="/tr/files/"]').forEach(a=>{a.setAttribute('href',lang==='tr'?'/tr/files/':'/files/');});document.querySelectorAll('a[data-doc]').forEach(a=>{a.setAttribute('href',lang==='en'?'/documentary/':'/documentary/?lang='+lang);});document.querySelectorAll('a[data-eu]').forEach(a=>{a.setAttribute('href',{de:'/de/faq/',fr:'/fr/faq/',it:'/it/faq/',es:'/es/faq/'}[lang]||'/ai-video-production-europe/');});document.querySelectorAll('.lang-btn').forEach(b=>{const on=b.dataset.lang?b.dataset.lang===lang:!['en','tr'].includes(lang);b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false');});
-    const m=LANG_META[lang]||LANG_META.en;
-    document.title=m.t;
-    setMeta('meta[name="description"]',m.d);
-    setMeta('meta[property="og:title"]',m.t);
-    setMeta('meta[property="og:description"]',m.d);
-    setMeta('meta[property="og:locale"]',m.loc);
-    if(navToggleBtn)navToggleBtn.setAttribute('aria-label',m.menu);
-    const A={en:{fname:'Your name',femail:'Your email',fmsg:'Tell me about your project…',unmute:'Unmute video',mute:'Mute video',play:'Play video',pause:'Pause video'},tr:{fname:'Adınız',femail:'E-posta adresiniz',fmsg:'Projenizden bahsedin…',unmute:'Videonun sesini aç',mute:'Videonun sesini kapat',play:'Videoyu oynat',pause:'Videoyu duraklat'},de:{fname:'Ihr Name',femail:'Ihre E-Mail',fmsg:'Erzählen Sie mir von Ihrem Projekt…',unmute:'Ton einschalten',mute:'Ton stummschalten',play:'Video abspielen',pause:'Video pausieren'}};
-    window.__aria=A[lang]||A.en;const AR=window.__aria;
-    const cf=document.getElementById('cform');
-    if(cf){const fN=cf.querySelector('[name=name]'),fE=cf.querySelector('[name=email]'),fM=cf.querySelector('[name=message]');
-      if(fN){fN.placeholder=AR.fname;fN.setAttribute('aria-label',AR.fname);}
-      if(fE){fE.placeholder=AR.femail;fE.setAttribute('aria-label',AR.femail);}
-      if(fM){fM.placeholder=AR.fmsg;fM.setAttribute('aria-label',AR.fmsg);}
-      cf.querySelectorAll('[data-ph-en]').forEach(el=>{const v=el.getAttribute('data-ph-'+lang)||el.getAttribute('data-ph-en');el.placeholder=v;el.setAttribute('aria-label',v);});}
-    document.querySelectorAll('.sndbtn').forEach(b=>b.setAttribute('aria-label',b.getAttribute('aria-pressed')==='true'?AR.mute:AR.unmute));
-    document.querySelectorAll('.playbtn').forEach(b=>b.setAttribute('aria-label',b.getAttribute('aria-pressed')==='true'?AR.pause:AR.play));
-    try{const u=new URL(location.href);if(u.searchParams.has('lang')){u.searchParams.delete('lang');history.replaceState(null,'',u);}}catch(e){}
-  }
-  document.querySelectorAll('.lang-btn[data-lang]').forEach(b=>b.addEventListener('click',()=>{setLang(b.dataset.lang);try{localStorage.setItem('lang',b.dataset.lang)}catch(e){}}));
-  (function(){const ok=['en','tr'];let l;const p=(new URLSearchParams(location.search).get('lang')||location.hash.replace('#',''))||'';if(ok.includes(p)){l=p;try{localStorage.setItem('lang',p)}catch(e){}}if(!ok.includes(l)){try{l=localStorage.getItem('lang')}catch(e){}}if(!ok.includes(l)){const n=(navigator.language||'en').slice(0,2).toLowerCase();l=n==='tr'?'tr':'en';}setLang(l);})();
-
-
-  // ===== more-languages menu (13 Eki 2026): globe next to EN/TR opens static /fr/ /de/ ... pages =====
-  (function(){
-    const g=document.querySelector('.lang-globe'), m=document.getElementById('langMenu'); if(!g||!m)return;
-    document.body.appendChild(m);
-    const place=()=>{ const r=g.getBoundingClientRect(), mw=m.offsetWidth||220, mh=m.offsetHeight||300;
-      let left=Math.min(Math.max(8,r.right-mw), innerWidth-mw-8); let top=r.bottom+6; if(top+mh>innerHeight-8) top=Math.max(8,r.top-mh-6);
-      m.style.left=left+'px'; m.style.top=top+'px'; };
-    const close=()=>{ m.hidden=true; g.setAttribute('aria-expanded','false'); };
-    const open=()=>{ m.hidden=false; place(); g.setAttribute('aria-expanded','true'); const f=m.querySelector('a'); if(f)f.focus({preventScroll:true}); };
-    g.addEventListener('click',e=>{ e.stopPropagation(); m.hidden?open():close(); });
-    document.addEventListener('click',e=>{ if(!m.hidden&&!m.contains(e.target))close(); });
-    document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!m.hidden){ close(); g.focus(); } });
-    m.addEventListener('focusout',e=>{ if(!m.hidden&&!m.contains(e.relatedTarget)&&e.relatedTarget!==g){ close(); if(!e.relatedTarget) g.focus(); } });
-    addEventListener('resize',()=>{ if(!m.hidden)place(); }); addEventListener('scroll',()=>{ if(!m.hidden)place(); },{passive:true});
-    const cur=document.documentElement.lang; m.querySelectorAll('a').forEach(a=>{ if(a.getAttribute('hreflang')===cur)a.setAttribute('aria-current','page'); });
-  })();
-
-  // perf (23 Eyl 2026): a revealed block stays revealed, so it is no longer watched (all ~100 were re-checked on every scroll frame)
-  const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}}),{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-  const navA=[...document.querySelectorAll('.nav-links a')];
-  const navIds=new Set(navA.map(a=>a.getAttribute('href')).filter(h=>h&&h.startsWith('#')).map(h=>h.slice(1)));
-  const navTargets=navA
-  .map(function(a){var h=a.getAttribute('href')||'';return {a:a,id:h.charAt(0)==='#'?h.slice(1):null};})
-  .filter(function(t){return t.id && document.getElementById(t.id);});
-// aktif bolum: viewport'a gore hesaplanir -> hangi elemanin kaydigi onemli degil
-// perf (23 Eyl 2026): no work on scroll frames any more. An IntersectionObserver whose area ends at the 140px line
-// reports when a section top crosses it; only then is the active link recomputed (same rule as before), and the
-// classes are touched only when the active link really changes (re-adding it restyled the whole nav every frame).
-function markActive(){
-  // nav order is not page order, so pick the section whose top passed the line most recently (no early break)
-  var line=140, cur=null, best=-Infinity;
-  for(var i=0;i<navTargets.length;i++){
-    var t=document.getElementById(navTargets[i].id).getBoundingClientRect().top;
-    if(t<=line&&t>best){best=t;cur=navTargets[i];}
-  }
-  var on=cur?cur.a:null;
-  navA.forEach(function(a){if(a!==on&&a.classList.contains('active'))a.classList.remove('active');});
-  if(on&&!on.classList.contains('active'))on.classList.add('active');
-}
-var spyIO=null,spyH=-1,spyT=0;
-function spy(){
-  if(spyIO&&spyH===innerHeight)return;
-  spyH=innerHeight; if(spyIO)spyIO.disconnect();
-  // observed area: from far above the page down to the 140px line, so a section "intersects" once its top has passed the line
-  spyIO=new IntersectionObserver(markActive,{rootMargin:'1000000px 0px '+(140-innerHeight)+'px 0px'});
-  navTargets.forEach(function(t){spyIO.observe(document.getElementById(t.id));});
-}
-// set up after the first frame: reading innerHeight here, mid-parse, forced the whole page's first style pass inside this script;
-// the observer's first callback then marks the active link, so no separate markActive() call is needed
-requestAnimationFrame(function(){setTimeout(spy,0);});
-addEventListener('resize',function(){clearTimeout(spyT);spyT=setTimeout(spy,150);},{passive:true});
-navTargets.forEach(function(t){
-  t.a.addEventListener('click',function(e){
-    var el=document.getElementById(t.id); if(!el)return;
-    e.preventDefault();
-    // hedefin ustundeki gizli bloklari ac ki hedef kaymasin
-    document.querySelectorAll('.reveal').forEach(function(r){
-      if(r.getBoundingClientRect().top < el.getBoundingClientRect().top) r.classList.add('show');
-    });
-    // tarayici dogru kaydiriciyi kendi bulur (scroll-margin-top CSS'te)
-    el.scrollIntoView({behavior:(matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'),block:'start'});
-    history.replaceState(null,'','#'+t.id);
-    setTimeout(markActive,700);
-  });
-});
-
-  // keep hero bg video playing/looping (some browsers pause autoplay)
-  const hv=document.getElementById('heroVid');
-  // only load/play the hero videos on desktop with motion allowed — saves ~3MB on mobile; poster stays on small screens
-  // perf (23 Eyl 2026): both hero videos pause while they are off-screen (they kept decoding under the whole page,
-  // and the 'pause' listener below restarted any pause) and play again when they scroll back in
-  const heroVis=new Set([hv].filter(Boolean));
-  // a11y (25 Eki, WCAG 2.2.2): a visible pause button; once the visitor pauses, nothing restarts the hero
-  let heroUserPaused=false; const hp=document.getElementById('heroPause');
-  const playVid=v=>{ if(v===hv&&heroUserPaused)return; if(!heroVis.has(v))return; const p=v.play(); if(p&&p.catch)p.catch(()=>{}); };
-  if(hp&&hv){ hv.addEventListener('playing',()=>{hp.hidden=false;},{once:true});
-    hp.addEventListener('click',()=>{ heroUserPaused=!heroUserPaused; hp.setAttribute('aria-pressed',heroUserPaused?'true':'false');
-      hp.setAttribute('aria-label',heroUserPaused?'Play background video':'Pause background video'); hp.classList.toggle('is-paused',heroUserPaused);
-      if(heroUserPaused)hv.pause(); else playVid(hv); }); }
-  /* 13 Eki 2026: hero bazen hiç başlamıyordu (yavaş bağlantıda blob indirmesi takılınca poster kalıyordu). Artık indirme 6 sn'de bitmezse
-     ya da hata verirse dosya doğrudan akışla açılıyor; tam sürüm de bir kez yeniden deneniyor. */
-  const getBlob=(url,ms)=>{ const ac=('AbortController' in window)?new AbortController():null; const t=ac?setTimeout(()=>ac.abort(),ms):0;
-    return fetch(url,ac?{signal:ac.signal}:{}).then(r=>r.ok?r.blob():Promise.reject(r.status)).then(b=>{ clearTimeout(t); return URL.createObjectURL(b); },e=>{ clearTimeout(t); throw e; }); };
-  const startHeroVids=()=>{ const conn=navigator.connection; const ok=matchMedia('(min-width:761px)').matches && !matchMedia('(prefers-reduced-motion:reduce)').matches && !(conn&&(conn.saveData||/(^|-)2g/.test(conn.effectiveType||''))); if(!ok)return; [hv].forEach(v=>{ if(!v||!v.dataset.src||v.src||v.dataset.loading)return; v.dataset.loading='1';
-    const begin=src=>{ v.src=src; v.load(); playVid(v); v.addEventListener('error',()=>{ if(!v.dataset.direct){ v.dataset.direct='1'; v.src=v.dataset.src; v.load(); playVid(v); } },{once:true}); };
-    /* 3 Ara: dosya doğrudan akışla oynar (önce bütün dosyayı blob olarak indirmek yok) */ Promise.resolve(v.dataset.src).then(src=>{ begin(src);
-      /* then the full reel in the background; it takes over when the first set ends, on the same frame */
-      const full=v.dataset.srcFull, c=navigator.connection; if(!full||full===v.dataset.src||(c&&(c.saveData||/(^|-)2g|3g/.test(c.effectiveType||''))))return; v.loop=false; let fullUrl=null, tries=0;
-      const getFull=()=>{ if(v.dataset.fullStarted||fullUrl)return; v.dataset.fullStarted='1'; tries++; getBlob(full,20000).then(u=>{ fullUrl=u; }).catch(()=>{ delete v.dataset.fullStarted; if(tries>=2){ fullUrl=full; } }); };
-      setTimeout(()=>{ if(heroVis.has(v))getFull(); },800);
-      v.addEventListener('ended',()=>{ if(fullUrl&&!v.dataset.swapped){ v.dataset.swapped='1'; const at=v.duration||0; v.src=fullUrl; v.loop=true; v.addEventListener('loadedmetadata',()=>{ try{ v.currentTime=at; }catch(e){} },{once:true}); v.load(); playVid(v); } else { getFull(); } }); }); }); };
-  /* start after the page loads, but never wait more than 2.5 s after the HTML is ready (one slow file used to block the hero for good) */ if(document.readyState==='complete') setTimeout(startHeroVids,200); else { window.addEventListener('load',()=>setTimeout(startHeroVids,200),{once:true}); const kick=()=>setTimeout(startHeroVids,2500); if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',kick,{once:true}); else kick(); }
-  const heroIO=new IntersectionObserver(es=>es.forEach(e=>{ const v=e.target;
-    if(e.isIntersecting){ heroVis.add(v); if(v.paused&&(v===hv||v.src))playVid(v); }
-    else { heroVis.delete(v); if(!v.paused)v.pause(); } }));
-  [hv].forEach(v=>{ if(!v)return; heroIO.observe(v); v.addEventListener('play',()=>{ if(!heroVis.has(v))v.pause(); }); });
-  if(hv){
-    const playHero=()=>playVid(hv);
-    hv.addEventListener('ended',()=>{hv.currentTime=0;playHero();});
-    hv.addEventListener('pause',()=>{if(!document.hidden)playHero();});
-    document.addEventListener('visibilitychange',()=>{if(!document.hidden)playHero();});
-    ['click','scroll','touchstart','keydown'].forEach(ev=>window.addEventListener(ev,playHero,{once:true,passive:true}));
-    playHero();
-  }
-
-  // sound toggle on video cards — only one plays audio at a time
-  document.querySelectorAll('.sndbtn').forEach(btn=>{
-    btn.addEventListener('click',e=>{
-      e.preventDefault();e.stopPropagation();
-      const wrap=btn.closest('.thumb')||btn.parentElement;const vid=wrap&&wrap.querySelector('video');
-      if(!vid)return;
-      const turnOn=vid.muted;
-      document.querySelectorAll('video').forEach(v=>{if(v!==document.getElementById('heroVid'))v.muted=true;});
-      document.querySelectorAll('.sndbtn').forEach(b=>{b.textContent='🔇';b.classList.remove('on');b.setAttribute('aria-pressed','false');b.setAttribute('aria-label',(window.__aria||{}).unmute||'Unmute video');});
-      if(turnOn){vid.muted=false;const p=vid.play();if(p&&p.catch)p.catch(()=>{});btn.textContent='🔊';btn.classList.add('on');btn.setAttribute('aria-pressed','true');btn.setAttribute('aria-label',(window.__aria||{}).mute||'Mute video');}
-    });
-  });
-
-
-  // click-to-play card videos with a centered button (no autoplay = no lag)
-  const cardVids=[...document.querySelectorAll('.thumb video, .feature .media video')];
-  // reliably show each card's poster as a thumb background (works even where <video preload=none> won't paint its poster, e.g. iOS) — lazily, right before it scrolls in
-  const posterObs=new IntersectionObserver((es)=>es.forEach(e=>{ if(e.isIntersecting){ const w=e.target, p=w.dataset.poster; if(p){ w.style.background='#0a2338 url("'+p.replace(/"/g,'')+'") center/cover no-repeat'; const vd=w.querySelector('video'); if(vd && !vd.getAttribute('poster')) vd.setAttribute('poster',p); } posterObs.unobserve(w); } }),{rootMargin:'1500px 0px'});
-  cardVids.forEach(v=>{
-    v.removeAttribute('autoplay'); v.pause();
-    const wrap=v.parentElement; if(!wrap||wrap.querySelector('.playbtn'))return;
-    const pv=v.getAttribute('data-poster')||v.getAttribute('poster'); if(pv){ wrap.dataset.poster=pv; posterObs.observe(wrap); }
-    if(wrap.matches('a[data-vid]'))return; // the card opens the full film in the EB player; no inline loop button
-    const btn=document.createElement('button');
-    btn.className='playbtn'; btn.type='button'; btn.setAttribute('aria-label',(window.__aria||{}).play||'Play video'); btn.setAttribute('aria-pressed','false');
-    wrap.appendChild(btn);
-    // one play button everywhere: the static icon gives way to the working one (no :has() needed, older Safari/Firefox too)
-    wrap.querySelectorAll('.play').forEach(function(p){ if(p.parentNode===wrap) p.style.display='none'; });
-    btn.addEventListener('click',e=>{
-      e.preventDefault(); e.stopPropagation();
-      if(v.paused){ const p=v.play(); if(p&&p.catch)p.catch(()=>{}); } else { v.pause(); }
-    });
-    v.addEventListener('play',()=>{wrap.classList.add('playing');btn.setAttribute('aria-pressed','true');btn.setAttribute('aria-label',(window.__aria||{}).pause||'Pause video');});
-    v.addEventListener('pause',()=>{wrap.classList.remove('playing');btn.setAttribute('aria-pressed','false');btn.setAttribute('aria-label',(window.__aria||{}).play||'Play video');const sb=wrap.querySelector('.sndbtn');if(sb){v.muted=true;sb.textContent='🔇';sb.classList.remove('on');sb.setAttribute('aria-pressed','false');sb.setAttribute('aria-label',(window.__aria||{}).unmute||'Unmute video');}});
-    v.addEventListener('ended',()=>{wrap.classList.remove('playing');btn.setAttribute('aria-pressed','false');btn.setAttribute('aria-label',(window.__aria||{}).play||'Play video');});
-  });
-  // pause a playing video when it scrolls off-screen (free resources) — only playing videos are watched (perf, 23 Eyl 2026)
-  const vio=new IntersectionObserver((es)=>es.forEach(e=>{ if(!e.isIntersecting && !e.target.paused) e.target.pause(); }),{threshold:.05});
-  cardVids.forEach(v=>{ v.addEventListener('play',()=>vio.observe(v)); v.addEventListener('pause',()=>vio.unobserve(v)); if(!v.paused)vio.observe(v); });
-
-
-
-
-  // EB player: our own controls, with the frame under the cursor shown above the timeline
-  (function(){
-    const fmt=t=>{t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
-    const I={play:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>',
-      pause:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z" fill="currentColor"/></svg>',
-      vol:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z" fill="currentColor" stroke="none"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg>',
-      mute:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z" fill="currentColor" stroke="none"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></svg>',
-      fs:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>'};
-    const TW=160,TH=90;
-    function build(el){
-      const box=el.querySelector('.thumb')||el;
-      let w=box.querySelector('.ebp'); if(w)return w;
-      const loop=box.querySelector('video'); if(loop){try{loop.pause()}catch(_){ } loop.style.visibility='hidden';}
-      const sb=box.querySelector('.sndbtn'); if(sb)sb.style.display='none';
-      w=document.createElement('div'); w.className='ebp'; w.tabIndex=-1;
-      w.innerHTML='<video class="ebp-v" playsinline preload="metadata"></video>'+
-        '<button type="button" class="ebp-big" aria-label="Play">'+I.play+'</button>'+
-        '<div class="ebp-bar"><button type="button" class="ebp-b ebp-pp" aria-label="Play">'+I.play+'</button>'+
-        '<span class="ebp-t">0:00 / 0:00</span>'+
-        '<div class="ebp-track" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="ebp-buf"></div><div class="ebp-prog"></div><div class="ebp-knob"></div><div class="ebp-tip"><div class="ebp-img"></div><span>0:00</span></div></div>'+
-        '<button type="button" class="ebp-b ebp-mu" aria-label="Mute">'+I.vol+'</button><button type="button" class="ebp-b ebp-fs" aria-label="Full screen">'+I.fs+'</button></div>';
-      box.appendChild(w);
-      const q=c=>w.querySelector(c), v=q('video'),big=q('.ebp-big'),pp=q('.ebp-pp'),tt=q('.ebp-t'),tr=q('.ebp-track'),prog=q('.ebp-prog'),buf=q('.ebp-buf'),knob=q('.ebp-knob'),tip=q('.ebp-tip'),img=q('.ebp-img'),tipt=tip.querySelector('span'),mu=q('.ebp-mu'),fsb=q('.ebp-fs');
-      let meta=null,drag=false,hideT=0;
-      w.load=function(src,thumbs,poster){
-        meta=null; img.hidden=true; if(poster)v.poster=poster; v.src=src;
-        if(thumbs)fetch(thumbs+'.json').then(r=>r.ok?r.json():null).then(m=>{if(!m)return;meta=m;img.style.backgroundImage='url('+thumbs+'.webp)';img.style.backgroundSize=(m.cols*TW)+'px auto';}).catch(()=>{});
-      };
-      const upd=()=>{const d=v.duration||0,p=d?v.currentTime/d:0;prog.style.width=(p*100)+'%';knob.style.left=(p*100)+'%';tt.textContent=fmt(v.currentTime)+' / '+fmt(d);tr.setAttribute('aria-valuenow',Math.round(p*100));tr.setAttribute('aria-valuetext',fmt(v.currentTime));};
-      const poke=()=>{w.classList.remove('idle');clearTimeout(hideT);if(!v.paused)hideT=setTimeout(()=>{if(!drag)w.classList.add('idle')},2400);};
-      const state=()=>{const on=!v.paused&&!v.ended;w.classList.toggle('on',on);pp.innerHTML=on?I.pause:I.play;pp.setAttribute('aria-label',on?'Pause':'Play');poke();};
-      const toggle=()=>{(v.paused||v.ended)?v.play().catch(()=>{}):v.pause()};
-      const frac=e=>{const r=tr.getBoundingClientRect();return Math.min(1,Math.max(0,(e.clientX-r.left)/r.width))};
-      const show=f=>{const d=v.duration||0,t=f*d,r=tr.getBoundingClientRect();tipt.textContent=fmt(t);
-        tip.style.left=Math.max(TW/2,Math.min(r.width-TW/2,f*r.width))+'px';
-        if(meta){const i=Math.max(0,Math.min(meta.count-1,Math.floor(t/meta.interval)));img.style.backgroundPosition=(-(i%meta.cols)*TW)+'px '+(-Math.floor(i/meta.cols)*TH)+'px';img.hidden=false;}
-        w.classList.add('scrub');};
-      const seek=f=>{if(v.duration){v.currentTime=f*v.duration;upd();}};
-      ['timeupdate','loadedmetadata','durationchange'].forEach(n=>v.addEventListener(n,upd));
-      v.addEventListener('progress',()=>{try{if(v.duration&&v.buffered.length)buf.style.width=(v.buffered.end(v.buffered.length-1)/v.duration*100)+'%'}catch(_){}});
-      ['play','pause','ended'].forEach(n=>v.addEventListener(n,state));
-      v.addEventListener('volumechange',()=>{mu.innerHTML=v.muted?I.mute:I.vol;mu.setAttribute('aria-label',v.muted?'Unmute':'Mute')});
-      v.addEventListener('click',toggle); big.addEventListener('click',toggle); pp.addEventListener('click',toggle);
-      mu.addEventListener('click',()=>{v.muted=!v.muted});
-      fsb.addEventListener('click',()=>{const d=document;if(d.fullscreenElement||d.webkitFullscreenElement){(d.exitFullscreen||d.webkitExitFullscreen).call(d)}else if(w.requestFullscreen){w.requestFullscreen().catch(()=>{})}else if(v.webkitEnterFullscreen){v.webkitEnterFullscreen()}});
-      tr.addEventListener('pointermove',e=>{show(frac(e));if(drag)seek(frac(e));});
-      tr.addEventListener('pointerleave',()=>{if(!drag)w.classList.remove('scrub')});
-      tr.addEventListener('pointerdown',e=>{drag=true;try{tr.setPointerCapture(e.pointerId)}catch(_){ }show(frac(e));seek(frac(e));});
-      const end=()=>{if(!drag)return;drag=false;w.classList.remove('scrub');poke();};
-      tr.addEventListener('pointerup',end); tr.addEventListener('pointercancel',end);
-      w.addEventListener('keydown',e=>{const k=e.key;
-        if(k===' '||k==='k'){e.preventDefault();toggle();}
-        else if(k==='ArrowRight'||k==='ArrowLeft'){e.preventDefault();v.currentTime=Math.max(0,Math.min(v.duration||0,v.currentTime+(k==='ArrowRight'?5:-5)));}
-        else if(k==='m'){v.muted=!v.muted}else if(k==='f'){fsb.click()}});
-      w.addEventListener('pointermove',poke);
-      w.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();});
-      return w;
-    }
-    document.querySelectorAll('a[data-vid]').forEach(el=>{
-      el.addEventListener('click',e=>{e.preventDefault();const w=build(el),v=w.querySelector('video');
-        if(!v.getAttribute('src'))w.load(el.getAttribute('data-vid'),el.getAttribute('data-thumbs'),el.getAttribute('data-vid-poster'));
-        v.play().catch(()=>{}); w.focus({preventScroll:true});});
-    });
-    // another cut of the same film (e.g. the Turkish version) plays in the same player
-    document.querySelectorAll('a[data-vid-into]').forEach(b=>{
-      b.addEventListener('click',e=>{const el=document.getElementById(b.getAttribute('data-vid-into'));if(!el)return;e.preventDefault();
-        const w=build(el);w.load(b.getAttribute('href'),b.getAttribute('data-thumbs'),el.getAttribute('data-vid-poster'));
-        w.querySelector('video').play().catch(()=>{});el.scrollIntoView({behavior:(matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'),block:'center'});w.focus({preventScroll:true});});
-    });
-  })();
-
-  // logo → smooth scroll to top
-  const brandTop=document.getElementById('brandTop');
-  if(brandTop)brandTop.addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:(matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth')});});
-
-  // contact form (Web3Forms AJAX — no page reload)
-  const cform=document.getElementById('cform');
-  // audit H3: every lead says where it came from (page, language, referring site, ?ref=) and the subject carries the language
-  function leadSrc(){var lg=(document.documentElement.lang||'en').slice(0,2),ref='direct',camp='',us='',um='',uc='';
-    try{if(document.referrer){var h=new URL(document.referrer).host;ref=h===location.host?'internal':h;}}catch(_){}
-    try{var sp=new URLSearchParams(location.search);camp=sp.get('ref')||'';us=sp.get('utm_source')||'';um=sp.get('utm_medium')||'';uc=sp.get('utm_campaign')||'';}catch(_){}
-    var o={page:location.pathname,lang:lg,ref:ref,subject:'New project inquiry — eraybalat.com ['+lg+' · '+location.pathname+']'};
-    if(camp)o.campaign=camp;if(us)o.utm_source=us;if(um)o.utm_medium=um;if(uc)o.utm_campaign=uc;return o;}
-  document.querySelectorAll('[data-pick]').forEach(function(el){
-    el.addEventListener('click',function(){
-      var v=el.getAttribute('data-pick'),cf=document.getElementById('cform');
-      if(!cf||!v)return;
-      var inp=cf.querySelector('input[name="project_type"][value="'+v+'"]');
-      if(inp)inp.checked=true;
-      setTimeout(function(){var m=cf.querySelector('#cf-msg');if(m)m.focus({preventScroll:true});},550);
-    });
-  });
-  document.querySelectorAll('.copy-email').forEach(function(btn){
-    btn.addEventListener('click',function(){
-      var val=btn.getAttribute('data-copy')||'eray@eraybalat.com';
-      var orig=btn.textContent,lg=(document.documentElement.lang||'en').slice(0,2);
-      var done={tr:'Kopyalandı ✓',de:'Kopiert ✓',fr:'Copié ✓',es:'Copiado ✓',it:'Copiato ✓',pt:'Copiado ✓',fi:'Kopioitu ✓',zh:'已复制 ✓',ja:'コピー済み ✓',ko:'복사됨 ✓',ar:'تم النسخ ✓'}[lg]||'Copied ✓';
-      var show=function(){try{if(window.getSelection)window.getSelection().removeAllRanges();}catch(_){}btn.textContent=done;btn.setAttribute('data-copied','1');setTimeout(function(){btn.textContent=orig;btn.removeAttribute('data-copied');},1800);};
-      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(val).then(show).catch(show);}else{show();}
-    });
-  });
-  if(cform){
-    cform.addEventListener('submit',async e=>{
-      e.preventDefault();
-      const st=cform.querySelector('.form-status'),btn=cform.querySelector('.form-send');
-      st.className='form-status';st.textContent='';
-      const fl=(document.documentElement.lang||'en').slice(0,2);
-      const T={
-        notready:{en:'⚠ Form not connected yet — please email me directly below.',tr:'⚠ Form henüz bağlı değil — lütfen aşağıdan bana doğrudan e-posta gönderin.',de:'⚠ Formular noch nicht verbunden — bitte schreiben Sie mir direkt unten per E-Mail.'},
-        sending:{en:'Sending…',tr:'Gönderiliyor…',de:'Wird gesendet…'},
-        ok:{en:'✓ Thanks! I\'ll get back to you shortly.',tr:'✓ Teşekkürler! Kısa süre içinde size döneceğim.',de:'✓ Danke! Ich melde mich in Kürze bei Ihnen.'},
-        fail:{en:'Couldn\'t send — please email me directly below.',tr:'Gönderilemedi — lütfen aşağıdan bana doğrudan e-posta gönderin.',de:'Konnte nicht gesendet werden — bitte schreiben Sie mir direkt unten per E-Mail.'},
-        neterr:{en:'Network error — please email me directly below.',tr:'Ağ hatası — lütfen aşağıdan bana doğrudan e-posta gönderin.',de:'Netzwerkfehler — bitte schreiben Sie mir direkt unten per E-Mail.'}
-      };
-      const FT=window.__formT||null; Object.keys(T).forEach(k=>{if(FT&&FT[k])T[k][fl]=FT[k];});
-      const key=(cform.querySelector('[name=access_key]')||{}).value||'';
-      if(!key||key.indexOf('YOUR_')>-1){st.className='form-status err';st.textContent=T.notready[fl]||T.notready.en;return;}
-      const orig=btn.textContent;btn.disabled=true;btn.textContent=T.sending[fl]||T.sending.en;
-      try{
-        const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify((o=>{delete o.redirect;return o})(Object.assign(Object.fromEntries(new FormData(cform)),leadSrc())))});
-        const data=await res.json();
-        if(data.success){st.className='form-status ok';st.textContent=T.ok[fl]||T.ok.en;cform.reset();}
-        else{st.className='form-status err';st.textContent=T.fail[fl]||T.fail.en;}
-      }catch(_){st.className='form-status err';st.textContent=T.neterr[fl]||T.neterr.en;}
-      btn.disabled=false;btn.textContent=orig;
-    });
-  }
-
-
-  // (the click ripple is gone: the calm theme hides .click-ripple, so every click built and removed an invisible span)
-</script>
-<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4e23e795ac2a4578be43001c45acbf74", "spa": false}'></script><!-- End Cloudflare Web Analytics -->
-
-
-<script>
-(function(){var bar=document.querySelector('.ugc-filter'),g=document.querySelector('#ugc .g-ugc');if(!bar||!g)return;bar.hidden=false;
-bar.querySelectorAll('.uf').forEach(function(x){var c=x.getAttribute('data-cat'),n=g.querySelectorAll(c==='all'?':scope>[data-cat]':':scope>[data-cat="'+c+'"]').length,i=x.querySelector('i');if(i)i.textContent=n;});
-bar.addEventListener('click',function(e){var b=e.target.closest('.uf');if(!b)return;var c=b.getAttribute('data-cat');
-bar.querySelectorAll('.uf').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false');});
-g.querySelectorAll('.card[data-cat]').forEach(function(card){var show=c==='all'||card.getAttribute('data-cat')===c;card.hidden=!show;if(!show){var v=card.querySelector('video');if(v&&!v.paused)v.pause();}else card.classList.add('show');});});})();
-</script>
-<script>
-/* warm-up (26 Eyl): once the page is idle, fetch the card posters and below-the-fold images in the background,
-   so fast scrolling never meets an empty card. Skipped on Save-Data and 2G/3G. */
-(function(){function go(){var c=navigator.connection;if(c&&(c.saveData||/(^|-)2g|3g/.test(c.effectiveType||'')))return;
-  /* 3 Ara: hepsi birden değil; yalnız görünümün ~2 ekran altına gelen afiş ve görseller, kaydırdıkça */
-  if(!('IntersectionObserver' in window))return;var seen={};var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;io.unobserve(t);if(t.tagName==='IMG'){t.loading='eager';return;}var p=t.getAttribute('data-poster');if(p&&!seen[p]){seen[p]=1;var i=new Image();i.decoding='async';i.src=p;}});},{rootMargin:'0px 0px 200% 0px'});
-  document.querySelectorAll('[data-poster]').forEach(function(w){io.observe(w);});
-  document.querySelectorAll('main img[loading="lazy"]').forEach(function(i){if(!i.closest('details'))io.observe(i);});}
- function idle(){(window.requestIdleCallback||function(f){setTimeout(f,1200)})(go,{timeout:4000});}
- // perf (25 Eki): on phones wait for the first scroll, so a visitor who only reads the first screen does not pay ~1.3 MB
- function start(){if(matchMedia('(max-width:760px)').matches){var f=function(){removeEventListener('scroll',f);removeEventListener('touchmove',f);go();};addEventListener('scroll',f,{passive:true,once:true});addEventListener('touchmove',f,{passive:true,once:true});}else idle();}
- if(document.readyState==='complete')start();else addEventListener('load',start,{once:true});})();
-</script>
-<script>
-/* music tile: 30 s of the Best of Us soundtrack; loads only when someone presses play */
-(function(){document.querySelectorAll('.au[data-src]').forEach(function(box){var a=null,btn=box.querySelector('.au-play'),t=box.querySelector('.au-t'),bars=[].slice.call(box.querySelectorAll('.au-wave rect'));
- function f(x){x=Math.max(0,Math.floor(x||0));return Math.floor(x/60)+':'+String(x%60).padStart(2,'0')}
- btn.addEventListener('click',function(){
-  if(!a){a=new Audio(box.getAttribute('data-src'));
-   a.addEventListener('timeupdate',function(){var p=a.duration?a.currentTime/a.duration:0,n=Math.round(p*bars.length);bars.forEach(function(r,i){r.classList.toggle('p',i<n)});t.textContent=f(a.currentTime)+' / '+f(a.duration||30)});
-   a.addEventListener('play',function(){box.classList.add('on');btn.setAttribute('aria-label','Pause')});
-   a.addEventListener('pause',function(){box.classList.remove('on');btn.setAttribute('aria-label','Play')});
-   a.addEventListener('ended',function(){a.currentTime=0;bars.forEach(function(r){r.classList.remove('p')})});}
-  if(a.paused){document.querySelectorAll('video').forEach(function(v){if(!v.muted&&!v.paused)v.pause()});a.play().catch(function(){})}else a.pause();});});})();
-</script>
-<script>(function(){var st=document.querySelector('.gn-stage');if(!st)return;var sl=st.querySelectorAll('.gn-sl'),dt=st.querySelectorAll('.gn-dot'),i=0,t=null,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-function show(n){sl[i].classList.remove('on');dt[i].classList.remove('on');i=(n+sl.length)%sl.length;sl[i].classList.add('on');dt[i].classList.add('on')}
-function start(){if(!calm&&!t)t=setInterval(function(){show(i+1)},3800)}function stop(){clearInterval(t);t=null}
-var held=false;dt.forEach(function(d,n){d.addEventListener('click',function(){held=true;stop();show(n)})});
-st.addEventListener('mouseenter',stop);st.addEventListener('mouseleave',function(){if(!held)start()});st.addEventListener('focusin',stop);st.addEventListener('focusout',function(){if(!held)start()});
-if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){st.querySelectorAll('img[loading=lazy]').forEach(function(x){x.loading='eager'});if(!held)start()}else stop()})}).observe(st)}})();</script>
-<script>/* 19 Kas 2026: Aydınlıkevler kartı - kapak 900px yaklaşınca yüklenir, döngü yalnız görünürken oynar; hareket azaltmada ve Save-Data'da oynamaz, bitmiş kare gösterilir */
-(function(){var v=document.querySelector('[data-ay-loop]');if(!v)return;var c=navigator.connection,calm=matchMedia('(prefers-reduced-motion:reduce)').matches||(c&&c.saveData);
-function poster(){if(!v.getAttribute('poster'))v.poster=(calm&&v.getAttribute('data-poster-calm'))||v.getAttribute('data-ay-poster')}
-if(!('IntersectionObserver' in window)){poster();return}
-new IntersectionObserver(function(es,o){if(es[0].isIntersecting){poster();o.disconnect()}},{rootMargin:'900px 0px'}).observe(v);
-if(calm)return;
-new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.3}).observe(v)})();</script>
-<script>(function(){var v=document.querySelector('[data-mc-loop]');if(!v||!('IntersectionObserver' in window))return;var c=navigator.connection;if(matchMedia('(prefers-reduced-motion:reduce)').matches||(c&&c.saveData))return;v.addEventListener('playing',function(){v.classList.add('on')});new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.3}).observe(v)})();</script>
-<script>(function(){var m=new Date().getMonth();if(!(m>=10||m<=1))return;var h=document.getElementById('home');var R=document.documentElement;R.classList.add('kis','kv'+(window.KIS_V||'1'));var mob=innerWidth<760;
-function im(src,c){var i=new Image();i.alt='';i.decoding='async';i.src=src;if(c)i.className=c;return i;}
-
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var w=document.createElement('div');w.className='kis-sky';w.setAttribute('aria-hidden','true');var n=mob?6:12;for(var k=0;k<n;k++){var f=document.createElement('i');var z=7+Math.random()*7;f.style.setProperty('--s',z.toFixed(0)+'px');f.style.left=(Math.random()*100).toFixed(1)+'%';var d=26+Math.random()*16;f.style.setProperty('--d',d.toFixed(1)+'s');f.style.setProperty('--dl',(-Math.random()*d).toFixed(1)+'s');f.style.setProperty('--dx',((Math.random()-.5)*50).toFixed(0)+'px');f.style.setProperty('--o',(.28+Math.random()*.27).toFixed(2));f.style.setProperty('--r',((Math.random()-.5)*90).toFixed(0)+'deg');w.appendChild(f);}document.body.appendChild(w);}
-document.addEventListener('visibilitychange',function(){R.classList.toggle('kis-off',document.hidden);});})();</script>
-</body>
-</html>
+<dialog id="player" aria-label="Film player" data-next="Next film" data-tell="Tell us about your project" data-contact="#contact"><div class="pb"><span class="pt"></span><button class="b g x">Close</button></div><video controls playsinline></video><p class="pm"><span></span> <a hidden></a></p></dialog>
+<script type="module" src="/kus/kus.js"></script><script type="module" src="/avlu/form.js"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4e23e795ac2a4578be43001c45acbf74", "spa": false}'></script>
+</body></html>

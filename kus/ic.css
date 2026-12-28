@@ -1,0 +1,120 @@
+/* Ic sayfalar, D konsepti. Sira: base.css, sayfanin kendi stili, case.css, kapi.css, kus.css, yer-tek.css, sonra bu dosya.
+   Ustte: sifahane yukaridan, drone bu filmin salonuna inmis (.tek). Altta: gece mavisi zemin, dort yazi boyu, kart yok, kaydirmaya bagli hareket yok. Sonda: siradaki filmin salonu yanan ayni bina (.nxt). */
+:root{--night:#051d28;--bg:#051d28;--bg2:#0c2a37;--bg3:#123543;--panel:#0c2a37;--gold:#f4efe6;--kose:3px}
+html,body{background:#051d28}main::before{display:none}
+.b,.skip{border-radius:var(--kose)}.b:active{transform:none;filter:brightness(.85)}:focus-visible{outline-color:var(--yazi);border-radius:var(--kose)}
+.asagi .bar::before{inset:0 0 -24px;background:linear-gradient(#051d28 72%,rgba(5,29,40,0))}
+.playing main,.playing .nxt,.playing .ft{opacity:0}.sade.playing #kus{opacity:.12}
+
+/* ---- ust */
+#kus.tek::before{content:"";position:absolute;inset:auto 0 0;height:clamp(64px,15svh,150px);z-index:3;pointer-events:none;background:linear-gradient(rgba(5,29,40,0),rgba(5,29,40,.62) 55%,#051d28)}
+#kus.tek .baslik{font-size:var(--b1);text-wrap:balance}#kus.tek .baslik .sat{display:block}
+#kus.tek .for{font-size:var(--b3);line-height:1.42;color:var(--yazi);margin:.85em 0 0;max-width:24em;text-wrap:pretty}
+#kus.tek .yakin{font-weight:500;font-size:var(--b2);line-height:1.3;letter-spacing:-.01em;color:var(--yazi);margin:.55em 0 0}#kus.tek .yakin+.for{margin-top:.45em}
+#kus.tek .alt{font-size:var(--b3);line-height:1.42;margin:.35em 0 0;max-width:24em}#kus.tek .alt a{color:var(--yazi);text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+#kus.tek .basin{font-size:15px;line-height:1.45;color:var(--yazi2);margin:.5em 0 0}#kus.tek .basin a{color:var(--yazi);text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+#kus.tek .git{display:flex;flex-wrap:wrap;align-items:center;gap:0 30px;margin:clamp(12px,2.2svh,24px) 0 0;pointer-events:auto}
+#kus.tek .git a{display:inline-flex;align-items:center;min-height:48px;color:var(--yazi);font-size:var(--b3);text-decoration:none}
+#kus.tek .git .izle{font-weight:500;font-size:var(--b2)}.izle svg{width:.74em;height:.88em;margin-inline-end:.62em;fill:currentColor;flex:none}.izle i{font-style:normal;font-weight:400;opacity:.8;margin-inline-start:.6em;font-variant-numeric:tabular-nums}
+#kus.tek .git a:not(.izle),.izle span{background:linear-gradient(currentColor,currentColor) 0 calc(50% + .72em)/100% 1px no-repeat;transition:background-size .3s var(--ease)}
+.izle span{background-position:0 100%}
+@media (hover:hover){#kus.tek .git a:not(.izle):hover,.izle:hover span{background-size:0 1px}}
+#kus.tek .soz{pointer-events:none}#kus.tek .soz a{pointer-events:auto}
+@media (min-aspect-ratio:19/20){
+ #kus.tek{--cy:calc(50svh - 28px);--S:max(2.65vw,calc(100svh/27.6),min(3.18vw,calc((100svh - 270px)/8.87)));--L:min(0px,calc(64.5vw - var(--fx)*var(--S)));--U:min(0px,calc(var(--cy) - var(--fy)*var(--S)));--b1:clamp(26px,min(3.05vw,6.6svh),60px);--b2:clamp(17px,1.3vw,24px);--b3:clamp(15px,1.12vw,20px);height:100svh;min-height:400px}
+ #kus.tek .soz{left:var(--side);right:auto;top:var(--cy);transform:translateY(-50%);width:calc(64.5vw - 9.4*var(--S) - var(--side) - 28px)}#kus.tek .soz::before{display:none}#kus.tek .altta{display:none}
+ #kus.tek .baslik span{display:inline}
+}
+@media (min-aspect-ratio:19/20) and (max-height:480px){#kus.tek .alt,#kus.tek .basin{display:none}#kus.tek .git{margin-top:4px;gap:0 20px}}
+/* dik ekran: sozler filmin ustunde, bahcede; baglantilar filmin altinda, damda */
+@media (max-aspect-ratio:19/20){
+ #kus.tek{--S:5.95vw;--L:calc(50vw - var(--fx)*var(--S));--b1:clamp(27px,7.4vw,56px);--b2:clamp(18px,4.7vw,28px);--b3:clamp(15px,4.1vw,24px);height:auto;min-height:0;display:flow-root}
+ #kus.tek .soz{position:relative;z-index:4;left:auto;right:auto;top:auto;transform:none;width:auto;max-width:none;padding:calc(66px + 1.4svh) 20px 0}#kus.tek .soz::before{display:block;left:0;top:0;width:100%;height:calc(100% + 34px);background:linear-gradient(rgba(3,16,23,.60),rgba(3,16,23,.42) 72%,transparent);-webkit-mask:none;mask:none}
+ #kus.tek .soz :is(.alt,.git,.basin){display:none}#kus.tek .for{margin-top:6px}
+ #kus.tek .yer1{--ara:calc(1.95*var(--S) + 12px);position:relative;height:calc(var(--fh)*var(--S) + var(--ara) + 1.05*var(--S))}#kus.tek .levha{left:var(--L);top:calc(var(--ara) - var(--ft)*var(--S))}
+ #kus.tek .arka img{inset:auto;left:calc(2*var(--S));top:calc(10*var(--S));width:calc(18*var(--S));height:calc(36*var(--S))}
+ #kus.tek .altta{position:relative;z-index:4;padding:0 20px 34px}#kus.tek .altta::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(rgba(5,29,40,0),rgba(5,29,40,.70) 46px,rgba(5,29,40,.80) 60%,#051d28);pointer-events:none}
+ #kus.tek .git{margin:0;gap:0 22px}#kus.tek .altta .alt{max-width:32em;margin-top:2px}[dir=rtl] #kus.tek .altta{direction:rtl;text-align:right}
+}
+/* "Durdur": genis ekranda menude, dar ekranda baglantilarin satirinda */
+#kus.tek #dur{position:static;margin-inline-start:auto}#kus.tek #dur .pz{min-height:48px;font-size:15px}#dur .pz svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5}#dur .pz :is(.p2),#dur .pz.on .p1{display:none}#dur .pz.on .p2{display:inline;fill:currentColor;stroke:none}
+#dur .pz{min-width:44px;display:inline-flex;align-items:center;justify-content:center}#kus.tek .git #dur .pz span{display:none}.links #dur .pz.ad{gap:5px}.links #dur .pz.ad svg{width:16px;height:16px;margin-inline:-3px 0;stroke-width:2.2}#kus.tek .git #dur{margin-inline-end:-12px}
+
+/* sade oynatici (asagidaki filmler) da ayni ust satiri kullanir */
+#player:not(.salon) .alt-soz{display:none}#player .pb .sag{display:flex;align-items:center;gap:26px}
+#player:not(.salon) .x{appearance:none;border:0;background:none;padding:0;color:var(--yazi);font-size:15px;line-height:1.25;min-height:44px;min-width:44px;cursor:pointer}#player:not(.salon) .pt{font-weight:400;font-size:15px;color:var(--yazi2)}
+
+/* ---- icerik: sutun ustteki sozlerle ve dugmeyle ayni iki kenarda */
+main.wrap,main>.wrap{max-width:max(1680px,84vw);margin-left:0;margin-right:auto;padding-left:var(--side);padding-right:var(--side)}
+.pvz .f3:not(.uc),.mk{max-width:min(100%,calc(80svh*1.7778))!important}@media (max-aspect-ratio:19/20){.pvz .f3:not(.uc),.mk{max-width:none!important}}
+main{color:var(--yazi2)}main section{padding-top:clamp(56px,9.5vh,108px)}main>section:first-child,main>.wrap:first-child>section:first-child{padding-top:clamp(44px,7vh,84px)}
+main h2,main h2.big{font-size:clamp(24px,1.95vw,34px);line-height:1.2;letter-spacing:-.016em;margin-bottom:14px}
+main .logline{font-size:clamp(20px,1.6vw,27px);line-height:1.42;letter-spacing:-.008em;max-width:33em;text-wrap:pretty}
+main .made{font-size:17px;line-height:1.55;margin-top:18px}
+.nums{margin-top:22px}.v i,.cmp,.pp button{border-radius:var(--kose)!important}
+.pvz{perspective:none}.pvz .f3.uc,.pvz .f3>.f,.pvz .uc>*{animation:none!important;transform:none!important}
+.say blockquote{font-size:clamp(24px,2.7vw,44px);line-height:1.2;letter-spacing:-.018em}
+
+/* No.3 ve Gecmisten Gelecege: uc sutun, altinda tek cumle */
+.serit,.ucl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(30px,3.2vw,56px) clamp(14px,1.5vw,26px)}h2+.ucl{margin-top:clamp(22px,2.4vw,38px)}.serit figure,.ucl figure{margin:0}
+.serit figcaption,.ucl figcaption{margin-top:12px;font-size:clamp(16px,1.18vw,20px);line-height:1.42;color:var(--yazi);text-wrap:pretty}
+.kr,.ucl .s{position:relative;overflow:hidden;border-radius:var(--kose);background:#04141c}.kr{aspect-ratio:16/9}.ucl .s{aspect-ratio:4/5}.kr :is(img,video),.ucl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--f,50% 50%);border-radius:0!important}.kr video{opacity:0}.kr.on video{opacity:1}
+.cift .s{--x:50%;touch-action:pan-y}.cift .k{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x))}.cift .s::after{content:"";position:absolute;inset:0 auto 0 var(--x);width:1px;background:var(--yazi);pointer-events:none}
+.cift input{position:absolute;z-index:2;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}.cift .s:has(input:focus-visible){box-shadow:var(--halka)}
+.cift .et{position:absolute;z-index:1;bottom:12px;font-size:15px;line-height:1.2;color:var(--yazi);pointer-events:none}.cift .et::before{content:"";position:absolute;z-index:-1;inset:-14px -26px;background:radial-gradient(closest-side,rgba(2,13,19,.78),rgba(2,13,19,.6) 55%,transparent)}.cift .et.sol{left:14px}.cift .et.sag{right:14px}
+.sor{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:28px clamp(28px,5vw,90px);align-items:start}.sor h2{max-width:14em}.sor .b{margin-top:6px}.sor .made{margin:0}.sor p+p{margin-top:12px}.sor .ig{color:var(--yazi)}
+.beyan p:first-child{margin:0;font-weight:500;font-size:clamp(26px,3.05vw,60px);line-height:1.12;letter-spacing:-.022em;color:var(--yazi)}.beyan span{display:block;text-wrap:balance}
+@media (max-aspect-ratio:19/20) and (max-width:760px){.serit,.ucl,.sor{grid-template-columns:minmax(0,1fr)}.serit .kr{margin:0 calc(-1*var(--side));border-radius:0}.serit figcaption,.ucl figcaption{margin-top:10px}}
+@media (min-aspect-ratio:19/20) and (max-width:760px){.sor{grid-template-columns:minmax(0,1fr)}}
+
+/* ---- siradaki film: ayni bina yukaridan, yalniz o filmin salonu yaniyor */
+.nxt{position:relative;display:block;height:min(82svh,56vw);min-height:360px;margin:clamp(64px,11vh,128px) 0 0;overflow:hidden;background:#04141c;color:var(--yazi);text-decoration:none;isolation:isolate}
+.nxt img,.nxt.on img{position:absolute;z-index:-2;inset:0;width:100%;height:100%;left:0;top:0;transform:none;clip-path:none;aspect-ratio:auto;object-fit:cover;object-position:0 50%;opacity:1;transition:filter .5s var(--ease)}
+.nxt::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(#051d28,rgba(5,29,40,0) 120px),linear-gradient(to top,#051d28,rgba(5,29,40,0) 120px),linear-gradient(90deg,rgba(4,20,28,.66),rgba(4,20,28,.4) 30%,transparent 46%);pointer-events:none}
+.nxt .nt,.nxt .nt:hover{position:absolute;left:var(--side);top:50%;transform:translateY(-50%);background:none;box-shadow:none;max-width:min(30vw,17em)}.nxt .nt::after{display:none}
+.nxt .nt span{display:block;margin-bottom:6px;font-size:clamp(15px,1.12vw,20px);color:var(--yazi2)}.nxt .nt strong{display:inline;font-weight:500;font-size:clamp(26px,3.05vw,60px);line-height:1.1;letter-spacing:-.022em;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s var(--ease)}
+@media (hover:hover){.nxt:hover .nt strong{background-size:100% 1px;text-decoration:none}.nxt:hover img{filter:brightness(1.16)}}.nxt:focus-visible{outline:2px solid var(--yazi);outline-offset:-6px}
+.nxt:focus-visible .nt strong{background-size:100% 1px}
+@media (max-aspect-ratio:19/20){[dir=rtl] .nxt .nt{left:auto;right:var(--side)}}@media (min-aspect-ratio:19/20){[dir=rtl] .nxt .nt{text-align:right;width:min(30vw,17em)}}[dir=rtl] .nxt img{transform:scaleX(1)}
+.ft .bina{flex:1 0 100%;margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--dim)}
+.nxt~.ft,.ft{max-width:none;margin-top:clamp(20px,3vh,36px);padding-left:var(--side);padding-right:var(--side)}
+@media (max-aspect-ratio:19/20){.nxt{height:auto;min-height:0;aspect-ratio:9/11;max-height:92svh;width:100%}.nxt img{object-position:50% 0}.nxt .nt,.nxt .nt:hover{top:auto;bottom:max(24px,4svh);left:20px;transform:none;max-width:none}.nxt::before{background:linear-gradient(#051d28,rgba(5,29,40,0) 70px),linear-gradient(to top,#051d28,rgba(5,29,40,.72) 110px,rgba(5,29,40,0) 220px)}}
+@media (min-aspect-ratio:19/20) and (max-width:900px){.nxt .nt{max-width:36vw}}
+
+/* ---- butun filmler (liste.js): solda isimler, sagda tek salon. Dik ekranda salon ustte, her satirin kendi resmi yaninda */
+.liste{display:block}.liste h1{font-weight:500;letter-spacing:-.022em;line-height:1.1;color:var(--yazi);margin:0}.liste ul{position:relative;z-index:5;list-style:none;margin:0;padding:0}
+.liste h2{position:relative;z-index:5;font-weight:400;font-size:var(--b3);line-height:1.34;letter-spacing:0;color:var(--yazi2);text-transform:none;max-width:none;padding:0;border:0}.liste h2::before,.liste h2::after{content:none}
+.liste li a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:clamp(14px,1.15vw,22px);align-items:center;color:var(--yazi);text-decoration:none;transition:opacity .3s linear}
+.liste li img{display:block;width:calc(1.5*var(--kh));height:var(--kh);object-fit:cover;border-radius:2px;background:#04141c}
+.liste li b{display:block;font-weight:500;font-size:var(--b2);line-height:1.22;letter-spacing:-.01em}.liste li b span{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s var(--ease)}
+.liste li small{display:block;font-size:var(--b3);line-height:1.34;color:var(--yazi2);text-wrap:pretty}
+.liste li i{font-style:normal;font-size:15px;line-height:1.2;font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;gap:9px;white-space:nowrap}.liste li i svg{width:9px;height:11px;fill:currentColor}.liste li i svg.ok{width:18px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5}[dir=rtl] .liste .ok{transform:scaleX(-1)}
+.playing .liste :is(h1,h2,ul,.ft){opacity:0;transition:opacity .2s linear}.playing .liste{opacity:1}
+@media (min-aspect-ratio:19/20){
+ .liste{--w:calc(70vw - 10.9*var(--S) - var(--side) - 26px);--S:max(2.65vw,calc(100svh/27.6),min(2.9vw,calc((100svh - 190px)/8.87)));--kh:clamp(30px,4.9svh,54px);--b2:clamp(16px,min(1.32vw,2.5svh),24px);--b3:clamp(13.5px,min(1.02vw,2svh),18px);position:relative;min-height:100svh;display:flex;flex-direction:column;padding:clamp(78px,11svh,116px) var(--side) 0}
+ .liste h1{position:relative;z-index:5;font-size:clamp(24px,min(1.95vw,4svh),34px);margin-bottom:clamp(8px,1.5svh,18px)}.liste ul,.liste h2{width:var(--w)}.liste li a{padding:clamp(1.5px,.42svh,8px) 0}.liste h2{margin:clamp(5px,1.15svh,14px) 0 clamp(1px,.35svh,5px)}.liste ul.yours{margin-top:clamp(3px,.8svh,10px)}
+ .liste #kus.tek{position:fixed;inset:0;height:100svh;min-height:0;--cy:calc(50svh + 16px);--S:max(2.65vw,calc(100svh/27.6),min(2.9vw,calc((100svh - 190px)/8.87)));--L:min(0px,calc(70vw - var(--fx)*var(--S)))}
+ .liste #kus.tek::before{inset:0;height:auto;background:linear-gradient(90deg,rgba(4,20,28,.78),rgba(4,20,28,.56) 32%,transparent 47%)}
+ .liste li a.on b span{background-size:100% 1px}.liste:has(li a.on) li a:not(.on){opacity:.72}.liste ul a:not(.on):hover{opacity:1}
+ .liste .ft{position:relative;z-index:5;margin:auto 0 0;padding:10px 0 12px;width:var(--w);gap:0 22px}.liste .ft a{min-height:30px}.liste .ft .sp{flex:1 0 100%;height:0}
+ [dir=rtl] .liste{direction:ltr}[dir=rtl] .liste>:not(#kus){direction:rtl}[dir=rtl] .liste h1{width:var(--w)}
+}
+@media (min-aspect-ratio:19/20) and (max-height:790px){.liste{padding-top:clamp(66px,9.6svh,76px)}.liste h1{font-size:24px;margin-bottom:5px}.liste .ft{padding:4px 0 7px}.liste .ft a{min-height:26px}}
+@media (min-aspect-ratio:19/20) and (max-width:1100px){.liste li img{display:none}.liste li a{grid-template-columns:minmax(0,1fr) auto}}
+@media (max-aspect-ratio:19/20){
+ html:has(.liste) .bar::before{inset:0 0 -12px;background:linear-gradient(#051d28 74%,rgba(5,29,40,0));opacity:1}
+ .liste{--b1:clamp(27px,7.4vw,56px);--b2:clamp(17px,4.5vw,28px);--b3:clamp(14.5px,3.8vw,22px);--kh:clamp(72px,18.4vw,150px);--bas:calc(66px + 1.4svh + 1.2*var(--b1));position:relative;padding:0}
+ .liste h1{position:relative;z-index:5;font-size:var(--b1);height:var(--bas);padding:calc(66px + 1.4svh) 20px 0}
+ .liste #kus.tek{margin-top:calc(-1*var(--bas));padding-top:var(--bas)}.liste #kus.tek .yer1{--ara:calc(1.95*var(--S) + 2px);height:calc(var(--fh)*var(--S) + var(--ara) + 3.7*var(--S))}
+ .liste #kus.tek::before{height:calc(5*var(--S))}
+ .liste ul{padding:6px 20px 0}.liste h2{margin:0;padding:22px 20px 0;font-size:var(--b3)}.liste li a{padding:9px 0;column-gap:14px}.liste li i{grid-column:2;margin-top:3px}.liste li img{grid-row:1/3;align-self:start}.liste li a{align-items:start;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto 1fr}
+ .liste #dur{position:absolute;top:auto;right:20px;margin-top:-44px;z-index:6}.liste #dur .pz{font-size:15px;justify-content:flex-end}
+}
+/* alt satir her sayfada ayni: ince murekkep, cizgi yok; telefonda iki sutun */
+.ft{border-top:0;font-size:15px;gap:4px 28px;color:rgba(244,239,230,.80)}.ft a:hover{color:#f4efe6}
+@media (max-width:699px) and (max-aspect-ratio:19/20){.ft,.liste .ft{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.ft .sp{display:none}.ft>span:last-of-type{grid-column:1/-1;padding:12px 0}.ft .bina{grid-column:1/-1}}
+/* bulanik film (Gecmisten Gelecege): ekranin bir ucundan otekine, sozler solda filmin ustunde. Telefonda film 4:3, sozler altinda */
+main>section.tul{position:relative;width:100vw;margin-inline-start:calc(-1*var(--side));padding-top:clamp(44px,7vh,84px)}.tul .kr{aspect-ratio:2.37;max-height:86vh;width:100%;border-radius:0}.tul .kr video{transition:opacity .6s linear}
+.tul .kr::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,29,40,.84),rgba(5,29,40,.6) 38%,rgba(5,29,40,0) 74%)}.tul .ust{position:absolute;left:var(--side);bottom:clamp(26px,3.6vw,72px);max-width:min(46vw,900px)}
+@media (max-aspect-ratio:19/20) and (max-width:760px){.tul .kr{aspect-ratio:4/3}.tul .kr::after{content:none}.tul .ust{position:static;max-width:none;padding:22px var(--side) 0}}
+@media (min-aspect-ratio:19/20){[dir=rtl] #kus.tek .soz{max-width:calc(31.5vw - var(--side))}}

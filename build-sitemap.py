@@ -17,6 +17,7 @@ SITEMAP = ROOT / "sitemap.xml"
 def visible_text(src):
     src = re.sub(r"(?is)<(script|style|noscript|svg)\b.*?</\1>", " ", src)
     src = re.sub(r"(?s)<!--.*?-->", " ", src)
+    src = re.sub(r'(?is)<nav\b.*?</nav>|<header class="(?:top|bar)">.*?</header>|<footer\b.*?</footer>', " ", src)  # bars and footers are not content
     title = " ".join(re.findall(r"(?is)<title>(.*?)</title>", src))
     desc = " ".join(re.findall(r'(?i)<meta name="description" content="([^"]*)"', src))
     body = re.sub(r"(?s)<[^>]+>", " ", src)
