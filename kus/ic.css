@@ -118,3 +118,15 @@ main>section.tul{position:relative;width:100vw;margin-inline-start:calc(-1*var(-
 .tul .kr::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,29,40,.84),rgba(5,29,40,.6) 38%,rgba(5,29,40,0) 74%)}.tul .ust{position:absolute;left:var(--side);bottom:clamp(26px,3.6vw,72px);max-width:min(46vw,900px)}
 @media (max-aspect-ratio:19/20) and (max-width:760px){.tul .kr{aspect-ratio:4/3}.tul .kr::after{content:none}.tul .ust{position:static;max-width:none;padding:22px var(--side) 0}}
 @media (min-aspect-ratio:19/20){[dir=rtl] #kus.tek .soz{max-width:calc(31.5vw - var(--side))}}
+
+/* Gecmisten Gelecege: alti sahne, yapim adimlari, kunye, buyutulen kare */
+.gec .serit{margin-top:clamp(22px,2.4vw,38px)}.gec .serit .kr video{transition:opacity .5s linear}.gec .serit+.made{margin-top:clamp(28px,3vw,44px);color:var(--yazi)}
+.sayi{list-style:none;margin:22px 0 clamp(26px,3vw,44px);padding:0;display:flex;flex-wrap:wrap;gap:14px clamp(32px,5vw,90px)}.sayi b{display:block;font-weight:500;font-size:clamp(28px,2.7vw,48px);line-height:1.1;letter-spacing:-.022em;color:var(--yazi);font-variant-numeric:tabular-nums}.sayi span{font-size:16px}
+.gec .acik{max-width:38em;font-size:17px;line-height:1.55;margin:0 0 clamp(20px,2.2vw,34px);text-wrap:pretty}
+.zincir+.zincir{margin-top:clamp(26px,2.8vw,44px)}.zincir h4{font-size:clamp(17px,1.25vw,21px);line-height:1.3;margin:0 0 12px}
+.ucl3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1.1vw,18px)}.ucl3 figure{margin:0}.ucl3 a{display:block;cursor:zoom-in}.ucl3 img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.ucl3 figcaption{margin-top:8px;font-size:15px;line-height:1.35;color:var(--yazi2)}.cizim img{filter:brightness(.86)}
+.gec .serit.ikili{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:0}
+.kunyel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px clamp(20px,3vw,56px);margin:0}.kunyel dt{font-size:15px;color:var(--yazi2)}.kunyel dd{margin:4px 0 0;font-size:17px;line-height:1.45;color:var(--yazi)}
+#isik{border:0;padding:0;margin:auto;max-width:none;max-height:none;width:100vw;height:100dvh;background:rgba(3,16,23,.96);color:var(--yazi)}#isik[open]{display:grid;place-content:center;justify-items:center}#isik img{max-width:min(92vw,1600px);max-height:78dvh;width:auto;height:auto}#isik p{margin:14px 0 0;font-size:16px}
+#isik button{position:absolute;appearance:none;border:0;background:none;color:var(--yazi);min-width:48px;min-height:48px;font:400 16px/1 var(--serif);cursor:pointer}#isik .kap{top:12px;inset-inline-end:16px}#isik .once,#isik .sonra{bottom:14px;font-size:34px}#isik .once{left:calc(50% - 60px)}#isik .sonra{left:calc(50% + 12px)}
+@media (max-aspect-ratio:19/20) and (max-width:760px){.gec .serit.ikili,.kunyel{grid-template-columns:minmax(0,1fr)}.zincir .ucl3{grid-template-columns:repeat(2,minmax(0,1fr))}.zincir figure:last-child{grid-column:1/-1;order:-1}.ucl3.cizim{grid-template-columns:minmax(0,1fr)}.ucl3 figcaption{font-size:14px}}

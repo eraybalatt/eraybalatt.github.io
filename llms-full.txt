@@ -1,6 +1,6 @@
 # Eray Balat · Citrine Studio: the longer version
 
-Last updated: 2026-12-28
+Last updated: 2026-12-30
 Canonical URL: https://eraybalat.com/
 Short version: https://eraybalat.com/llms.txt
 Contact: eray@eraybalat.com or https://eraybalat.com/#contact
