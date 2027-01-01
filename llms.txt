@@ -1,6 +1,6 @@
 # Eray Balat · Citrine Studio, film studio in Kayseri, Türkiye
 
-Son güncelleme / Last updated: 2026-12-30
+Son güncelleme / Last updated: 2027-01-01
 Uzun sürüm / Longer version: https://eraybalat.com/llms-full.txt
 
 > Citrine Studio, yönetmen Eray Balat'ın Kayseri'deki film stüdyosu. Markalar, oteller, gayrimenkul projeleri ve üniversiteler için marka filmi, tanıtım filmi, reklam filmi ve belgesel yapar. Var olanı kamerayla çeker, olmayanı 3D ve yapay zekâyla kurar. Kayseri'den Türkiye'ye, Avrupa'ya ve ABD'ye çalışır. 24 saat içinde sabit bir fiyatla ya da fiyat için gereken sorularla döner.
@@ -53,7 +53,7 @@ Uzun sürüm / Longer version: https://eraybalat.com/llms-full.txt
 - [Aydınlıkevler 175](https://eraybalat.com/aydinlikevler-175/) (TR: https://eraybalat.com/tr/aydinlikevler-175/): real estate, for Alphan İnşaat. Filmed: the plot, the street, the presenter. Built in 3D: the trams, and the building to its floor plans. Made with AI: façades, street life, interiors, nightfall.
 - [Gevher Nesibe, 1206](https://eraybalat.com/gevher-nesibe/) (TR: https://eraybalat.com/tr/gevher-nesibe/): for Erciyes University Faculty of Medicine. A Citrine Studio × ERÜ TV Studios production; the studio's part is the opening, set in 1206. Built in 3D: the hospital, from survey drawings. Made with AI: the people, light and movement of 1206.
 - [FLAWLESS](https://eraybalat.com/flawless/) (TR: https://eraybalat.com/tr/flawless/): documentary on the 2003 Antwerp diamond heist, 17 minutes. Real: the interview with the man who led the heist. Built with 3D and AI: every reconstructed scene.
-- [No.3 Coffee](https://eraybalat.com/no3-coffee/) (TR: https://eraybalat.com/tr/no3-coffee/): a short film and pictures for a café in Kayseri. Filmed: the glass, the espresso, the room, the wall. Made with AI: the bears, the snow, the penguins, the rain. The page shows each picture as filmed, then as built.
+- [No.3 Coffee](https://eraybalat.com/no3-coffee/) (TR: https://eraybalat.com/tr/no3-coffee/): three short films and pictures for a café in Kayseri. Filmed: the glass, the espresso, the room, the wall. Made with 3D and AI: the snowy street, the snowboarders, the car mirror, the bears, the snow, the penguins, the rain. The page shows each picture as filmed, then as built.
 - [From Past to Future / Geçmişten Geleceğe](https://eraybalat.com/gecmisten-gelecege/) (TR: https://eraybalat.com/tr/gecmisten-gelecege/): coming soon. For Erciyes University Faculty of Communication. Historical scenes recreated with AI. Not released yet.
 - **TennisCut**: three films for an app. The app screens are real. In "The Moment", the film shown on the site, the player and the court were made with AI.
 - [Aşıklı Höyük](https://www.youtube.com/watch?v=mzpD-v7Ru9Q): documentary, in English, on a woman who survived skull surgery over 9,000 years ago. Made with AI: the reconstructed scenes and the narrator's voice. The photographs of the site today are real. Written from published research.

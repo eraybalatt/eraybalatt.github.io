@@ -1,6 +1,6 @@
 # Eray Balat · Citrine Studio: the longer version
 
-Last updated: 2026-12-30
+Last updated: 2027-01-01
 Canonical URL: https://eraybalat.com/
 Short version: https://eraybalat.com/llms.txt
 Contact: eray@eraybalat.com or https://eraybalat.com/#contact
@@ -79,7 +79,7 @@ The commercial rights to the film go to the client, with the scope written into 
 
 ### No.3 Coffee, Kayseri
 - https://eraybalat.com/no3-coffee/ · https://eraybalat.com/tr/no3-coffee/
-- A short film of 11 seconds and winter pictures for a café. Filmed and photographed: the glass, the espresso, the room, the wall. Made with AI: the bears, the snow, the penguins, the rain.
+- Three vertical films of 11 to 19 seconds ("Worth the Cold", "The Real Coffee", "In the Mirror") and winter pictures for a café. Filmed and photographed: the glass, the espresso, the room, the wall. Made with 3D and AI: the snowy street, the snowboarders, the car mirror, the bears, the snow, the penguins, the rain.
 
 ### TennisCut
 - Three vertical films for an app that cuts the waiting out of tennis. The app screens are real. In "The Moment", the film shown on the site, the player and the court were made with AI.
