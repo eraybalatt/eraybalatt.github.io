@@ -94,3 +94,11 @@
 .dal::view-transition-old(root){transform-origin:var(--do,61% 46%);animation:in .52s cubic-bezier(.5,0,.3,1) both}.dal::view-transition-new(root){transform-origin:62% 46%;animation:var_ .52s cubic-bezier(.3,.2,.2,1) both}
 @keyframes in{60%{opacity:1}to{transform:scale(2.3);opacity:0}}@keyframes var_{from{opacity:0;transform:scale(.62)}55%{opacity:1}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation-duration:.01s!important;animation-delay:0s!important}}
+
+/* filmin ustunde buyuk beyaz yazi: isin ne oldugu (2 Oca 2027). --o: yazi boyu / film eni (ev.py boy()) */
+.kapi-ust{position:absolute;z-index:3;inset:0;clip-path:var(--f);pointer-events:none;background:linear-gradient(transparent 34%,rgba(2,13,19,.34) 62%,rgba(2,13,19,.66));transition:opacity .2s linear}
+.kapi-ust b{position:absolute;left:calc(var(--fl) + .62*var(--S));right:calc(var(--fr) + .3*var(--S));bottom:calc(var(--fa) + .58*var(--S));font-weight:600;font-size:calc(var(--o)*15.6*var(--S));line-height:.98;letter-spacing:-.03em;color:#fff;text-wrap:balance;text-align:left}
+:is(.icerde,.donus,.iner) .kapi-ust{opacity:0!important;transition:opacity .16s linear}
+#kus .k .kapi-label{grid-template-columns:auto 1fr;align-items:baseline}#kus .k .kapi-label>i{font-size:var(--b4);margin-inline-start:.8em;color:var(--yazi2);opacity:1}#kus .k .kapi-label small{grid-column:1/-1}
+:is(:lang(zh),:lang(ja),:lang(ko)) .kapi-ust b{line-height:1.1;letter-spacing:0}[dir=rtl] .kapi-ust b{left:calc(var(--fl) + .3*var(--S));right:calc(var(--fr) + .9*var(--S));direction:rtl;text-align:right;letter-spacing:0;line-height:1.16}
+@media (max-aspect-ratio:19/20){.kapi-ust b{font-size:calc(var(--o)*14.9*var(--S))}#kus .k .kapi-label{width:calc(14.6*var(--S));white-space:normal}#kus .k .kapi-label b{grid-column:1/-1;white-space:nowrap}#kus .k .kapi-label>i{margin:0;margin-inline-end:.6em}#kus .k .kapi-label small{grid-column:2}}
